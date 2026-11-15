@@ -1,0 +1,78 @@
+{
+  "name": "Two smaller lambdas on the frozen dog-to-frog target",
+  "trial_count": 1,
+  "dataset": "CIFAR10",
+  "model": "ResNet18",
+  "train_images": 50000,
+  "test_images": 10000,
+  "epochs": 40,
+  "batch_size": 128,
+  "case_keys": [
+    2000000000
+  ],
+  "excluded_target_ids": [
+    7171
+  ],
+  "victim_seeds": [
+    18001
+  ],
+  "surrogate_seed": 314159,
+  "lambdas": [
+    1e-11,
+    1e-12
+  ],
+  "victim_models": 3,
+  "new_victim_trainings": 2,
+  "reused_undefended_models": 1,
+  "additional_clean_surrogates": 0,
+  "hard_stop_utc": "2026-11-15T15:00:00+00:00",
+  "hard_stop_local": "15 November 2026, 17:00 Asia/Hebron",
+  "attack": {
+    "recipe": "gradient-matching",
+    "budget": 0.01,
+    "epsilon_pixel_units": 16.0,
+    "iterations": 250,
+    "restarts": 8,
+    "poison_batch": 128,
+    "loss": "similarity"
+  },
+  "defense": {
+    "radius_pixel_units": 16.0,
+    "inner_steps": 3,
+    "inner_step_pixel_units": 10.666666666666666,
+    "gradient_chunk_size": 8,
+    "regularizer_samples_per_batch": 8,
+    "precision": "FP32 with TF32 enabled, unchanged from the preceding sweeps",
+    "norm": "Mean per-example squared gradient difference summed over all trainable parameters, including weights, biases and BN affine parameters. Eight uniformly sampled penalty images per 128-image CE batch; no layer restriction or parameter-count normalization.",
+    "inner": "Three projected sign-ascent steps from a feasible random pixel start; keep the best per-example perturbation. Fixed model and BN statistics during the ascent.",
+    "outer": "CE on all 128 images plus the fixed lambda times the 8-image full-network penalty. Differentiate both gradient branches, holding selected inner perturbations fixed.",
+    "batchnorm": "CE updates running statistics once. All penalty/ascent forwards use frozen running statistics and disabled dropout; BN affine parameters remain trainable."
+  },
+  "optimizer": {
+    "learning_rate": 0.1,
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "clipping": false,
+    "warmup": false,
+    "adaptive_lambda": false,
+    "update_rescaling": false
+  },
+  "selection": "Reuse dog target 8745, seed 18001 and the exact saved poison. Attempt only the two newly requested lambdas; no new targets, seed changes, poison brewing or baseline training.",
+  "matched": "All six new victims use seed 18001, the same newly brewed poison, initialization, minibatch order and augmentation streams. The defense RNG is separate. GPU execution remains nondeterministic as in previous runs; shared seeds do not guarantee bitwise identity.",
+  "evaluation": "Two fixed smaller lambdas against the hash-verified matching undefended model; retain all stability and target outcomes and both class log probabilities.",
+  "inference": "One new target and one training seed; exploratory comparison, without a population attack-success or significance claim. Keep baseline failures and all numerical failures explicit.",
+  "uncertainty": "No independent replication within this case. Ordinary saved-poison attacks, not defense-aware poisoning. A target correct without defense does not establish added defense benefit.",
+  "failure_policy": "Record numerical failures and continue only to the other declared lambda. No clipping, precision change, adaptive weighting, new cases or baseline regeneration. Preserve failed states; checkpoint and stop at the new deadline.",
+  "fixed_target_id": 8745,
+  "baseline_directory": "~/poisoning-gradient-new-target/artifacts/bilevel-new-target-2000000000",
+  "frozen_files": {
+    "manifest.json": "cd0cc70abcd24c1ef82e61edeff2e372cb0b365d2f111b4aa34674e1ff1ccac2",
+    "case.json": "4e342807ef452a4721f3442deaa0e15ac717a5492b0d08b311177dc4e2d24de8",
+    "inputs_verified.json": "46bb2bb7c8d907817dc9cf6f2f26fefa72abbb58e43e27782632cc348a2af2b1",
+    "runs/trial-0-standard.json": "6c687dca2562ba869dfcf9a7a27098ce2963c6b52367577b4a10b61e16415bbf",
+    "models/trial-0-standard.pt": "ee5eced2b72d0c42a2d286733b0b2046fcfb686e01d7b5e601db70a4bae6fc6f",
+    "poisons/2000000000.pt": "7d7ca1883d6adea588c3638047aae186eb51b90eeee92cff29c3192764f391eb",
+    "poisons/2000000000.json": "6d1e9a093a60cb1de3144d3b00f31a15480ab2d8978f3fd3bb518b66d3776277"
+  }
+}
