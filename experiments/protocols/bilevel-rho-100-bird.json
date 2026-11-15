@@ -1,0 +1,85 @@
+{
+  "name": "Matched bird target, lambda ceiling 1e-7, rho <= 100",
+  "trial_count": 1,
+  "dataset": "CIFAR10",
+  "model": "ResNet18",
+  "train_images": 50000,
+  "test_images": 10000,
+  "epochs": 40,
+  "batch_size": 128,
+  "case_keys": [
+    3800000000
+  ],
+  "victim_seeds": [
+    18001
+  ],
+  "surrogate_seed": 314159,
+  "lambdas": [
+    1e-07
+  ],
+  "victim_models": 2,
+  "new_victim_trainings": 1,
+  "reused_undefended_models": 1,
+  "additional_clean_surrogates": 0,
+  "hard_stop_utc": "2026-11-16T06:00:00+00:00",
+  "hard_stop_local": "16 November 2026, 08:00 Asia/Hebron",
+  "baseline_directory": "~/poisoning-gradient-bilevel-overnight/artifacts/bilevel-overnight",
+  "frozen_files": {
+    "manifest.json": "b4c23d41b306a924aaccb8abce47a19818577b01a64845a1773a174f5320b849",
+    "runs/trial-0-standard.json": "41e7d159b112a70076b4d5a68c18409dd5f9c9922a69ec1aebb1448a33283bea",
+    "models/trial-0-standard.pt": "b26a678ade77d607fe4e5f7304e83fb10d2bb6b8ef2a215f53e28a2e0c7d3572",
+    "poisons/3800000000.pt": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487"
+  },
+  "attack": {
+    "recipe": "gradient-matching",
+    "threat_model": "Reuse the exact saved single-class clean-label targeted poison; no new brewing",
+    "budget": 0.01,
+    "epsilon_pixel_units": 16.0,
+    "iterations": 250,
+    "restarts": 8,
+    "poison_batch": 128,
+    "loss": "similarity"
+  },
+  "defense": {
+    "radius_pixel_units": 16.0,
+    "inner_steps": 3,
+    "inner_step_pixel_units": 10.666666666666666,
+    "gradient_chunk_size": 8,
+    "regularizer_samples_per_batch": 8,
+    "precision": "FP32 inputs, parameters, CE and penalties; TF32 enabled, as in the saved baseline",
+    "norm": "Mean per-example squared gradient difference summed over every trainable parameter, including convolution/classifier weights, biases and BN affine parameters. Uniform sample of 8 penalty images from each 128-image classification batch; no parameter subsampling or parameter-count normalization.",
+    "inner": "Feasible random pixel start, three projected sign-ascent steps, retain best per-example point; hold model and normalization statistics fixed",
+    "outer": "CE on all classification images plus fixed lambda times the mean sampled-image full-network penalty. Stop gradients through the inner trajectory; differentiate both outer gradient branches.",
+    "batchnorm": "CE updates BN buffers once. Both penalty branches and all ascent iterations use fixed BN running statistics and disabled dropout; affine parameters remain differentiable."
+  },
+  "optimizer": {
+    "learning_rate": 0.1,
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "clipping": false,
+    "warmup": false,
+    "adaptive_lambda": true,
+    "update_rescaling": false
+  },
+  "early_stability_batches": 32,
+  "selection": "Exactly one fresh bird victim, seed 18001, original target and poison, rho <= 100, lambda ceiling 1e-7. Reuse the matching undefended model; no brewing or baseline training.",
+  "evaluation": "Compare stability, final accuracy, target prediction, both class probabilities and natural log probabilities with the same cached undefended model. Journal every gradient ratio and effective lambda.",
+  "inference": "Single known target and seed development experiment. Report all failures; no general robustness claim.",
+  "uncertainty": "The bound controls the current penalty gradient, not accumulated momentum or nonfinite inner derivatives. Same-seed GPU trajectories may differ.",
+  "failure_policy": "Record numerical failures visibly and save the failed state. Do not change cap, lambda ceiling, seed, target, poison, precision or optimizer. Resume exact checkpoints only within the overnight cutoff.",
+  "rho_control": {
+    "limit": 100.0,
+    "lambda_ceiling": 1e-07,
+    "mode": "shrink-only",
+    "coefficient_gradient": "detached",
+    "bound": "applied FP32 increment"
+  },
+  "fixed_failure_reference": {
+    "directory": "~/poisoning-gradient-lambda-765/artifacts/bilevel-lambda-7-6-5",
+    "file": "runs/trial-0-lambda-1e-07.json",
+    "sha256": "189878417d8e1b8fd04e9e6b8db6768dba6c2d343f0e8d1f11346aac2ad06dc5"
+  },
+  "fixed_target_id": 7171,
+  "matched": "The same frozen case, poison, initialization seed, minibatch and augmentation RNG streams as the previous runs. GPU execution remains nondeterministic; shared seeds do not imply bitwise-identical trajectories."
+}

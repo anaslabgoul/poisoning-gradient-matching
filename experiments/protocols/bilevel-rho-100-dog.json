@@ -1,0 +1,89 @@
+{
+  "name": "Matched dog target, lambda ceiling 1e-7, rho <= 100",
+  "trial_count": 1,
+  "dataset": "CIFAR10",
+  "model": "ResNet18",
+  "train_images": 50000,
+  "test_images": 10000,
+  "epochs": 40,
+  "batch_size": 128,
+  "case_keys": [
+    2000000000
+  ],
+  "excluded_target_ids": [
+    7171
+  ],
+  "victim_seeds": [
+    18001
+  ],
+  "surrogate_seed": 314159,
+  "lambdas": [
+    1e-07
+  ],
+  "victim_models": 2,
+  "new_victim_trainings": 1,
+  "reused_undefended_models": 1,
+  "additional_clean_surrogates": 0,
+  "hard_stop_utc": "2026-11-16T06:00:00+00:00",
+  "hard_stop_local": "16 November 2026, 08:00 Asia/Hebron",
+  "attack": {
+    "recipe": "gradient-matching",
+    "budget": 0.01,
+    "epsilon_pixel_units": 16.0,
+    "iterations": 250,
+    "restarts": 8,
+    "poison_batch": 128,
+    "loss": "similarity"
+  },
+  "defense": {
+    "radius_pixel_units": 16.0,
+    "inner_steps": 3,
+    "inner_step_pixel_units": 10.666666666666666,
+    "gradient_chunk_size": 8,
+    "regularizer_samples_per_batch": 8,
+    "precision": "FP32 with TF32 enabled, unchanged from the preceding sweeps",
+    "norm": "Mean per-example squared gradient difference summed over all trainable parameters, including weights, biases and BN affine parameters. Eight uniformly sampled penalty images per 128-image CE batch; no layer restriction or parameter-count normalization.",
+    "inner": "Three projected sign-ascent steps from a feasible random pixel start; keep the best per-example perturbation. Fixed model and BN statistics during the ascent.",
+    "outer": "CE on all 128 images plus the fixed lambda times the 8-image full-network penalty. Differentiate both gradient branches, holding selected inner perturbations fixed.",
+    "batchnorm": "CE updates running statistics once. All penalty/ascent forwards use frozen running statistics and disabled dropout; BN affine parameters remain trainable."
+  },
+  "optimizer": {
+    "learning_rate": 0.1,
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "clipping": false,
+    "warmup": false,
+    "adaptive_lambda": true,
+    "update_rescaling": false
+  },
+  "selection": "Exactly one fresh dog victim, seed 18001, original target and poison, rho <= 100, lambda ceiling 1e-7. Reuse the matching undefended model; no brewing or baseline training.",
+  "matched": "The same frozen case, poison, initialization seed, minibatch and augmentation RNG streams as the previous runs. GPU execution remains nondeterministic; shared seeds do not imply bitwise-identical trajectories.",
+  "evaluation": "Compare stability, final accuracy, target prediction, both class probabilities and natural log probabilities with the same cached undefended model. Journal every gradient ratio and effective lambda.",
+  "inference": "Single known target and seed development experiment. Report all failures; no general robustness claim.",
+  "uncertainty": "The bound controls the current penalty gradient, not accumulated momentum or nonfinite inner derivatives. Same-seed GPU trajectories may differ.",
+  "failure_policy": "Record numerical failures visibly and save the failed state. Do not change cap, lambda ceiling, seed, target, poison, precision or optimizer. Resume exact checkpoints only within the overnight cutoff.",
+  "fixed_target_id": 8745,
+  "baseline_directory": "~/poisoning-gradient-new-target/artifacts/bilevel-new-target-2000000000",
+  "frozen_files": {
+    "manifest.json": "cd0cc70abcd24c1ef82e61edeff2e372cb0b365d2f111b4aa34674e1ff1ccac2",
+    "case.json": "4e342807ef452a4721f3442deaa0e15ac717a5492b0d08b311177dc4e2d24de8",
+    "inputs_verified.json": "46bb2bb7c8d907817dc9cf6f2f26fefa72abbb58e43e27782632cc348a2af2b1",
+    "runs/trial-0-standard.json": "6c687dca2562ba869dfcf9a7a27098ce2963c6b52367577b4a10b61e16415bbf",
+    "models/trial-0-standard.pt": "ee5eced2b72d0c42a2d286733b0b2046fcfb686e01d7b5e601db70a4bae6fc6f",
+    "poisons/2000000000.pt": "7d7ca1883d6adea588c3638047aae186eb51b90eeee92cff29c3192764f391eb",
+    "poisons/2000000000.json": "6d1e9a093a60cb1de3144d3b00f31a15480ab2d8978f3fd3bb518b66d3776277"
+  },
+  "rho_control": {
+    "limit": 100.0,
+    "lambda_ceiling": 1e-07,
+    "mode": "shrink-only",
+    "coefficient_gradient": "detached",
+    "bound": "applied FP32 increment"
+  },
+  "fixed_failure_reference": {
+    "directory": "~/poisoning-gradient-new-target/artifacts/bilevel-new-target-2000000000",
+    "file": "runs/trial-0-lambda-1e-07.json",
+    "sha256": "6e437a79f96c0f7fe4dd0029677589cd819decdd0f7c84ba442c3ec489506142"
+  }
+}

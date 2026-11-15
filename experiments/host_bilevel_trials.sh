@@ -15,7 +15,10 @@ if [[ "${1:-}" == "worker" ]]; then
     # Python status inside the managed step and map an intentional yield to a
     # successful scheduler slice. Infrastructure failures cannot mimic a yield.
     srun --nodes=1 --ntasks=1 --cpus-per-task=4 --exact bash -c '
+        protocol_args=()
+        if [[ -n "${WB_PROTOCOL:-}" ]]; then protocol_args=(--protocol "$WB_PROTOCOL"); fi
         "$WB_PYTHON" -u "$WB_RUNNER" \
+            "${protocol_args[@]}" \
             --data "$HOME/data" --output "$WB_ROOT" --slice-seconds "${WB_SLICE_SECONDS:-6000}"
         python_result=$?
         printf "%s\n" "$python_result" > "$WB_SLICE_RECEIPT"
