@@ -29,6 +29,31 @@ class RhoControlTests(unittest.TestCase):
         self.assertEqual(m['scale'], 1.)
         torch.testing.assert_close(combined[0], torch.tensor([1.,.25]), rtol=0, atol=0)
 
+    def test_limit_ten_and_its_audit_use_the_requested_bound(self):
+        ce, penalty = [torch.tensor([1.,0.])], [torch.tensor([0.,100.])]
+        one, first = cap_gradient_ratio(ce, penalty, limit=1.)
+        ten, second = cap_gradient_ratio(ce, penalty, limit=10.)
+        self.assertLessEqual(second['rho_applied'],10.)
+        self.assertGreater(second['rho_applied'],9.999)
+        self.assertEqual(float(ten[0][0]),float(one[0][0]))
+        self.assertGreater(second['scale'],first['scale'])
+        with tempfile.TemporaryDirectory() as directory:
+            path=Path(directory)/'gradient.jsonl'
+            row=dict(global_step=1,epoch=1,metrics=dict(rho_applied=9.5,
+                rho_uncontrolled=100.,lambda_effective=9.5e-9,rho_cap_active=1.))
+            path.write_text(json.dumps(row)+'\n')
+            self.assertEqual(audit_gradient_journal(path,limit=10.)['maximum_rho'],9.5)
+            with self.assertRaises(RuntimeError): audit_gradient_journal(path,limit=1.)
+
+    def test_rho_ten_protocol_changes_only_the_bound(self):
+        original=json.loads(Path('experiments/protocols/bilevel-rho-cap-bird.json').read_text())
+        ten=json.loads(Path('experiments/protocols/bilevel-rho-cap-10-bird.json').read_text())
+        validate_protocol(ten,expected_limit=10.)
+        for key in ['dataset','model','epochs','batch_size','case_keys','victim_seeds',
+                    'lambdas','frozen_files','attack','defense','optimizer','fixed_failure_reference']:
+            self.assertEqual(original[key],ten[key])
+        with self.assertRaises(ValueError): validate_protocol(ten,expected_limit=1.)
+
     def test_extreme_scales_zero_gradients_and_nonfinite_detection(self):
         for magnitude in [1e-20, 1e-6, 1., 1e6, 1e20]:
             ce = [torch.tensor([magnitude,0.])]
