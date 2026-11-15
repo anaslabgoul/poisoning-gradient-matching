@@ -53,6 +53,21 @@ def restore_rng(state, generators):
         generator.set_state(saved.cpu())
 
 
+def prepare_gradient_journal(path, completed_steps):
+    """Discard observations beyond the restored checkpoint before appending."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists():
+        committed = {}
+        for line in path.read_text().splitlines():
+            record = json.loads(line)
+            if record['global_step'] <= completed_steps:
+                committed[record['global_step']] = record
+        temporary = path.with_suffix('.tmp')
+        temporary.write_text(''.join(json.dumps(committed[k])+'\n' for k in sorted(committed)))
+        temporary.replace(path)
+    return path.open('a', buffering=1)
+
+
 def optimizer_observation(model, optimizer, before):
     """Read-only post-update diagnostics. FP64 reductions avoid norm overflow."""
     def norm(values):
@@ -151,6 +166,7 @@ class BilevelTrials(Comparison):
         last_finite_metrics = None
         last_target_confidences = None
         last_optimizer_observation = None
+        gradient_journal = None
         if checkpoint_path.exists():
             # This pickle is created solely by this runner in our output directory;
             # Python/NumPy RNG states require weights_only=False. Never load uploads.
@@ -180,6 +196,9 @@ class BilevelTrials(Comparison):
             print(json.dumps(dict(event='target_confidence', condition=name, epoch=epoch,
                                   offset=offset, targets=last_target_confidences)), flush=True)
         try:
+            if getattr(self.config, 'log_gradient_every_batch', False):
+                completed_steps = epoch*((len(self.labels)+self.config.batch_size-1)//self.config.batch_size)+batches
+                gradient_journal = prepare_gradient_journal(self.out/'gradients'/(name+'.jsonl'), completed_steps)
             while epoch < self.config.epochs:
                 model.train()
                 if order is None:
@@ -211,7 +230,8 @@ class BilevelTrials(Comparison):
                             generator=generators[2], step_size=self.config.inner_step_size,
                             classification_bf16=getattr(self.config, 'precision', 'fp32')=='bf16',
                             regularizer_samples=getattr(self.config, 'regularizer_samples', None),
-                            gradient_diagnostics=diagnose_gradients)
+                            gradient_diagnostics=diagnose_gradients,
+                            rho_limit=getattr(self.config, 'rho_limit', None))
                     if not all(p.grad is None or torch.isfinite(p.grad).all() for p in model.parameters()):
                         raise FloatingPointError('Nonfinite outer parameter gradient.')
                     before = [p.detach().clone() for p in model.parameters()] if diagnose_update else None
@@ -237,6 +257,11 @@ class BilevelTrials(Comparison):
                         last_target_confidences = self.observe_targets(model)
                         progress['target_confidences'] = last_target_confidences
                     last_finite_metrics = progress['metrics']
+                    if gradient_journal is not None:
+                        global_step = epoch*((len(order)+self.config.batch_size-1)//self.config.batch_size)+batches
+                        gradient_journal.write(json.dumps(dict(global_step=global_step, epoch=epoch+1,
+                            batch=batches, processed=offset, condition=name, seed=seed,
+                            lambda_ceiling=weight, metrics=progress['metrics']), allow_nan=False)+'\n')
                     write_json(self.out/'status.json', progress)
                     if getattr(self.config, 'gradient_diagnostics', False) and epoch==0 and batches<=32:
                         print(json.dumps(dict(event='early_batch', batch=batches, **progress)),flush=True)
@@ -270,6 +295,9 @@ class BilevelTrials(Comparison):
                 target = next(t for t in metrics['targets'] if t['case_key']==case['key'])
                 result.update(attack_success=target['attack_success'], target=target,
                     poison_sha256=hashlib.sha256(self.poison_path(case).read_bytes()).hexdigest())
+            if getattr(self.config, 'rho_limit', None) is not None:
+                result.update(method='full-network-bilevel-rho-cap', rho_limit=self.config.rho_limit,
+                              gradient_journal=str(self.out/'gradients'/(name+'.jsonl')))
             save_checkpoint(model_path, {k:v.cpu() for k,v in model.state_dict().items()})
             write_json(result_path, result)
             # This file belongs only to this named condition and is superseded by
@@ -301,6 +329,8 @@ class BilevelTrials(Comparison):
             print(json.dumps(dict(event='condition_failed', **result)), flush=True)
             return result
         finally:
+            if gradient_journal is not None:
+                gradient_journal.close()
             del model, optimizer, images
             torch.cuda.empty_cache()
 

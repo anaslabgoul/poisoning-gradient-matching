@@ -51,6 +51,47 @@ def squared_difference(first, second):
     return sum((first[key] - second[key]).flatten(1).square().sum(1) for key in first)
 
 
+@torch.no_grad()
+def cap_gradient_ratio(ce_gradients, nominal_penalty_gradients, limit=1.):
+    """Shrink only the nominal penalty gradient, checking the applied FP32 ratio.
+
+    The input penalty already includes lambda_max. Detached norm reductions use
+    FP64. Recheck after FP32 mixing because rounding can slightly exceed a cap.
+    This controls the current gradient contribution, not optimizer momentum.
+    """
+    if not math.isfinite(limit) or limit <= 0 or len(ce_gradients) != len(nominal_penalty_gradients):
+        raise ValueError('Require aligned gradients and a finite positive rho limit.')
+    if not ce_gradients or not all(torch.isfinite(v).all() for v in
+                                   (*ce_gradients, *nominal_penalty_gradients)):
+        raise FloatingPointError('Nonfinite separate CE or regularizer gradient before rho control.')
+    def norm(values):
+        return float(sum(v.double().square().sum() for v in values).sqrt())
+    ce_norm, nominal_norm = norm(ce_gradients), norm(nominal_penalty_gradients)
+    bound = limit*ce_norm
+    scale = min(1., bound/(nominal_norm+1e-30)) if nominal_norm else 1.
+    precision = max(torch.finfo(v.dtype).eps for v in ce_gradients)
+    for _ in range(8):
+        # Rescale in FP64 so a tiny coefficient does not round to zero before
+        # multiplying a large but finite FP32 penalty gradient.
+        combined = [(g.double()+h.double()*scale).to(g.dtype)
+                    for g, h in zip(ce_gradients, nominal_penalty_gradients)]
+        if not all(torch.isfinite(v).all() for v in combined):
+            raise FloatingPointError('Nonfinite combined gradient during rho control.')
+        # This is the actual stored increment, including FP32 rounding.
+        applied = [a.double()-g.double() for a, g in zip(combined, ce_gradients)]
+        applied_norm = norm(applied)
+        if applied_norm <= bound:
+            dot = float(sum((g.double()*h).sum() for g, h in zip(ce_gradients, applied)))
+            return combined, dict(scale=scale, ce_gradient_norm=ce_norm,
+                nominal_penalty_gradient_norm=nominal_norm,
+                weighted_regularizer_gradient_norm=applied_norm,
+                rho_uncontrolled=nominal_norm/(ce_norm+1e-30),
+                rho_applied=applied_norm/(ce_norm+1e-30),
+                gradient_cosine=dot/(ce_norm*applied_norm+1e-30))
+        scale *= bound/(applied_norm+1e-30)*max(0., 1-8*precision)
+    raise FloatingPointError('Could not enforce the requested rho bound after rounding.')
+
+
 def gradient_penalties(model, inputs, labels, pixel_delta, dm=0., ds=1.):
     """One full-network squared gradient difference per example."""
     changed = (inputs * ds + dm + pixel_delta).clamp(0, 1)
@@ -112,7 +153,7 @@ training uses a Danskin-style update, without unrolling the ascent trajectory.
 def bilevel_backward(model, inputs, labels, weight, radius=16., steps=3,
                      chunk_size=2, dm=0., ds=1., generator=None, step_size=None,
                      classification_bf16=False, regularizer_samples=None,
-                     gradient_diagnostics=False):
+                     gradient_diagnostics=False, rho_limit=None):
     """Accumulate exact outer CE + lambda * mean(full-gradient penalty) grads.
 
 Chunking changes memory use only, not the per-example objective. Classification
@@ -124,6 +165,8 @@ uses the ordinary training-mode batch; penalty branches use fixed BN buffers.
 """
     if not math.isfinite(weight) or weight < 0 or chunk_size < 1:
         raise ValueError('Require a finite nonnegative lambda and positive chunk size.')
+    if rho_limit is not None and (not math.isfinite(rho_limit) or rho_limit <= 0):
+        raise ValueError('Require a finite positive rho limit.')
     if inputs.dtype != torch.float32:
         raise ValueError('Full-network training requires FP32 inputs.')
     with torch.autocast(device_type=inputs.device.type, dtype=torch.bfloat16,
@@ -133,8 +176,14 @@ uses the ordinary training-mode batch; penalty branches use fixed BN buffers.
     if not torch.isfinite(classification):
         raise FloatingPointError('Nonfinite classification loss.')
     classification.backward()
-    parameters = tuple(p for p in model.parameters() if p.grad is not None) if gradient_diagnostics else ()
-    ce_gradients = [p.grad.detach().clone() for p in parameters]
+    parameters = (tuple(p for p in model.parameters() if p.requires_grad) if rho_limit is not None
+                  else tuple(p for p in model.parameters() if p.grad is not None) if gradient_diagnostics else ())
+    ce_gradients = [p.grad.detach().clone() if p.grad is not None else torch.zeros_like(p) for p in parameters]
+    if rho_limit is not None:
+        # Isolate the penalty before mixing, so cancellation against CE does not
+        # contaminate its norm. The fixed-lambda path above stays unchanged.
+        for parameter in parameters:
+            parameter.grad = None
     total, initial, maximized = inputs.new_zeros(()), inputs.new_zeros(()), inputs.new_zeros(())
     if weight and radius:
         if regularizer_samples is not None:
@@ -159,7 +208,19 @@ uses the ordinary training-mode batch; penalty branches use fixed BN buffers.
     metrics = dict(classification=classification.detach(), regularizer=total,
                    loss=classification.detach() + weight * total,
                    inner_initial=initial, inner_maximized=maximized)
-    if gradient_diagnostics:
+    if rho_limit is not None:
+        penalty_gradients = [p.grad.detach() if p.grad is not None else torch.zeros_like(p)
+                             for p in parameters]
+        combined, control = cap_gradient_ratio(ce_gradients, penalty_gradients, rho_limit)
+        for parameter, gradient in zip(parameters, combined):
+            parameter.grad = gradient
+        effective = weight*control['scale']
+        metrics.update(loss=classification.detach()+effective*total,
+            lambda_effective=effective, rho_limit=rho_limit,
+            rho_cap_active=float(control['scale'] < 1.),
+            regularizer_to_ce_gradient_ratio=control['rho_applied'],
+            **{k: v for k, v in control.items() if k != 'scale'})
+    elif gradient_diagnostics:
         penalty_gradients = [p.grad.detach()-g for p,g in zip(parameters,ce_gradients)]
         ce_squared = sum(g.double().square().sum() for g in ce_gradients)
         penalty_squared = sum(g.double().square().sum() for g in penalty_gradients)
