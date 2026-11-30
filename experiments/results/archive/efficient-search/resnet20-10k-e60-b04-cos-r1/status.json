@@ -1,0 +1,7 @@
+{
+  "previous_phase": "poison_generation",
+  "stage": "validation",
+  "phase": "stopped_by_user",
+  "case_index": 3,
+  "note": "User explicitly requested stopping all experiments. Completed results retained; no automatic restart."
+}

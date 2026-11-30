@@ -1,0 +1,14 @@
+{
+  "models": 30,
+  "completed": 30,
+  "epochs_per_model": 40,
+  "numerical_failures": 0,
+  "target_id": 7171,
+  "seed_count": 10,
+  "poison_identities_checked": true,
+  "probabilities_checked": true,
+  "total_training_updates": 469200,
+  "capped_updates_audited": 312800,
+  "cap_violations": 0,
+  "zero_capped_updates": 0
+}

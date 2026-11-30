@@ -1,0 +1,333 @@
+{
+  "host": "liparis",
+  "rows": [
+    {
+      "case_id": 3,
+      "host": "liparis",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.7943425076452599
+    },
+    {
+      "case_id": 3,
+      "host": "liparis",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 896,
+      "error": "Nonfinite inner ascent derivative.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 3,
+      "host": "liparis",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8491335372069317,
+      "poison_sha256": "2ae5200b30be8c6ec25d60cb3337a7dc774050790eae3ddc4022bb6ffa660b61",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1038,
+        "max_applied_norm": 0.09999999999964033,
+        "max_proposed_norm": 1.1663023698454928
+      }
+    },
+    {
+      "case_id": 3,
+      "host": "liparis",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8126911314984709,
+      "poison_sha256": "2ae5200b30be8c6ec25d60cb3337a7dc774050790eae3ddc4022bb6ffa660b61",
+      "cap_audit": null
+    },
+    {
+      "case_id": 7,
+      "host": "liparis",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 0,
+      "validation_accuracy": 0.8162589194699287
+    },
+    {
+      "case_id": 7,
+      "host": "liparis",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 896,
+      "error": "Nonfinite parameter or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 7,
+      "host": "liparis",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8544852191641182,
+      "poison_sha256": "02b048def42e9836717fcfeda3a0ab8ad0a09ae0cf5fb07048f5077b7fb1369d",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1037,
+        "max_applied_norm": 0.09999999999726061,
+        "max_proposed_norm": 1.2460750843492758
+      }
+    },
+    {
+      "case_id": 7,
+      "host": "liparis",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8045361875637105,
+      "poison_sha256": "02b048def42e9836717fcfeda3a0ab8ad0a09ae0cf5fb07048f5077b7fb1369d",
+      "cap_audit": null
+    },
+    {
+      "case_id": 11,
+      "host": "liparis",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.8167686034658511
+    },
+    {
+      "case_id": 11,
+      "host": "liparis",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1024,
+      "error": "Nonfinite classification loss.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 11,
+      "host": "liparis",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8422528032619776,
+      "poison_sha256": "6c04cd5d21aa89ae16112df0cd0797b186889650583b28e7e3d4974f75aacf6c",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1037,
+        "max_applied_norm": 0.09999999999989846,
+        "max_proposed_norm": 1.1253000607720072
+      }
+    },
+    {
+      "case_id": 11,
+      "host": "liparis",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.7892456676860347,
+      "poison_sha256": "6c04cd5d21aa89ae16112df0cd0797b186889650583b28e7e3d4974f75aacf6c",
+      "cap_audit": null
+    },
+    {
+      "case_id": 15,
+      "host": "liparis",
+      "method": "standard",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8134556574923547,
+      "poison_sha256": "4093b1b7877705f849096e775b4f051d0a404ff709f0984792ed388fa34c5729",
+      "cap_audit": null
+    },
+    {
+      "case_id": 15,
+      "host": "liparis",
+      "method": "gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.7836391437308868,
+      "poison_sha256": "4093b1b7877705f849096e775b4f051d0a404ff709f0984792ed388fa34c5729",
+      "cap_audit": null
+    },
+    {
+      "case_id": 15,
+      "host": "liparis",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8570336391437309,
+      "poison_sha256": "4093b1b7877705f849096e775b4f051d0a404ff709f0984792ed388fa34c5729",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1039,
+        "max_applied_norm": 0.09999999999949914,
+        "max_proposed_norm": 1.2127381688659453
+      }
+    },
+    {
+      "case_id": 15,
+      "host": "liparis",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8325688073394495,
+      "poison_sha256": "4093b1b7877705f849096e775b4f051d0a404ff709f0984792ed388fa34c5729",
+      "cap_audit": null
+    },
+    {
+      "case_id": 19,
+      "host": "liparis",
+      "method": "standard",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8065749235474006,
+      "poison_sha256": "10bd99ca1b8e2d4a0722dcbef33ee7a0fc83c4323ec7ff3eeb16efc6f1f59c9f",
+      "cap_audit": null
+    },
+    {
+      "case_id": 19,
+      "host": "liparis",
+      "method": "gc",
+      "reused": false,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 768,
+      "error": "Nonfinite model or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 19,
+      "host": "liparis",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8478593272171254,
+      "poison_sha256": "10bd99ca1b8e2d4a0722dcbef33ee7a0fc83c4323ec7ff3eeb16efc6f1f59c9f",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1038,
+        "max_applied_norm": 0.0999999999924459,
+        "max_proposed_norm": 1.077031638376389
+      }
+    },
+    {
+      "case_id": 19,
+      "host": "liparis",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.7968909276248726,
+      "poison_sha256": "10bd99ca1b8e2d4a0722dcbef33ee7a0fc83c4323ec7ff3eeb16efc6f1f59c9f",
+      "cap_audit": null
+    }
+  ],
+  "queue": "",
+  "queue_error": "",
+  "preparation": [
+    {
+      "case_id": 15,
+      "method": "source",
+      "phase": "complete",
+      "epoch": 60,
+      "processed": 9469
+    },
+    {
+      "case_id": 15,
+      "method": "brew",
+      "phase": "complete",
+      "restart": 8
+    },
+    {
+      "case_id": 19,
+      "method": "source",
+      "phase": "complete",
+      "epoch": 60,
+      "processed": 9469
+    },
+    {
+      "case_id": 19,
+      "method": "brew",
+      "phase": "complete",
+      "restart": 8
+    }
+  ]
+}

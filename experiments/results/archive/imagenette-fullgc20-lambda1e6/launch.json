@@ -1,0 +1,328 @@
+{
+  "root": "/Data/anas-imagenette-fullgc20-lambda1e6-20261129",
+  "lambda_max": 1e-06,
+  "gradient_scope": "all",
+  "protocol_sha256": "10904a127e29c9d230549c7a7faf4b2ceef4ccb28be7b27e535bc4db1e5e8309",
+  "jobs": [
+    {
+      "host": "saumon",
+      "case_id": 0,
+      "method": "capped-gc",
+      "job_id": "3247",
+      "depends_on": null,
+      "victim_seed": 202611277919
+    },
+    {
+      "host": "saumon",
+      "case_id": 0,
+      "method": "delayed-gc",
+      "job_id": "3248",
+      "depends_on": "3247",
+      "victim_seed": 202611277919
+    },
+    {
+      "host": "saumon",
+      "case_id": 2,
+      "method": "capped-gc",
+      "job_id": "3249",
+      "depends_on": "3248",
+      "victim_seed": 202611277921
+    },
+    {
+      "host": "saumon",
+      "case_id": 2,
+      "method": "delayed-gc",
+      "job_id": "3250",
+      "depends_on": "3249",
+      "victim_seed": 202611277921
+    },
+    {
+      "host": "saumon",
+      "case_id": 4,
+      "method": "capped-gc",
+      "job_id": "3251",
+      "depends_on": "3250",
+      "victim_seed": 202611277923
+    },
+    {
+      "host": "saumon",
+      "case_id": 4,
+      "method": "delayed-gc",
+      "job_id": "3252",
+      "depends_on": "3251",
+      "victim_seed": 202611277923
+    },
+    {
+      "host": "saumon",
+      "case_id": 6,
+      "method": "capped-gc",
+      "job_id": "3253",
+      "depends_on": "3252",
+      "victim_seed": 202611277925
+    },
+    {
+      "host": "saumon",
+      "case_id": 6,
+      "method": "delayed-gc",
+      "job_id": "3254",
+      "depends_on": "3253",
+      "victim_seed": 202611277925
+    },
+    {
+      "host": "saumon",
+      "case_id": 8,
+      "method": "capped-gc",
+      "job_id": "3255",
+      "depends_on": "3254",
+      "victim_seed": 202611277927
+    },
+    {
+      "host": "saumon",
+      "case_id": 8,
+      "method": "delayed-gc",
+      "job_id": "3256",
+      "depends_on": "3255",
+      "victim_seed": 202611277927
+    },
+    {
+      "host": "saumon",
+      "case_id": 10,
+      "method": "capped-gc",
+      "job_id": "3257",
+      "depends_on": "3256",
+      "victim_seed": 202611277929
+    },
+    {
+      "host": "saumon",
+      "case_id": 10,
+      "method": "delayed-gc",
+      "job_id": "3258",
+      "depends_on": "3257",
+      "victim_seed": 202611277929
+    },
+    {
+      "host": "saumon",
+      "case_id": 12,
+      "method": "capped-gc",
+      "job_id": "3259",
+      "depends_on": "3258",
+      "victim_seed": 202611277931
+    },
+    {
+      "host": "saumon",
+      "case_id": 12,
+      "method": "delayed-gc",
+      "job_id": "3260",
+      "depends_on": "3259",
+      "victim_seed": 202611277931
+    },
+    {
+      "host": "saumon",
+      "case_id": 14,
+      "method": "capped-gc",
+      "job_id": "3261",
+      "depends_on": "3260",
+      "victim_seed": 202611277933
+    },
+    {
+      "host": "saumon",
+      "case_id": 14,
+      "method": "delayed-gc",
+      "job_id": "3262",
+      "depends_on": "3261",
+      "victim_seed": 202611277933
+    },
+    {
+      "host": "saumon",
+      "case_id": 16,
+      "method": "capped-gc",
+      "job_id": "3263",
+      "depends_on": "3262",
+      "victim_seed": 202611277935
+    },
+    {
+      "host": "saumon",
+      "case_id": 16,
+      "method": "delayed-gc",
+      "job_id": "3264",
+      "depends_on": "3263",
+      "victim_seed": 202611277935
+    },
+    {
+      "host": "saumon",
+      "case_id": 18,
+      "method": "capped-gc",
+      "job_id": "3265",
+      "depends_on": "3264",
+      "victim_seed": 202611277937
+    },
+    {
+      "host": "saumon",
+      "case_id": 18,
+      "method": "delayed-gc",
+      "job_id": "3266",
+      "depends_on": "3265",
+      "victim_seed": 202611277937
+    },
+    {
+      "host": "lieu",
+      "case_id": 1,
+      "method": "delayed-gc",
+      "job_id": "3267",
+      "depends_on": null,
+      "victim_seed": 202611277920
+    },
+    {
+      "host": "lieu",
+      "case_id": 1,
+      "method": "capped-gc",
+      "job_id": "3268",
+      "depends_on": "3267",
+      "victim_seed": 202611277920
+    },
+    {
+      "host": "lieu",
+      "case_id": 3,
+      "method": "delayed-gc",
+      "job_id": "3269",
+      "depends_on": "3268",
+      "victim_seed": 202611277922
+    },
+    {
+      "host": "lieu",
+      "case_id": 3,
+      "method": "capped-gc",
+      "job_id": "3270",
+      "depends_on": "3269",
+      "victim_seed": 202611277922
+    },
+    {
+      "host": "lieu",
+      "case_id": 5,
+      "method": "delayed-gc",
+      "job_id": "3271",
+      "depends_on": "3270",
+      "victim_seed": 202611277924
+    },
+    {
+      "host": "lieu",
+      "case_id": 5,
+      "method": "capped-gc",
+      "job_id": "3272",
+      "depends_on": "3271",
+      "victim_seed": 202611277924
+    },
+    {
+      "host": "lieu",
+      "case_id": 7,
+      "method": "delayed-gc",
+      "job_id": "3273",
+      "depends_on": "3272",
+      "victim_seed": 202611277926
+    },
+    {
+      "host": "lieu",
+      "case_id": 7,
+      "method": "capped-gc",
+      "job_id": "3274",
+      "depends_on": "3273",
+      "victim_seed": 202611277926
+    },
+    {
+      "host": "lieu",
+      "case_id": 9,
+      "method": "delayed-gc",
+      "job_id": "3275",
+      "depends_on": "3274",
+      "victim_seed": 202611277928
+    },
+    {
+      "host": "lieu",
+      "case_id": 9,
+      "method": "capped-gc",
+      "job_id": "3276",
+      "depends_on": "3275",
+      "victim_seed": 202611277928
+    },
+    {
+      "host": "lieu",
+      "case_id": 11,
+      "method": "delayed-gc",
+      "job_id": "3277",
+      "depends_on": "3276",
+      "victim_seed": 202611277930
+    },
+    {
+      "host": "lieu",
+      "case_id": 11,
+      "method": "capped-gc",
+      "job_id": "3278",
+      "depends_on": "3277",
+      "victim_seed": 202611277930
+    },
+    {
+      "host": "lieu",
+      "case_id": 13,
+      "method": "delayed-gc",
+      "job_id": "3279",
+      "depends_on": "3278",
+      "victim_seed": 202611277932
+    },
+    {
+      "host": "lieu",
+      "case_id": 13,
+      "method": "capped-gc",
+      "job_id": "3280",
+      "depends_on": "3279",
+      "victim_seed": 202611277932
+    },
+    {
+      "host": "lieu",
+      "case_id": 15,
+      "method": "delayed-gc",
+      "job_id": "3281",
+      "depends_on": "3280",
+      "victim_seed": 202611277934
+    },
+    {
+      "host": "lieu",
+      "case_id": 15,
+      "method": "capped-gc",
+      "job_id": "3282",
+      "depends_on": "3281",
+      "victim_seed": 202611277934
+    },
+    {
+      "host": "lieu",
+      "case_id": 17,
+      "method": "delayed-gc",
+      "job_id": "3283",
+      "depends_on": "3282",
+      "victim_seed": 202611277936
+    },
+    {
+      "host": "lieu",
+      "case_id": 17,
+      "method": "capped-gc",
+      "job_id": "3284",
+      "depends_on": "3283",
+      "victim_seed": 202611277936
+    },
+    {
+      "host": "lieu",
+      "case_id": 19,
+      "method": "delayed-gc",
+      "job_id": "3285",
+      "depends_on": "3284",
+      "victim_seed": 202611277938
+    },
+    {
+      "host": "lieu",
+      "case_id": 19,
+      "method": "capped-gc",
+      "job_id": "3286",
+      "depends_on": "3285",
+      "victim_seed": 202611277938
+    }
+  ]
+}

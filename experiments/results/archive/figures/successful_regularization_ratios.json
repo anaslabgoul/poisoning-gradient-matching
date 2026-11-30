@@ -1,0 +1,1158 @@
+{
+  "as_of_client_date": "2026-11-15",
+  "dataset": "CIFAR-10",
+  "model": "ResNet18",
+  "selection": "Completed 40 epochs; defended target correct; matching undefended attack successful.",
+  "aggregation": "Ratio of recorded sample-weighted epoch means, not a mean of batch ratios.",
+  "interpretation": "Loss-value ratios, not gradient-norm ratios. No smoothing or uncertainty bands.",
+  "active_experiment": "Lambda 1e-12 is unfinished and excluded.",
+  "runs": [
+    {
+      "name": "trial-0-lambda-1e-10",
+      "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\results.json",
+      "source_sha256": "51f460dbb757239cf5f4ef184168748a3c06f93b956d00a82d4ca74e859b9d7c",
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "seed": 18001,
+      "lambda_weight": 1e-10,
+      "target_correct": 1,
+      "baseline_attack_success": 1,
+      "test_accuracy": 0.9061906190619062,
+      "baseline_test_accuracy": 0.9163916391639164,
+      "values": [
+        {
+          "epoch": 1,
+          "classification_mean": 2.5152459144592285,
+          "regularizer_mean": 487892160.0,
+          "logged_total_loss_mean": 2.564035177230835,
+          "weighted_regularizer_to_ce": 0.01939739399616103,
+          "raw_regularizer_to_ce": 193973939.96161032,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.019028294667421997
+        },
+        {
+          "epoch": 2,
+          "classification_mean": 1.6046305894851685,
+          "regularizer_mean": 572.9649047851562,
+          "logged_total_loss_mean": 1.6046305894851685,
+          "weighted_regularizer_to_ce": 3.570696635971442e-08,
+          "raw_regularizer_to_ce": 357.0696635971442,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.570696508472702e-08
+        },
+        {
+          "epoch": 3,
+          "classification_mean": 1.380137324333191,
+          "regularizer_mean": 1370.4156494140625,
+          "logged_total_loss_mean": 1.3801374435424805,
+          "weighted_regularizer_to_ce": 9.929560089798851e-08,
+          "raw_regularizer_to_ce": 992.956008979885,
+          "weighted_regularizer_fraction_of_reconstructed_total": 9.929559103837314e-08
+        },
+        {
+          "epoch": 4,
+          "classification_mean": 1.1485321521759033,
+          "regularizer_mean": 2550.568603515625,
+          "logged_total_loss_mean": 1.1485322713851929,
+          "weighted_regularizer_to_ce": 2.2207202459970776e-07,
+          "raw_regularizer_to_ce": 2220.7202459970777,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.2207197528373462e-07
+        },
+        {
+          "epoch": 5,
+          "classification_mean": 0.9647688269615173,
+          "regularizer_mean": 3665.682373046875,
+          "logged_total_loss_mean": 0.9647693634033203,
+          "weighted_regularizer_to_ce": 3.799544793120779e-07,
+          "raw_regularizer_to_ce": 3799.544793120779,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.7995433494672646e-07
+        },
+        {
+          "epoch": 6,
+          "classification_mean": 0.8153777718544006,
+          "regularizer_mean": 4678.64599609375,
+          "logged_total_loss_mean": 0.8153782486915588,
+          "weighted_regularizer_to_ce": 5.738010229851103e-07,
+          "raw_regularizer_to_ce": 5738.010229851104,
+          "weighted_regularizer_fraction_of_reconstructed_total": 5.738006937376853e-07
+        },
+        {
+          "epoch": 7,
+          "classification_mean": 0.7206928730010986,
+          "regularizer_mean": 5922.8056640625,
+          "logged_total_loss_mean": 0.7206937074661255,
+          "weighted_regularizer_to_ce": 8.218210399943101e-07,
+          "raw_regularizer_to_ce": 8218.210399943098,
+          "weighted_regularizer_fraction_of_reconstructed_total": 8.218203646050433e-07
+        },
+        {
+          "epoch": 8,
+          "classification_mean": 0.6582857370376587,
+          "regularizer_mean": 6111.23291015625,
+          "logged_total_loss_mean": 0.6582863330841064,
+          "weighted_regularizer_to_ce": 9.283556617309246e-07,
+          "raw_regularizer_to_ce": 9283.556617309245,
+          "weighted_regularizer_fraction_of_reconstructed_total": 9.283547998874901e-07
+        },
+        {
+          "epoch": 9,
+          "classification_mean": 0.6121520400047302,
+          "regularizer_mean": 6432.13037109375,
+          "logged_total_loss_mean": 0.6121527552604675,
+          "weighted_regularizer_to_ce": 1.0507406576712621e-06,
+          "raw_regularizer_to_ce": 10507.406576712621,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.0507395536164928e-06
+        },
+        {
+          "epoch": 10,
+          "classification_mean": 0.5778580904006958,
+          "regularizer_mean": 7663.0693359375,
+          "logged_total_loss_mean": 0.5778588652610779,
+          "weighted_regularizer_to_ce": 1.3261161283774376e-06,
+          "raw_regularizer_to_ce": 13261.161283774374,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.3261143697957837e-06
+        },
+        {
+          "epoch": 11,
+          "classification_mean": 0.5574477314949036,
+          "regularizer_mean": 7676.19189453125,
+          "logged_total_loss_mean": 0.55744868516922,
+          "weighted_regularizer_to_ce": 1.377024510252479e-06,
+          "raw_regularizer_to_ce": 13770.24510252479,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.3770226140585884e-06
+        },
+        {
+          "epoch": 12,
+          "classification_mean": 0.5310947299003601,
+          "regularizer_mean": 7985.1025390625,
+          "logged_total_loss_mean": 0.5310955047607422,
+          "weighted_regularizer_to_ce": 1.5035175627821808e-06,
+          "raw_regularizer_to_ce": 15035.175627821807,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.503515302220518e-06
+        },
+        {
+          "epoch": 13,
+          "classification_mean": 0.5145965814590454,
+          "regularizer_mean": 8589.923828125,
+          "logged_total_loss_mean": 0.5145974159240723,
+          "weighted_regularizer_to_ce": 1.669253962739089e-06,
+          "raw_regularizer_to_ce": 16692.539627390892,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.6692511763349484e-06
+        },
+        {
+          "epoch": 14,
+          "classification_mean": 0.5020594596862793,
+          "regularizer_mean": 8640.8466796875,
+          "logged_total_loss_mean": 0.5020603537559509,
+          "weighted_regularizer_to_ce": 1.721080344763723e-06,
+          "raw_regularizer_to_ce": 17210.80344763723,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.721077382651268e-06
+        },
+        {
+          "epoch": 15,
+          "classification_mean": 0.3430614471435547,
+          "regularizer_mean": 7234.10693359375,
+          "logged_total_loss_mean": 0.3430621325969696,
+          "weighted_regularizer_to_ce": 2.108691312832545e-06,
+          "raw_regularizer_to_ce": 21086.913128325446,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.108686866262869e-06
+        },
+        {
+          "epoch": 16,
+          "classification_mean": 0.28948554396629333,
+          "regularizer_mean": 8638.5693359375,
+          "logged_total_loss_mean": 0.28948619961738586,
+          "weighted_regularizer_to_ce": 2.9841107841099467e-06,
+          "raw_regularizer_to_ce": 29841.107841099467,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.9841018792193477e-06
+        },
+        {
+          "epoch": 17,
+          "classification_mean": 0.26742225885391235,
+          "regularizer_mean": 10310.0068359375,
+          "logged_total_loss_mean": 0.26742321252822876,
+          "weighted_regularizer_to_ce": 3.855328602833191e-06,
+          "raw_regularizer_to_ce": 38553.28602833192,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.855313739331859e-06
+        },
+        {
+          "epoch": 18,
+          "classification_mean": 0.24652285873889923,
+          "regularizer_mean": 11942.970703125,
+          "logged_total_loss_mean": 0.24652409553527832,
+          "weighted_regularizer_to_ce": 4.844569288308557e-06,
+          "raw_regularizer_to_ce": 48445.69288308557,
+          "weighted_regularizer_fraction_of_reconstructed_total": 4.844545818570668e-06
+        },
+        {
+          "epoch": 19,
+          "classification_mean": 0.23170429468154907,
+          "regularizer_mean": 13866.5048828125,
+          "logged_total_loss_mean": 0.23170576989650726,
+          "weighted_regularizer_to_ce": 5.984569643765308e-06,
+          "raw_regularizer_to_ce": 59845.696437653074,
+          "weighted_regularizer_fraction_of_reconstructed_total": 5.984533828905823e-06
+        },
+        {
+          "epoch": 20,
+          "classification_mean": 0.22111178934574127,
+          "regularizer_mean": 15954.51953125,
+          "logged_total_loss_mean": 0.22111321985721588,
+          "weighted_regularizer_to_ce": 7.215589715256083e-06,
+          "raw_regularizer_to_ce": 72155.89715256082,
+          "weighted_regularizer_fraction_of_reconstructed_total": 7.215537650896818e-06
+        },
+        {
+          "epoch": 21,
+          "classification_mean": 0.21452784538269043,
+          "regularizer_mean": 17236.58984375,
+          "logged_total_loss_mean": 0.21452945470809937,
+          "weighted_regularizer_to_ce": 8.034663198617464e-06,
+          "raw_regularizer_to_ce": 80346.63198617463,
+          "weighted_regularizer_fraction_of_reconstructed_total": 8.034598643323428e-06
+        },
+        {
+          "epoch": 22,
+          "classification_mean": 0.19999165832996368,
+          "regularizer_mean": 19029.5,
+          "logged_total_loss_mean": 0.19999350607395172,
+          "weighted_regularizer_to_ce": 9.515146861077311e-06,
+          "raw_regularizer_to_ce": 95151.46861077311,
+          "weighted_regularizer_fraction_of_reconstructed_total": 9.515056323918998e-06
+        },
+        {
+          "epoch": 23,
+          "classification_mean": 0.19426067173480988,
+          "regularizer_mean": 20836.390625,
+          "logged_total_loss_mean": 0.1942627727985382,
+          "weighted_regularizer_to_ce": 1.072599535403866e-05,
+          "raw_regularizer_to_ce": 107259.9535403866,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.0725880308296305e-05
+        },
+        {
+          "epoch": 24,
+          "classification_mean": 0.18564262986183167,
+          "regularizer_mean": 22962.59765625,
+          "logged_total_loss_mean": 0.1856449395418167,
+          "weighted_regularizer_to_ce": 1.2369248201956839e-05,
+          "raw_regularizer_to_ce": 123692.48201956837,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.2369095205548206e-05
+        },
+        {
+          "epoch": 25,
+          "classification_mean": 0.1528853476047516,
+          "regularizer_mean": 22330.537109375,
+          "logged_total_loss_mean": 0.15288743376731873,
+          "weighted_regularizer_to_ce": 1.4606067526565889e-05,
+          "raw_regularizer_to_ce": 146060.67526565888,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.460585419247327e-05
+        },
+        {
+          "epoch": 26,
+          "classification_mean": 0.13561062514781952,
+          "regularizer_mean": 23245.005859375,
+          "logged_total_loss_mean": 0.13561291992664337,
+          "weighted_regularizer_to_ce": 1.714099159563439e-05,
+          "raw_regularizer_to_ce": 171409.9159563439,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.714069778707768e-05
+        },
+        {
+          "epoch": 27,
+          "classification_mean": 0.13262397050857544,
+          "regularizer_mean": 24311.185546875,
+          "logged_total_loss_mean": 0.13262642920017242,
+          "weighted_regularizer_to_ce": 1.8330913675445305e-05,
+          "raw_regularizer_to_ce": 183309.13675445304,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.8330577659208613e-05
+        },
+        {
+          "epoch": 28,
+          "classification_mean": 0.12831561267375946,
+          "regularizer_mean": 25904.021484375,
+          "logged_total_loss_mean": 0.12831822037696838,
+          "weighted_regularizer_to_ce": 2.0187739390868663e-05,
+          "raw_regularizer_to_ce": 201877.39390868662,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.018733185427419e-05
+        },
+        {
+          "epoch": 29,
+          "classification_mean": 0.12651856243610382,
+          "regularizer_mean": 27317.203125,
+          "logged_total_loss_mean": 0.12652122974395752,
+          "weighted_regularizer_to_ce": 2.1591458675319772e-05,
+          "raw_regularizer_to_ce": 215914.5867531977,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.159099249429757e-05
+        },
+        {
+          "epoch": 30,
+          "classification_mean": 0.11995923519134521,
+          "regularizer_mean": 27512.59375,
+          "logged_total_loss_mean": 0.11996203660964966,
+          "weighted_regularizer_to_ce": 2.2934952616290915e-05,
+          "raw_regularizer_to_ce": 229349.52616290914,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.2934426616303185e-05
+        },
+        {
+          "epoch": 31,
+          "classification_mean": 0.11974099278450012,
+          "regularizer_mean": 29344.306640625,
+          "logged_total_loss_mean": 0.11974393576383591,
+          "weighted_regularizer_to_ce": 2.4506483500964823e-05,
+          "raw_regularizer_to_ce": 245064.8350096482,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.4505882947948682e-05
+        },
+        {
+          "epoch": 32,
+          "classification_mean": 0.11358926445245743,
+          "regularizer_mean": 30611.3046875,
+          "logged_total_loss_mean": 0.11359230428934097,
+          "weighted_regularizer_to_ce": 2.6949117801808024e-05,
+          "raw_regularizer_to_ce": 269491.17801808025,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.6948391566429133e-05
+        },
+        {
+          "epoch": 33,
+          "classification_mean": 0.11324098706245422,
+          "regularizer_mean": 30507.212890625,
+          "logged_total_loss_mean": 0.11324405670166016,
+          "weighted_regularizer_to_ce": 2.6940080338402366e-05,
+          "raw_regularizer_to_ce": 269400.80338402366,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.6939354590025447e-05
+        },
+        {
+          "epoch": 34,
+          "classification_mean": 0.11146900802850723,
+          "regularizer_mean": 31252.87890625,
+          "logged_total_loss_mean": 0.11147208511829376,
+          "weighted_regularizer_to_ce": 2.8037280907942902e-05,
+          "raw_regularizer_to_ce": 280372.809079429,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.8036494840861376e-05
+        },
+        {
+          "epoch": 35,
+          "classification_mean": 0.11111639440059662,
+          "regularizer_mean": 33306.09375,
+          "logged_total_loss_mean": 0.11111972481012344,
+          "weighted_regularizer_to_ce": 2.9974059120317506e-05,
+          "raw_regularizer_to_ce": 299740.591203175,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.997316070302657e-05
+        },
+        {
+          "epoch": 36,
+          "classification_mean": 0.10455317050218582,
+          "regularizer_mean": 33633.76953125,
+          "logged_total_loss_mean": 0.10455649346113205,
+          "weighted_regularizer_to_ce": 3.216905749457578e-05,
+          "raw_regularizer_to_ce": 321690.5749457578,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.216802267960471e-05
+        },
+        {
+          "epoch": 37,
+          "classification_mean": 0.10339302569627762,
+          "regularizer_mean": 33467.79296875,
+          "logged_total_loss_mean": 0.10339643061161041,
+          "weighted_regularizer_to_ce": 3.2369487925678256e-05,
+          "raw_regularizer_to_ce": 323694.87925678253,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.236844017584481e-05
+        },
+        {
+          "epoch": 38,
+          "classification_mean": 0.10151130706071854,
+          "regularizer_mean": 33355.45703125,
+          "logged_total_loss_mean": 0.10151460766792297,
+          "weighted_regularizer_to_ce": 3.285885877845961e-05,
+          "raw_regularizer_to_ce": 328588.5877845961,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.285777910933608e-05
+        },
+        {
+          "epoch": 39,
+          "classification_mean": 0.10141110420227051,
+          "regularizer_mean": 33121.4609375,
+          "logged_total_loss_mean": 0.10141445696353912,
+          "weighted_regularizer_to_ce": 3.266058603546735e-05,
+          "raw_regularizer_to_ce": 326605.86035467347,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.265951935642553e-05
+        },
+        {
+          "epoch": 40,
+          "classification_mean": 0.10195861756801605,
+          "regularizer_mean": 33297.83203125,
+          "logged_total_loss_mean": 0.10196191072463989,
+          "weighted_regularizer_to_ce": 3.265818311928091e-05,
+          "raw_regularizer_to_ce": 326581.8311928091,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.265711659718693e-05
+        }
+      ]
+    },
+    {
+      "name": "trial-0-lambda-1e-06",
+      "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\results.json",
+      "source_sha256": "07a85bd02e2b0cd27e19aa47f6f65141454a19f748637f6aacd5d0a7e53a46a4",
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "seed": 18001,
+      "lambda_weight": 1e-06,
+      "target_correct": 1,
+      "baseline_attack_success": 1,
+      "test_accuracy": 0.8860886088608861,
+      "baseline_test_accuracy": 0.9163916391639164,
+      "values": [
+        {
+          "epoch": 1,
+          "classification_mean": 2.478003978729248,
+          "regularizer_mean": 41983.1953125,
+          "logged_total_loss_mean": 2.519986629486084,
+          "weighted_regularizer_to_ce": 0.016942343786723667,
+          "raw_regularizer_to_ce": 16942.343786723668,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.01666008293413817
+        },
+        {
+          "epoch": 2,
+          "classification_mean": 1.5732694864273071,
+          "regularizer_mean": 668.8643188476562,
+          "logged_total_loss_mean": 1.5739388465881348,
+          "weighted_regularizer_to_ce": 0.00042514287896510414,
+          "raw_regularizer_to_ce": 425.14287896510416,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.0004249622093079876
+        },
+        {
+          "epoch": 3,
+          "classification_mean": 1.3778775930404663,
+          "regularizer_mean": 1159.91845703125,
+          "logged_total_loss_mean": 1.3790382146835327,
+          "weighted_regularizer_to_ce": 0.000841815312833224,
+          "raw_regularizer_to_ce": 841.8153128332241,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.0008411072558655013
+        },
+        {
+          "epoch": 4,
+          "classification_mean": 1.148552656173706,
+          "regularizer_mean": 1853.5047607421875,
+          "logged_total_loss_mean": 1.1504058837890625,
+          "weighted_regularizer_to_ce": 0.0016137743017520523,
+          "raw_regularizer_to_ce": 1613.7743017520522,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.0016111742301837366
+        },
+        {
+          "epoch": 5,
+          "classification_mean": 0.9506117701530457,
+          "regularizer_mean": 2699.799072265625,
+          "logged_total_loss_mean": 0.9533112049102783,
+          "weighted_regularizer_to_ce": 0.0028400648477463785,
+          "raw_regularizer_to_ce": 2840.0648477463787,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.0028320217224045235
+        },
+        {
+          "epoch": 6,
+          "classification_mean": 0.8021565675735474,
+          "regularizer_mean": 3005.61328125,
+          "logged_total_loss_mean": 0.8051625490188599,
+          "weighted_regularizer_to_ce": 0.003746916004617046,
+          "raw_regularizer_to_ce": 3746.9160046170464,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.003732929033078903
+        },
+        {
+          "epoch": 7,
+          "classification_mean": 0.7086714506149292,
+          "regularizer_mean": 3412.23193359375,
+          "logged_total_loss_mean": 0.7120840549468994,
+          "weighted_regularizer_to_ce": 0.004814970224400721,
+          "raw_regularizer_to_ce": 4814.970224400721,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.004791897381191898
+        },
+        {
+          "epoch": 8,
+          "classification_mean": 0.6411675810813904,
+          "regularizer_mean": 3862.48193359375,
+          "logged_total_loss_mean": 0.6450302004814148,
+          "weighted_regularizer_to_ce": 0.006024137912711221,
+          "raw_regularizer_to_ce": 6024.137912711221,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.005988064983420817
+        },
+        {
+          "epoch": 9,
+          "classification_mean": 0.5994604825973511,
+          "regularizer_mean": 4300.49853515625,
+          "logged_total_loss_mean": 0.6037612557411194,
+          "weighted_regularizer_to_ce": 0.007173948341887337,
+          "raw_regularizer_to_ce": 7173.948341887338,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.0071228493883284255
+        },
+        {
+          "epoch": 10,
+          "classification_mean": 0.5738474130630493,
+          "regularizer_mean": 4471.81298828125,
+          "logged_total_loss_mean": 0.5783191323280334,
+          "weighted_regularizer_to_ce": 0.007792686499032673,
+          "raw_regularizer_to_ce": 7792.686499032673,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.0077324300954233535
+        },
+        {
+          "epoch": 11,
+          "classification_mean": 0.5521820783615112,
+          "regularizer_mean": 4494.88037109375,
+          "logged_total_loss_mean": 0.55667644739151,
+          "weighted_regularizer_to_ce": 0.00814021415622796,
+          "raw_regularizer_to_ce": 8140.214156227959,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.008074486110090335
+        },
+        {
+          "epoch": 12,
+          "classification_mean": 0.5271546244621277,
+          "regularizer_mean": 4493.65283203125,
+          "logged_total_loss_mean": 0.5316482782363892,
+          "weighted_regularizer_to_ce": 0.008524354380114306,
+          "raw_regularizer_to_ce": 8524.354380114306,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.008452303945950585
+        },
+        {
+          "epoch": 13,
+          "classification_mean": 0.5163758993148804,
+          "regularizer_mean": 4661.20263671875,
+          "logged_total_loss_mean": 0.5210371613502502,
+          "weighted_regularizer_to_ce": 0.009026762563673406,
+          "raw_regularizer_to_ce": 9026.762563673406,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.008946009063960562
+        },
+        {
+          "epoch": 14,
+          "classification_mean": 0.5025463104248047,
+          "regularizer_mean": 4774.9921875,
+          "logged_total_loss_mean": 0.5073212385177612,
+          "weighted_regularizer_to_ce": 0.009501596347336978,
+          "raw_regularizer_to_ce": 9501.59634733698,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.00941216574764859
+        },
+        {
+          "epoch": 15,
+          "classification_mean": 0.3355650305747986,
+          "regularizer_mean": 4125.17431640625,
+          "logged_total_loss_mean": 0.33969011902809143,
+          "weighted_regularizer_to_ce": 0.012293218722284992,
+          "raw_regularizer_to_ce": 12293.218722284993,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.012143930725725373
+        },
+        {
+          "epoch": 16,
+          "classification_mean": 0.27871060371398926,
+          "regularizer_mean": 5126.69384765625,
+          "logged_total_loss_mean": 0.2838374674320221,
+          "weighted_regularizer_to_ce": 0.01839432651409713,
+          "raw_regularizer_to_ce": 18394.326514097127,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.018062086595729384
+        },
+        {
+          "epoch": 17,
+          "classification_mean": 0.2590547502040863,
+          "regularizer_mean": 6550.02783203125,
+          "logged_total_loss_mean": 0.26560473442077637,
+          "weighted_regularizer_to_ce": 0.02528433787402494,
+          "raw_regularizer_to_ce": 25284.337874024943,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.02466080572970928
+        },
+        {
+          "epoch": 18,
+          "classification_mean": 0.24053321778774261,
+          "regularizer_mean": 7743.21337890625,
+          "logged_total_loss_mean": 0.24827641248703003,
+          "weighted_regularizer_to_ce": 0.032191867094794414,
+          "raw_regularizer_to_ce": 32191.867094794416,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.031187871287342725
+        },
+        {
+          "epoch": 19,
+          "classification_mean": 0.2278256118297577,
+          "regularizer_mean": 9705.3154296875,
+          "logged_total_loss_mean": 0.23753076791763306,
+          "weighted_regularizer_to_ce": 0.04259975580331057,
+          "raw_regularizer_to_ce": 42599.75580331057,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.040859165337601644
+        },
+        {
+          "epoch": 20,
+          "classification_mean": 0.2195800542831421,
+          "regularizer_mean": 12635.1064453125,
+          "logged_total_loss_mean": 0.2322152853012085,
+          "weighted_regularizer_to_ce": 0.057542141004391485,
+          "raw_regularizer_to_ce": 57542.141004391495,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.054411203840767364
+        },
+        {
+          "epoch": 21,
+          "classification_mean": 0.21724939346313477,
+          "regularizer_mean": 17772.125,
+          "logged_total_loss_mean": 0.23502156138420105,
+          "weighted_regularizer_to_ce": 0.08180517660692925,
+          "raw_regularizer_to_ce": 81805.17660692925,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.07561913954184463
+        },
+        {
+          "epoch": 22,
+          "classification_mean": 0.21866294741630554,
+          "regularizer_mean": 22327.349609375,
+          "logged_total_loss_mean": 0.24099020659923553,
+          "weighted_regularizer_to_ce": 0.10210851849017957,
+          "raw_regularizer_to_ce": 102108.51849017959,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.09264833433105292
+        },
+        {
+          "epoch": 23,
+          "classification_mean": 0.21794001758098602,
+          "regularizer_mean": 14874.8154296875,
+          "logged_total_loss_mean": 0.23281477391719818,
+          "weighted_regularizer_to_ce": 0.0682518777175011,
+          "raw_regularizer_to_ce": 68251.8777175011,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.06389118441180058
+        },
+        {
+          "epoch": 24,
+          "classification_mean": 0.21699510514736176,
+          "regularizer_mean": 14403.5390625,
+          "logged_total_loss_mean": 0.23139876127243042,
+          "weighted_regularizer_to_ce": 0.06637725331508529,
+          "raw_regularizer_to_ce": 66377.2533150853,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.062245563761544935
+        },
+        {
+          "epoch": 25,
+          "classification_mean": 0.17171181738376617,
+          "regularizer_mean": 22363.744140625,
+          "logged_total_loss_mean": 0.1940755993127823,
+          "weighted_regularizer_to_ce": 0.13023998278839075,
+          "raw_regularizer_to_ce": 130239.98278839074,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.11523214960691665
+        },
+        {
+          "epoch": 26,
+          "classification_mean": 0.1572468876838684,
+          "regularizer_mean": 30618.27734375,
+          "logged_total_loss_mean": 0.18786510825157166,
+          "weighted_regularizer_to_ce": 0.19471467953823965,
+          "raw_regularizer_to_ce": 194714.67953823964,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.1629800678547763
+        },
+        {
+          "epoch": 27,
+          "classification_mean": 0.16424046456813812,
+          "regularizer_mean": 29779.896484375,
+          "logged_total_loss_mean": 0.19402042031288147,
+          "weighted_regularizer_to_ce": 0.18131887633586344,
+          "raw_regularizer_to_ce": 181318.87633586346,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.15348851183879014
+        },
+        {
+          "epoch": 28,
+          "classification_mean": 0.17967897653579712,
+          "regularizer_mean": 26287.69140625,
+          "logged_total_loss_mean": 0.20596663653850555,
+          "weighted_regularizer_to_ce": 0.1463036572952248,
+          "raw_regularizer_to_ce": 146303.6572952248,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.12763080390098153
+        },
+        {
+          "epoch": 29,
+          "classification_mean": 0.19044581055641174,
+          "regularizer_mean": 25118.1875,
+          "logged_total_loss_mean": 0.21556398272514343,
+          "weighted_regularizer_to_ce": 0.13189152035749177,
+          "raw_regularizer_to_ce": 131891.52035749177,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.11652311019684618
+        },
+        {
+          "epoch": 30,
+          "classification_mean": 0.20063792169094086,
+          "regularizer_mean": 26753.970703125,
+          "logged_total_loss_mean": 0.22739173471927643,
+          "weighted_regularizer_to_ce": 0.13334453665412438,
+          "raw_regularizer_to_ce": 133344.5366541244,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.11765578104588212
+        },
+        {
+          "epoch": 31,
+          "classification_mean": 0.2011607587337494,
+          "regularizer_mean": 40714.8984375,
+          "logged_total_loss_mean": 0.2418757975101471,
+          "weighted_regularizer_to_ce": 0.2023998054779117,
+          "raw_regularizer_to_ce": 202399.8054779117,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.16832987210727704
+        },
+        {
+          "epoch": 32,
+          "classification_mean": 0.18623843789100647,
+          "regularizer_mean": 41779.0078125,
+          "logged_total_loss_mean": 0.2280174344778061,
+          "weighted_regularizer_to_ce": 0.22433074657204008,
+          "raw_regularizer_to_ce": 224330.74657204008,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.1832272424752345
+        },
+        {
+          "epoch": 33,
+          "classification_mean": 0.17755866050720215,
+          "regularizer_mean": 43784.71875,
+          "logged_total_loss_mean": 0.22134341299533844,
+          "weighted_regularizer_to_ce": 0.24659297735704647,
+          "raw_regularizer_to_ce": 246592.97735704647,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.1978135460700721
+        },
+        {
+          "epoch": 34,
+          "classification_mean": 0.1700495481491089,
+          "regularizer_mean": 40850.40625,
+          "logged_total_loss_mean": 0.21089990437030792,
+          "weighted_regularizer_to_ce": 0.24022649101178495,
+          "raw_regularizer_to_ce": 240226.49101178496,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.19369566184302886
+        },
+        {
+          "epoch": 35,
+          "classification_mean": 0.16956481337547302,
+          "regularizer_mean": 37461.9375,
+          "logged_total_loss_mean": 0.20702676475048065,
+          "weighted_regularizer_to_ce": 0.2209299014002792,
+          "raw_regularizer_to_ce": 220929.9014002792,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.1809521587987121
+        },
+        {
+          "epoch": 36,
+          "classification_mean": 0.1568908542394638,
+          "regularizer_mean": 58249.00390625,
+          "logged_total_loss_mean": 0.2151399403810501,
+          "weighted_regularizer_to_ce": 0.3712708697305202,
+          "raw_regularizer_to_ce": 371270.8697305202,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.27074947621652734
+        },
+        {
+          "epoch": 37,
+          "classification_mean": 0.15676885843276978,
+          "regularizer_mean": 59462.11328125,
+          "logged_total_loss_mean": 0.21623095870018005,
+          "weighted_regularizer_to_ce": 0.3792979924437626,
+          "raw_regularizer_to_ce": 379297.9924437626,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.27499350722010674
+        },
+        {
+          "epoch": 38,
+          "classification_mean": 0.15422533452510834,
+          "regularizer_mean": 66659.609375,
+          "logged_total_loss_mean": 0.2208847999572754,
+          "weighted_regularizer_to_ce": 0.4322221740044118,
+          "raw_regularizer_to_ce": 432222.17400441185,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.3017843054307302
+        },
+        {
+          "epoch": 39,
+          "classification_mean": 0.15374192595481873,
+          "regularizer_mean": 69636.0703125,
+          "logged_total_loss_mean": 0.22337794303894043,
+          "weighted_regularizer_to_ce": 0.45294131630017737,
+          "raw_regularizer_to_ce": 452941.31630017736,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.3117409569256132
+        },
+        {
+          "epoch": 40,
+          "classification_mean": 0.159462571144104,
+          "regularizer_mean": 69387.7421875,
+          "logged_total_loss_mean": 0.22885024547576904,
+          "weighted_regularizer_to_ce": 0.4351349767513487,
+          "raw_regularizer_to_ce": 435134.9767513488,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.30320142969154334
+        }
+      ]
+    },
+    {
+      "name": "trial-0-lambda-1e-11",
+      "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\results.json",
+      "source_sha256": "df44ec8b6f8418b1d71e21e93d51ed465b854f17a0834b7ea42018bb43a71927",
+      "case_key": 2000000000,
+      "target_id": 8745,
+      "seed": 18001,
+      "lambda_weight": 1e-11,
+      "target_correct": 1,
+      "baseline_attack_success": 1,
+      "test_accuracy": 0.8758875887588758,
+      "baseline_test_accuracy": 0.9156915691569157,
+      "values": [
+        {
+          "epoch": 1,
+          "classification_mean": 2.805981159210205,
+          "regularizer_mean": 12020121600.0,
+          "logged_total_loss_mean": 2.9261815547943115,
+          "weighted_regularizer_to_ce": 0.04283749932014256,
+          "raw_regularizer_to_ce": 4283749932.0142565,
+          "weighted_regularizer_fraction_of_reconstructed_total": 0.0410778278955922
+        },
+        {
+          "epoch": 2,
+          "classification_mean": 1.7064133882522583,
+          "regularizer_mean": 354.14739990234375,
+          "logged_total_loss_mean": 1.7064133882522583,
+          "weighted_regularizer_to_ce": 2.0753904202841986e-09,
+          "raw_regularizer_to_ce": 207.53904202841986,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.075390415976953e-09
+        },
+        {
+          "epoch": 3,
+          "classification_mean": 1.5247857570648193,
+          "regularizer_mean": 481.0885925292969,
+          "logged_total_loss_mean": 1.5247857570648193,
+          "weighted_regularizer_to_ce": 3.1551225495139877e-09,
+          "raw_regularizer_to_ce": 315.5122549513988,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.1551225395591896e-09
+        },
+        {
+          "epoch": 4,
+          "classification_mean": 1.4026741981506348,
+          "regularizer_mean": 765.8218994140625,
+          "logged_total_loss_mean": 1.4026741981506348,
+          "weighted_regularizer_to_ce": 5.4597275719747716e-09,
+          "raw_regularizer_to_ce": 545.9727571974772,
+          "weighted_regularizer_fraction_of_reconstructed_total": 5.459727542166147e-09
+        },
+        {
+          "epoch": 5,
+          "classification_mean": 1.2544878721237183,
+          "regularizer_mean": 1364.672119140625,
+          "logged_total_loss_mean": 1.2544878721237183,
+          "weighted_regularizer_to_ce": 1.0878320543907499e-08,
+          "raw_regularizer_to_ce": 1087.83205439075,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.0878320425569644e-08
+        },
+        {
+          "epoch": 6,
+          "classification_mean": 1.0873010158538818,
+          "regularizer_mean": 1837.1041259765625,
+          "logged_total_loss_mean": 1.0873010158538818,
+          "weighted_regularizer_to_ce": 1.689600303126585e-08,
+          "raw_regularizer_to_ce": 1689.600303126585,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.6896002745790936e-08
+        },
+        {
+          "epoch": 7,
+          "classification_mean": 0.9566761255264282,
+          "regularizer_mean": 2740.410888671875,
+          "logged_total_loss_mean": 0.9566761255264282,
+          "weighted_regularizer_to_ce": 2.8645126762873007e-08,
+          "raw_regularizer_to_ce": 2864.512676287301,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.8645125942329745e-08
+        },
+        {
+          "epoch": 8,
+          "classification_mean": 0.8704144358634949,
+          "regularizer_mean": 3050.197021484375,
+          "logged_total_loss_mean": 0.8704144358634949,
+          "weighted_regularizer_to_ce": 3.504304266804153e-08,
+          "raw_regularizer_to_ce": 3504.304266804153,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.5043041440026735e-08
+        },
+        {
+          "epoch": 9,
+          "classification_mean": 0.7948415279388428,
+          "regularizer_mean": 3578.220947265625,
+          "logged_total_loss_mean": 0.7948416471481323,
+          "weighted_regularizer_to_ce": 4.50180422321988e-08,
+          "raw_regularizer_to_ce": 4501.80422321988,
+          "weighted_regularizer_fraction_of_reconstructed_total": 4.501804020557477e-08
+        },
+        {
+          "epoch": 10,
+          "classification_mean": 0.7433568835258484,
+          "regularizer_mean": 4310.08447265625,
+          "logged_total_loss_mean": 0.7433569431304932,
+          "weighted_regularizer_to_ce": 5.798136222554233e-08,
+          "raw_regularizer_to_ce": 5798.136222554233,
+          "weighted_regularizer_fraction_of_reconstructed_total": 5.798135886370416e-08
+        },
+        {
+          "epoch": 11,
+          "classification_mean": 0.6931316256523132,
+          "regularizer_mean": 4916.39111328125,
+          "logged_total_loss_mean": 0.693131685256958,
+          "weighted_regularizer_to_ce": 7.093012252404993e-08,
+          "raw_regularizer_to_ce": 7093.012252404995,
+          "weighted_regularizer_fraction_of_reconstructed_total": 7.093011749296802e-08
+        },
+        {
+          "epoch": 12,
+          "classification_mean": 0.6549992561340332,
+          "regularizer_mean": 5085.78369140625,
+          "logged_total_loss_mean": 0.654999315738678,
+          "weighted_regularizer_to_ce": 7.764564072062916e-08,
+          "raw_regularizer_to_ce": 7764.564072062916,
+          "weighted_regularizer_fraction_of_reconstructed_total": 7.764563469178409e-08
+        },
+        {
+          "epoch": 13,
+          "classification_mean": 0.6322280168533325,
+          "regularizer_mean": 4843.962890625,
+          "logged_total_loss_mean": 0.6322281360626221,
+          "weighted_regularizer_to_ce": 7.661733997069489e-08,
+          "raw_regularizer_to_ce": 7661.733997069489,
+          "weighted_regularizer_fraction_of_reconstructed_total": 7.661733410047857e-08
+        },
+        {
+          "epoch": 14,
+          "classification_mean": 0.6063569188117981,
+          "regularizer_mean": 5600.1572265625,
+          "logged_total_loss_mean": 0.6063569784164429,
+          "weighted_regularizer_to_ce": 9.235743920488989e-08,
+          "raw_regularizer_to_ce": 9235.743920488989,
+          "weighted_regularizer_fraction_of_reconstructed_total": 9.235743067499409e-08
+        },
+        {
+          "epoch": 15,
+          "classification_mean": 0.4457131028175354,
+          "regularizer_mean": 4957.46728515625,
+          "logged_total_loss_mean": 0.44571319222450256,
+          "weighted_regularizer_to_ce": 1.1122552273689207e-07,
+          "raw_regularizer_to_ce": 11122.552273689207,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.1122551036577653e-07
+        },
+        {
+          "epoch": 16,
+          "classification_mean": 0.39041855931282043,
+          "regularizer_mean": 5790.70263671875,
+          "logged_total_loss_mean": 0.3904186487197876,
+          "weighted_regularizer_to_ce": 1.4832037306092782e-07,
+          "raw_regularizer_to_ce": 14832.037306092781,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.4832035106199802e-07
+        },
+        {
+          "epoch": 17,
+          "classification_mean": 0.36563611030578613,
+          "regularizer_mean": 6932.9541015625,
+          "logged_total_loss_mean": 0.3656361699104309,
+          "weighted_regularizer_to_ce": 1.896134956627884e-07,
+          "raw_regularizer_to_ce": 18961.34956627884,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.8961345970951748e-07
+        },
+        {
+          "epoch": 18,
+          "classification_mean": 0.3428076505661011,
+          "regularizer_mean": 7834.9765625,
+          "logged_total_loss_mean": 0.3428076505661011,
+          "weighted_regularizer_to_ce": 2.2855314196055956e-07,
+          "raw_regularizer_to_ce": 22855.31419605596,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.285530897240328e-07
+        },
+        {
+          "epoch": 19,
+          "classification_mean": 0.32707035541534424,
+          "regularizer_mean": 9099.7880859375,
+          "logged_total_loss_mean": 0.32707053422927856,
+          "weighted_regularizer_to_ce": 2.782211207855186e-07,
+          "raw_regularizer_to_ce": 27822.112078551865,
+          "weighted_regularizer_fraction_of_reconstructed_total": 2.782210433785481e-07
+        },
+        {
+          "epoch": 20,
+          "classification_mean": 0.3156953752040863,
+          "regularizer_mean": 10019.775390625,
+          "logged_total_loss_mean": 0.31569546461105347,
+          "weighted_regularizer_to_ce": 3.173874620161146e-07,
+          "raw_regularizer_to_ce": 31738.746201611462,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.1738736128134556e-07
+        },
+        {
+          "epoch": 21,
+          "classification_mean": 0.3011801540851593,
+          "regularizer_mean": 11249.28125,
+          "logged_total_loss_mean": 0.30118030309677124,
+          "weighted_regularizer_to_ce": 3.7350672338188797e-07,
+          "raw_regularizer_to_ce": 37350.6723381888,
+          "weighted_regularizer_fraction_of_reconstructed_total": 3.7350658387466767e-07
+        },
+        {
+          "epoch": 22,
+          "classification_mean": 0.29047611355781555,
+          "regularizer_mean": 12770.609375,
+          "logged_total_loss_mean": 0.2904762327671051,
+          "weighted_regularizer_to_ce": 4.3964404572144527e-07,
+          "raw_regularizer_to_ce": 43964.40457214453,
+          "weighted_regularizer_fraction_of_reconstructed_total": 4.396438524346433e-07
+        },
+        {
+          "epoch": 23,
+          "classification_mean": 0.27671751379966736,
+          "regularizer_mean": 14033.0732421875,
+          "logged_total_loss_mean": 0.2767176330089569,
+          "weighted_regularizer_to_ce": 5.071263126607481e-07,
+          "raw_regularizer_to_ce": 50712.631266074815,
+          "weighted_regularizer_fraction_of_reconstructed_total": 5.071260554837815e-07
+        },
+        {
+          "epoch": 24,
+          "classification_mean": 0.27118104696273804,
+          "regularizer_mean": 16183.287109375,
+          "logged_total_loss_mean": 0.27118125557899475,
+          "weighted_regularizer_to_ce": 5.967705815221918e-07,
+          "raw_regularizer_to_ce": 59677.058152219186,
+          "weighted_regularizer_fraction_of_reconstructed_total": 5.967702253872774e-07
+        },
+        {
+          "epoch": 25,
+          "classification_mean": 0.2314443290233612,
+          "regularizer_mean": 16535.41015625,
+          "logged_total_loss_mean": 0.23144444823265076,
+          "weighted_regularizer_to_ce": 7.144443860873761e-07,
+          "raw_regularizer_to_ce": 71444.43860873762,
+          "weighted_regularizer_fraction_of_reconstructed_total": 7.1444387565696e-07
+        },
+        {
+          "epoch": 26,
+          "classification_mean": 0.21360884606838226,
+          "regularizer_mean": 17051.359375,
+          "logged_total_loss_mean": 0.2136090248823166,
+          "weighted_regularizer_to_ce": 7.982515560025719e-07,
+          "raw_regularizer_to_ce": 79825.15560025719,
+          "weighted_regularizer_fraction_of_reconstructed_total": 7.982509187975339e-07
+        },
+        {
+          "epoch": 27,
+          "classification_mean": 0.21004317700862885,
+          "regularizer_mean": 17958.923828125,
+          "logged_total_loss_mean": 0.21004340052604675,
+          "weighted_regularizer_to_ce": 8.550110545788985e-07,
+          "raw_regularizer_to_ce": 85501.10545788985,
+          "weighted_regularizer_fraction_of_reconstructed_total": 8.5501032353562e-07
+        },
+        {
+          "epoch": 28,
+          "classification_mean": 0.20456689596176147,
+          "regularizer_mean": 18728.861328125,
+          "logged_total_loss_mean": 0.2045670598745346,
+          "weighted_regularizer_to_ce": 9.155372495668056e-07,
+          "raw_regularizer_to_ce": 91553.72495668057,
+          "weighted_regularizer_fraction_of_reconstructed_total": 9.155364113591177e-07
+        },
+        {
+          "epoch": 29,
+          "classification_mean": 0.20172126591205597,
+          "regularizer_mean": 19552.0078125,
+          "logged_total_loss_mean": 0.20172147452831268,
+          "weighted_regularizer_to_ce": 9.692586314139062e-07,
+          "raw_regularizer_to_ce": 96925.86314139061,
+          "weighted_regularizer_fraction_of_reconstructed_total": 9.692576919525221e-07
+        },
+        {
+          "epoch": 30,
+          "classification_mean": 0.196478933095932,
+          "regularizer_mean": 20202.150390625,
+          "logged_total_loss_mean": 0.19647908210754395,
+          "weighted_regularizer_to_ce": 1.028209491587639e-06,
+          "raw_regularizer_to_ce": 102820.9491587639,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.0282084343739674e-06
+        },
+        {
+          "epoch": 31,
+          "classification_mean": 0.19450147449970245,
+          "regularizer_mean": 20745.955078125,
+          "logged_total_loss_mean": 0.19450169801712036,
+          "weighted_regularizer_to_ce": 1.0666219951024964e-06,
+          "raw_regularizer_to_ce": 106662.19951024966,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.0666208574212295e-06
+        },
+        {
+          "epoch": 32,
+          "classification_mean": 0.18707050383090973,
+          "regularizer_mean": 21384.279296875,
+          "logged_total_loss_mean": 0.18707069754600525,
+          "weighted_regularizer_to_ce": 1.1431133641572878e-06,
+          "raw_regularizer_to_ce": 114311.33641572877,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.143112057450618e-06
+        },
+        {
+          "epoch": 33,
+          "classification_mean": 0.1878816932439804,
+          "regularizer_mean": 22101.818359375,
+          "logged_total_loss_mean": 0.1878819316625595,
+          "weighted_regularizer_to_ce": 1.1763689148082087e-06,
+          "raw_regularizer_to_ce": 117636.89148082088,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.176367530966013e-06
+        },
+        {
+          "epoch": 34,
+          "classification_mean": 0.1813308149576187,
+          "regularizer_mean": 22924.185546875,
+          "logged_total_loss_mean": 0.1813311129808426,
+          "weighted_regularizer_to_ce": 1.2642189664361746e-06,
+          "raw_regularizer_to_ce": 126421.89664361748,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.2642173681886002e-06
+        },
+        {
+          "epoch": 35,
+          "classification_mean": 0.18292315304279327,
+          "regularizer_mean": 23945.8203125,
+          "logged_total_loss_mean": 0.1829233318567276,
+          "weighted_regularizer_to_ce": 1.3090644849587784e-06,
+          "raw_regularizer_to_ce": 130906.44849587785,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.309062771311196e-06
+        },
+        {
+          "epoch": 36,
+          "classification_mean": 0.17742833495140076,
+          "regularizer_mean": 24979.142578125,
+          "logged_total_loss_mean": 0.17742860317230225,
+          "weighted_regularizer_to_ce": 1.4078440506679507e-06,
+          "raw_regularizer_to_ce": 140784.4050667951,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.40784206864587e-06
+        },
+        {
+          "epoch": 37,
+          "classification_mean": 0.17547573149204254,
+          "regularizer_mean": 24743.474609375,
+          "logged_total_loss_mean": 0.17547601461410522,
+          "weighted_regularizer_to_ce": 1.4100795818877701e-06,
+          "raw_regularizer_to_ce": 141007.95818877703,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.4100775935661466e-06
+        },
+        {
+          "epoch": 38,
+          "classification_mean": 0.17251895368099213,
+          "regularizer_mean": 24627.775390625,
+          "logged_total_loss_mean": 0.1725192368030548,
+          "weighted_regularizer_to_ce": 1.4275402710918742e-06,
+          "raw_regularizer_to_ce": 142754.02710918742,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.4275382332235576e-06
+        },
+        {
+          "epoch": 39,
+          "classification_mean": 0.171011283993721,
+          "regularizer_mean": 24335.6875,
+          "logged_total_loss_mean": 0.17101149260997772,
+          "weighted_regularizer_to_ce": 1.4230457155618764e-06,
+          "raw_regularizer_to_ce": 142304.57155618764,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.4230436905056495e-06
+        },
+        {
+          "epoch": 40,
+          "classification_mean": 0.1718258559703827,
+          "regularizer_mean": 24768.431640625,
+          "logged_total_loss_mean": 0.1718260496854782,
+          "weighted_regularizer_to_ce": 1.441484548454354e-06,
+          "raw_regularizer_to_ce": 144148.45484543542,
+          "weighted_regularizer_fraction_of_reconstructed_total": 1.4414824705796456e-06
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "name": "trial-0-lambda-1e-08",
+      "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\results.json",
+      "reason": "No correction of a successful matching undefended attack"
+    },
+    {
+      "name": "trial-0-lambda-1e-05",
+      "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\results.json",
+      "reason": "numerical failure"
+    },
+    {
+      "name": "trial-0-lambda-1e-07",
+      "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\results.json",
+      "reason": "numerical failure"
+    },
+    {
+      "name": "trial-0-lambda-1e-07",
+      "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\results.json",
+      "reason": "No correction of a successful matching undefended attack"
+    }
+  ]
+}

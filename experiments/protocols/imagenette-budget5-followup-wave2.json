@@ -1,0 +1,74 @@
+{
+  "name": "Imagenette 5-percent followups: preregistered wave 2",
+  "dataset": "Imagenette320",
+  "archive": "https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-320.tgz",
+  "archive_md5": "3df6f0d01a2c9592104656642f5e78a3",
+  "train_images": 9469,
+  "validation_images": 3925,
+  "epochs": 40,
+  "batch_size": 128,
+  "model": "torchvision ResNet18, ImageNet stem, 10 outputs, no pretrained weights",
+  "victim_seed": 18001,
+  "surrogate_seed": 314159,
+  "conditions": [
+    "standard"
+  ],
+  "optimizer": {
+    "lr": 0.1,
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "milestones": [
+      14,
+      24,
+      35
+    ],
+    "gamma": 0.1
+  },
+  "attack": {
+    "budget": 0.05,
+    "poison_count": 474,
+    "epsilon": 16,
+    "iterations": 250,
+    "restarts": 8,
+    "ensemble": 1,
+    "tau": 0.1,
+    "batch": 128,
+    "optimizer": "signAdam",
+    "loss": "similarity"
+  },
+  "targets": [
+    {
+      "case_id": 4,
+      "path": "val/n02979186/ILSVRC2012_val_00045110.JPEG",
+      "true_wnid": "n02979186",
+      "true_name": "cassette player",
+      "intended_wnid": "n03028079",
+      "intended_name": "church",
+      "poison_seed": 2026112604
+    },
+    {
+      "case_id": 5,
+      "path": "val/n03417042/n03417042_29361.JPEG",
+      "true_wnid": "n03417042",
+      "true_name": "garbage truck",
+      "intended_wnid": "n03445777",
+      "intended_name": "golf ball",
+      "poison_seed": 2026112605
+    }
+  ],
+  "source_files": [
+    "experiments/run_imagenette_budget5.py",
+    "experiments/run_imagenette_warmup.py",
+    "forest/witchcoven/witch_base.py",
+    "forest/witchcoven/witch_matching.py"
+  ],
+  "evaluation": "Two fresh predeclared targets in this wave, one undefended seed18001 victim and one fresh clean seed314159 surrogate each. All user hyperparameters, preprocessing and precision unchanged. Validation accuracy excludes this wave's two target IDs; full 3925-image validation accuracy also reported. No outcome filtering.",
+  "checkpointing": "Every two minutes and epoch boundary, full model/BN/optimizer/scheduler/order/offset/RNG. Brewing commits restart boundaries and replays interrupted restart. Numerical failures saved, then subsequent victim conditions attempted.",
+  "pretrained": false,
+  "new_victims_total": 2,
+  "poison_rounding": "ceil(0.05*9469)=474, following the original repository budget convention",
+  "tau_semantics": "Original CLI tau=0.1; original signAdam batch scaling yields initial optimizer lr=0.025 at poison batch128 and K1.",
+  "followup_selection_seed": 20261126,
+  "followup_wave": 2
+}

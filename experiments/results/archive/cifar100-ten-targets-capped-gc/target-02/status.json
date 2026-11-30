@@ -1,0 +1,27 @@
+{
+  "phase": "training",
+  "condition": "target-02-capped-gc",
+  "epoch": 9,
+  "epochs": 40,
+  "processed": 12288,
+  "train_images": 50000,
+  "lambda_weight": 1e-07,
+  "metrics": {
+    "classification": 1.4574910402297974,
+    "regularizer": 1839.537353515625,
+    "loss": 1.4576749801635742,
+    "inner_initial": 56.979068756103516,
+    "inner_maximized": 1839.537353515625,
+    "ce_gradient_norm": 4.4121624889798134,
+    "weighted_regularizer_gradient_norm": 0.0016610366943235874,
+    "regularizer_to_ce_gradient_ratio": 0.00037646770681549737,
+    "gradient_cosine": -0.017060971259159813,
+    "update_proposed_norm": 1.1250062253917734,
+    "update_applied_norm": 0.09999999946328722,
+    "update_cap": 0.1,
+    "update_scale": 0.08888839700880401,
+    "update_cap_active": 1.0,
+    "optimizer_momentum_norm": 9.5459360469618
+  },
+  "pid": 1080644
+}

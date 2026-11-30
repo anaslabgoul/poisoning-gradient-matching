@@ -1,0 +1,31 @@
+{
+  "host": "liparis",
+  "job_id": 3824,
+  "remote_checkout": "~/poisoning-gradient-new-target",
+  "remote_output": "~/poisoning-gradient-new-target/artifacts/bilevel-new-target-2000000000",
+  "commit": "674ca6ad194603ecd62c00fda2d599dd57aba097",
+  "branch": "codex/bilevel-new-target-confidence",
+  "tmux_socket": "wb-new-target",
+  "tmux_session": "new-target",
+  "case_key": 2000000000,
+  "target_id": 8745,
+  "true_class": "dog",
+  "intended_class": "frog",
+  "seed": 18001,
+  "lambdas": [
+    1e-10,
+    1e-08,
+    1e-07,
+    1e-06,
+    1e-05
+  ],
+  "new_victim_models": 6,
+  "local_checks_passed": 29,
+  "remote_checks_passed": 30,
+  "hard_stop_utc": "2026-11-15T05:00:00+00:00",
+  "status_at_launch": {
+    "phase": "brewing",
+    "case_key": 2000000000,
+    "target_id": 8745
+  }
+}

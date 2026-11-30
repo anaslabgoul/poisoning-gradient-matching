@@ -30,12 +30,26 @@ The ordinary classification forward alone updates BN running statistics.
             module.training = training
 
 
-def example_gradients(model, inputs, labels):
-    """Differentiable CE gradients for ALL trainable network parameters."""
+def example_gradients(model, inputs, labels, gradient_scope='all'):
+    """Differentiable per-example CE gradients, retaining the backbone graph.
+
+    ``last-weight`` selects only the last Linear weight for the comparison.
+    Other parameters are functional-call constants, not detached tensors: the
+    outer derivative still reaches the feature extractor and classifier bias.
+    """
+    if gradient_scope not in ('all', 'last-weight'):
+        raise ValueError('Unknown gradient comparison scope: '+gradient_scope)
     parameters = {k: p for k, p in model.named_parameters() if p.requires_grad}
+    if gradient_scope == 'last-weight':
+        heads = [(name, layer) for name, layer in model.named_modules()
+                 if isinstance(layer, torch.nn.Linear)]
+        if not heads or not heads[-1][1].weight.requires_grad:
+            raise ValueError('Last-weight consistency requires a trainable Linear head.')
+        name = (heads[-1][0]+'.' if heads[-1][0] else '')+'weight'
+        parameters = {name: parameters[name]}
     if not parameters:
         raise ValueError('Gradient consistency needs trainable parameters.')
-    constants = {k: p for k, p in model.named_parameters() if not p.requires_grad}
+    constants = {k: p for k, p in model.named_parameters() if k not in parameters}
     constants.update(dict(model.named_buffers()))
 
     def loss(params, image, label):
@@ -92,17 +106,18 @@ def cap_gradient_ratio(ce_gradients, nominal_penalty_gradients, limit=1.):
     raise FloatingPointError('Could not enforce the requested rho bound after rounding.')
 
 
-def gradient_penalties(model, inputs, labels, pixel_delta, dm=0., ds=1.):
-    """One full-network squared gradient difference per example."""
+def gradient_penalties(model, inputs, labels, pixel_delta, dm=0., ds=1.,
+                       gradient_scope='all'):
+    """One squared gradient difference per example over the selected weights."""
     changed = (inputs * ds + dm + pixel_delta).clamp(0, 1)
     changed = (changed - dm) / ds
-    return squared_difference(example_gradients(model, inputs, labels),
-                              example_gradients(model, changed, labels))
+    return squared_difference(example_gradients(model, inputs, labels, gradient_scope),
+                              example_gradients(model, changed, labels, gradient_scope))
 
 
 def maximize_gradient_difference(model, inputs, labels, radius=16., steps=3,
                                  step_size=None, dm=0., ds=1., generator=None,
-                                 initial_delta=None):
+                                 initial_delta=None, gradient_scope='all'):
     """Best-of-trajectory per-example projected sign ascent in pixel space.
 
 Model parameters remain fixed. Autograd computes mixed input/parameter
@@ -125,14 +140,15 @@ training uses a Danskin-style update, without unrolling the ascent trajectory.
     else:
         delta = initial_delta.detach().clone()
     delta = torch.maximum(torch.minimum(delta, upper), lower).detach()
-    original = {key: value.detach() for key, value in example_gradients(model, inputs.detach(), labels).items()}
+    original = {key: value.detach() for key, value in
+                example_gradients(model, inputs.detach(), labels, gradient_scope).items()}
     best_delta = delta.clone()
     best_score = inputs.new_full((len(inputs),), -float('inf'))
     initial_score = None
     for iteration in range(steps + 1):
         delta.requires_grad_(iteration < steps)
         changed = (pixels + delta - dm) / ds
-        scores = squared_difference(original, example_gradients(model, changed, labels))
+        scores = squared_difference(original, example_gradients(model, changed, labels, gradient_scope))
         if not torch.isfinite(scores).all():
             raise FloatingPointError('Nonfinite full-network inner penalty.')
         if initial_score is None:
@@ -153,7 +169,7 @@ training uses a Danskin-style update, without unrolling the ascent trajectory.
 def bilevel_backward(model, inputs, labels, weight, radius=16., steps=3,
                      chunk_size=2, dm=0., ds=1., generator=None, step_size=None,
                      classification_bf16=False, regularizer_samples=None,
-                     gradient_diagnostics=False, rho_limit=None):
+                     gradient_diagnostics=False, rho_limit=None, gradient_scope='all'):
     """Accumulate exact outer CE + lambda * mean(full-gradient penalty) grads.
 
 Chunking changes memory use only, not the per-example objective. Classification
@@ -197,8 +213,9 @@ uses the ordinary training-mode batch; penalty branches use fixed BN buffers.
         for start in range(0, count, chunk_size):
             x, y = penalty_inputs[start:start+chunk_size], penalty_labels[start:start+chunk_size]
             delta, diagnostics = maximize_gradient_difference(
-                model, x, y, radius, steps, step_size, dm, ds, generator)
-            penalties = gradient_penalties(model, x, y, delta, dm, ds)
+                model, x, y, radius, steps, step_size, dm, ds, generator,
+                gradient_scope=gradient_scope)
+            penalties = gradient_penalties(model, x, y, delta, dm, ds, gradient_scope)
             if not torch.isfinite(penalties).all():
                 raise FloatingPointError('Nonfinite outer full-network penalty.')
             (weight * penalties.sum() / count).backward()

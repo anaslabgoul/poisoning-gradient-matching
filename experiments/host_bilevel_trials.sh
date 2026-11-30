@@ -45,7 +45,7 @@ if [[ "${1:-}" == "controller" ]]; then
         # --wait keeps this controller attached to its own submitted slice.
         # Python exits 75 only after atomically checkpointing its exact position.
         sbatch --wait --parsable --job-name="${WB_JOB_NAME:-wb-bilevel-r18}" --partition=SallesInfo \
-            --nodelist=liparis --exclusive --nodes=1 --ntasks=1 --cpus-per-task=4 \
+            --nodelist="${WB_NODE:-liparis}" --exclusive --nodes=1 --ntasks=1 --cpus-per-task=4 \
             --mem=12G --time=02:00:00 --export=ALL \
             --output="$WB_ROOT/scheduler/slurm-%j.log" \
             "$PWD/experiments/host_bilevel_trials.sh" worker \

@@ -1,0 +1,103 @@
+{
+  "host": "test-253",
+  "baseline_attack_success_rate": 0.7142857142857143,
+  "baseline_mean_validation_accuracy": 0.8178971894568224,
+  "rows": [
+    {
+      "case_id": 1,
+      "host": "test-253",
+      "target": "val/n03028079/n03028079_6831.JPEG",
+      "baseline_attack_success": 1,
+      "baseline_validation_accuracy": 0.8111620795107034,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1152,
+      "metrics": {
+        "classification": 5877296.5,
+        "regularizer": 1.4613831872449818e+32,
+        "loss": 1.4613832320292492e+25,
+        "inner_initial": 1.1239884860277688e+29,
+        "inner_maximized": 1.4613831872449818e+32,
+        "ce_gradient_norm": 13789134.39261436,
+        "weighted_regularizer_gradient_norm": 133491974332312110000,
+        "regularizer_to_ce_gradient_ratio": 9680953896845.92,
+        "gradient_cosine": -3.904892210590757e-8,
+        "lambda_effective": 1e-7,
+        "weighted_regularizer": 1.4613831872449818e+25
+      },
+      "error": "Nonfinite classification loss."
+    },
+    {
+      "case_id": 5,
+      "host": "test-253",
+      "target": "val/n03028079/n03028079_29612.JPEG",
+      "baseline_attack_success": 1,
+      "baseline_validation_accuracy": 0.8193170234454639,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 896,
+      "metrics": {
+        "classification": 48.632469177246094,
+        "regularizer": 279079554290104140000,
+        "loss": 27907955097600,
+        "inner_initial": 550821000137146400,
+        "inner_maximized": 279079554290104140000,
+        "ce_gradient_norm": 60.949713529219835,
+        "weighted_regularizer_gradient_norm": 1437465674240.004,
+        "regularizer_to_ce_gradient_ratio": 23584453330.545517,
+        "gradient_cosine": 0.002689541823418146,
+        "lambda_effective": 1e-7,
+        "weighted_regularizer": 27907955429010.414
+      },
+      "error": "Nonfinite full-network inner penalty."
+    },
+    {
+      "case_id": 9,
+      "host": "test-253",
+      "target": "val/n03394916/n03394916_56850.JPEG",
+      "baseline_attack_success": 1,
+      "baseline_validation_accuracy": 0.8356269113149847,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1152,
+      "metrics": {
+        "classification": 189.41561889648438,
+        "regularizer": 7.874794348596594e+22,
+        "loss": 7874794619928576,
+        "inner_initial": 12310662149184684000,
+        "inner_maximized": 7.874794348596594e+22,
+        "ce_gradient_norm": 427.7642695387311,
+        "weighted_regularizer_gradient_norm": 162727132939338,
+        "regularizer_to_ce_gradient_ratio": 380413102559.5259,
+        "gradient_cosine": 0.00010041183707210118,
+        "lambda_effective": 1e-7,
+        "weighted_regularizer": 7874794348596594
+      },
+      "error": "Nonfinite parameter or BatchNorm state after update."
+    },
+    {
+      "case_id": 13,
+      "host": "test-253",
+      "target": "val/n02979186/n02979186_6122.JPEG",
+      "baseline_attack_success": 0,
+      "baseline_validation_accuracy": 0.7976554536187563,
+      "status": "training",
+      "epoch": 3,
+      "processed": 3712,
+      "metrics": {
+        "classification": 2.0902278423309326,
+        "regularizer": 2.542940855026245,
+        "loss": 2.0902280807495117,
+        "inner_initial": 0.015233442187309265,
+        "inner_maximized": 2.542940855026245,
+        "ce_gradient_norm": 0.35396063763376445,
+        "weighted_regularizer_gradient_norm": 0.0000022501231561647864,
+        "regularizer_to_ce_gradient_ratio": 0.00000635698695540531,
+        "gradient_cosine": 0.27648675579531246,
+        "lambda_effective": 1e-7,
+        "weighted_regularizer": 2.542940855026245e-7
+      },
+      "error": null
+    }
+  ]
+}

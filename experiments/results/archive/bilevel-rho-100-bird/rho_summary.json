@@ -1,0 +1,16 @@
+{
+  "rho_limit": 100.0,
+  "updates": 15,
+  "maximum_rho": 99.99999998597856,
+  "cap_fraction": 0.6,
+  "epochs": [
+    {
+      "epoch": 1,
+      "updates": 15,
+      "maximum_rho": 99.99999998597856,
+      "maximum_uncontrolled_rho": 4441505037730966.0,
+      "mean_lambda": 4.008472327343016e-08,
+      "cap_fraction": 0.6
+    }
+  ]
+}

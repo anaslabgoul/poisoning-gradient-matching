@@ -1,0 +1,167 @@
+{
+  "host": "lieu",
+  "condition": "last-delayed-gc-1e3",
+  "protocol_sha256": "7c1ff81e136b65b43470d94a5f11f5601cfca91c4287d7495e5db83c5ca4c502",
+  "jobs": [
+    {
+      "case_id": 0,
+      "method": "delayed-gc",
+      "job_id": "3813",
+      "depends_on": null,
+      "victim_seed": 202611277919,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 1,
+      "method": "delayed-gc",
+      "job_id": "3814",
+      "depends_on": "3813",
+      "victim_seed": 202611277920,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 2,
+      "method": "delayed-gc",
+      "job_id": "3815",
+      "depends_on": "3814",
+      "victim_seed": 202611277921,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 3,
+      "method": "delayed-gc",
+      "job_id": "3816",
+      "depends_on": "3815",
+      "victim_seed": 202611277922,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 4,
+      "method": "delayed-gc",
+      "job_id": "3817",
+      "depends_on": "3816",
+      "victim_seed": 202611277923,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 5,
+      "method": "delayed-gc",
+      "job_id": "3818",
+      "depends_on": "3817",
+      "victim_seed": 202611277924,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 6,
+      "method": "delayed-gc",
+      "job_id": "3819",
+      "depends_on": "3818",
+      "victim_seed": 202611277925,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 7,
+      "method": "delayed-gc",
+      "job_id": "3820",
+      "depends_on": "3819",
+      "victim_seed": 202611277926,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 8,
+      "method": "delayed-gc",
+      "job_id": "3821",
+      "depends_on": "3820",
+      "victim_seed": 202611277927,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 9,
+      "method": "delayed-gc",
+      "job_id": "3822",
+      "depends_on": "3821",
+      "victim_seed": 202611277928,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 10,
+      "method": "delayed-gc",
+      "job_id": "3823",
+      "depends_on": "3822",
+      "victim_seed": 202611277929,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 11,
+      "method": "delayed-gc",
+      "job_id": "3824",
+      "depends_on": "3823",
+      "victim_seed": 202611277930,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 12,
+      "method": "delayed-gc",
+      "job_id": "3825",
+      "depends_on": "3824",
+      "victim_seed": 202611277931,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 13,
+      "method": "delayed-gc",
+      "job_id": "3826",
+      "depends_on": "3825",
+      "victim_seed": 202611277932,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 14,
+      "method": "delayed-gc",
+      "job_id": "3827",
+      "depends_on": "3826",
+      "victim_seed": 202611277933,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 15,
+      "method": "delayed-gc",
+      "job_id": "3828",
+      "depends_on": "3827",
+      "victim_seed": 202611277934,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 16,
+      "method": "delayed-gc",
+      "job_id": "3829",
+      "depends_on": "3828",
+      "victim_seed": 202611277935,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 17,
+      "method": "delayed-gc",
+      "job_id": "3830",
+      "depends_on": "3829",
+      "victim_seed": 202611277936,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 18,
+      "method": "delayed-gc",
+      "job_id": "3831",
+      "depends_on": "3830",
+      "victim_seed": 202611277937,
+      "lambda_max": 0.001
+    },
+    {
+      "case_id": 19,
+      "method": "delayed-gc",
+      "job_id": "3832",
+      "depends_on": "3831",
+      "victim_seed": 202611277938,
+      "lambda_max": 0.001
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "request": "Stop experiments and all experiment processes under this account on gardon",
+  "checked_utc": "2026-11-23T09:32:23.620247+00:00",
+  "host": "gardon.polytechnique.fr",
+  "user": "anas.labgoul",
+  "scheduler_jobs": "",
+  "gpu_processes": "",
+  "already_stopped_on_inspection": true,
+  "final_checked_utc": "2026-11-23T09:36:28.253173+00:00",
+  "final_scheduler_jobs": "",
+  "final_gpu_processes": "",
+  "final_user_processes": "    PID    PPID COMMAND\n1082491       1 /usr/lib/systemd/systemd --user\n1082492 1082491 (sd-pam)\n1082506 1082488 sshd-session: anas.labgoul@notty\n1082507 1082506 python3 -\n1082546 1082507 ps -u anas.labgoul -o pid,ppid,args\n"
+}

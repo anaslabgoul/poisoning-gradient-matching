@@ -1,0 +1,31 @@
+{
+  "completed": 4,
+  "interrupted": 6,
+  "completed_update_checks": [
+    {
+      "target_id": 4628,
+      "updates": 15640,
+      "cap_violations": 0,
+      "all_metrics_finite": true
+    },
+    {
+      "target_id": 9707,
+      "updates": 15640,
+      "cap_violations": 0,
+      "all_metrics_finite": true
+    },
+    {
+      "target_id": 5148,
+      "updates": 15640,
+      "cap_violations": 0,
+      "all_metrics_finite": true
+    },
+    {
+      "target_id": 1538,
+      "updates": 15640,
+      "cap_violations": 0,
+      "all_metrics_finite": true
+    }
+  ],
+  "archive_sha256": "d0e3ffd50a4e220fa172aa3901bac1b6d2f456fb8bc05d79614645b37273e48d"
+}

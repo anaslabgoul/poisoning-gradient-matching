@@ -1,0 +1,78 @@
+{
+  "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\ten-seed-target-7171\\rho-recorded-traces.json",
+  "metric": "Recorded norm of FP32 stored GC-gradient increment divided by CE gradient norm, before momentum and the full-update cap",
+  "seeds": [
+    18001,
+    18002,
+    18003,
+    18004,
+    18005,
+    18006,
+    18007,
+    18008,
+    18009,
+    18010
+  ],
+  "measurements": 320,
+  "measurements_per_seed": 32,
+  "total_updates_per_seed": 15640,
+  "logged_epoch_progress": 0.08184143222506395,
+  "logged_training_fraction": 0.0020460358056265983,
+  "aggregation": "Individual trajectories and pointwise median / 25th\u201375th percentiles; no smoothing.",
+  "missing": "No rho observations after update 32. Later values are not inferred from scalar losses or update scales.",
+  "minimum_recorded_rho": 8.319380534523064e-07,
+  "maximum_recorded_rho": 0.00035358650505487127,
+  "final_recorded_median": 0.00013462637702305388,
+  "sources": [
+    {
+      "seed": 18001,
+      "path": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-seed-study-20261120/artifacts/ten-seed-target-7171/seed-18001/gradients/seed-18001-capped-gc.jsonl",
+      "sha256": "bb895d74105e58aa99b9c3420213af964c51bb46e783506372f8b51e1b681fd4"
+    },
+    {
+      "seed": 18002,
+      "path": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-seed-study-20261120/artifacts/ten-seed-target-7171/seed-18002/gradients/seed-18002-capped-gc.jsonl",
+      "sha256": "7c3ccf2aff3a795f8ef126e2929de99489ad976800d6635f431c044fae271695"
+    },
+    {
+      "seed": 18003,
+      "path": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-seed-study-20261120/artifacts/ten-seed-target-7171/seed-18003/gradients/seed-18003-capped-gc.jsonl",
+      "sha256": "684dff60dce4a7cf18891befb7f7c1375b47e8c50ca9818df657d1d3ad9ce625"
+    },
+    {
+      "seed": 18004,
+      "path": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-seed-study-20261120/artifacts/ten-seed-target-7171/seed-18004/gradients/seed-18004-capped-gc.jsonl",
+      "sha256": "975593d3539c6e08d38b1d92b73eadbc4dfde3b073282111b453b2b0cbd7e2b5"
+    },
+    {
+      "seed": 18005,
+      "path": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-seed-study-20261120/artifacts/ten-seed-target-7171/seed-18005/gradients/seed-18005-capped-gc.jsonl",
+      "sha256": "1ee5fa5279fe6ea1b2084b7209522247354d226d0129f1221d7a524077c4a1a2"
+    },
+    {
+      "seed": 18006,
+      "path": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-seed-study-20261120/artifacts/ten-seed-target-7171/seed-18006/gradients/seed-18006-capped-gc.jsonl",
+      "sha256": "84d8a73523eb381bff705bfe6c00809c2c9b0c6ba1daef12c6a71cf0a176a89e"
+    },
+    {
+      "seed": 18007,
+      "path": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-seed-study-20261120/artifacts/ten-seed-target-7171/seed-18007/gradients/seed-18007-capped-gc.jsonl",
+      "sha256": "6407acdb3de8fd2b899ec5531dade684e4273e4f7c3466e8a064ebd26aca6266"
+    },
+    {
+      "seed": 18008,
+      "path": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-seed-study-20261120/artifacts/ten-seed-target-7171/seed-18008/gradients/seed-18008-capped-gc.jsonl",
+      "sha256": "54d4f8409553e63018e5a3665b4cd6e11e1f6534ea0035d48418d8262ebd0531"
+    },
+    {
+      "seed": 18009,
+      "path": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-seed-study-20261120/artifacts/ten-seed-target-7171/seed-18009/gradients/seed-18009-capped-gc.jsonl",
+      "sha256": "0acc625784f2888ccaa3978f2cca07a3e1a7c7d57ac255ae7f3fa99fb93ef0e8"
+    },
+    {
+      "seed": 18010,
+      "path": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-seed-study-20261120/artifacts/ten-seed-target-7171/seed-18010/gradients/seed-18010-capped-gc.jsonl",
+      "sha256": "2b503da29f75966e7678a4acac36e23f28cf21c5bb53c550a21553c9a164397d"
+    }
+  ]
+}

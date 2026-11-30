@@ -1,0 +1,166 @@
+{
+  "created_utc": "2026-11-26T21:02:20Z",
+  "current_jobs": [
+    284,
+    285
+  ],
+  "protocol_sha256": "8ef4e648b7fbeb8a54d28ceb12e4b247537d53ce1522f49e181d15b94031f605",
+  "remote_repo": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-imagenette-followups-20261126",
+  "root": "/Data/anas-imagenette-budget5-followups-20261126",
+  "selection": {
+    "selection_seed": 20261126,
+    "selection": "Four distinct true classes drawn uniformly without replacement from the eight classes not previously targeted; uniform image within each class, uniform different attacker label. No model predictions or outcomes inspected.",
+    "cases": [
+      {
+        "case_id": 2,
+        "host": "truite",
+        "local_target_index": 0,
+        "wave": 1,
+        "target_id": 12,
+        "path": "val/n01440764/n01440764_10110.JPEG",
+        "true_wnid": "n01440764",
+        "true_name": "tench",
+        "intended_wnid": "n02102040",
+        "intended_name": "English springer",
+        "poison_seed": 2026112602
+      },
+      {
+        "case_id": 3,
+        "host": "test-253",
+        "local_target_index": 1,
+        "wave": 1,
+        "target_id": 3346,
+        "path": "val/n03445777/n03445777_4062.JPEG",
+        "true_wnid": "n03445777",
+        "true_name": "golf ball",
+        "intended_wnid": "n03028079",
+        "intended_name": "church",
+        "poison_seed": 2026112603
+      },
+      {
+        "case_id": 4,
+        "host": "truite",
+        "local_target_index": 0,
+        "wave": 2,
+        "target_id": 792,
+        "path": "val/n02979186/ILSVRC2012_val_00045110.JPEG",
+        "true_wnid": "n02979186",
+        "true_name": "cassette player",
+        "intended_wnid": "n03028079",
+        "intended_name": "church",
+        "poison_seed": 2026112604
+      },
+      {
+        "case_id": 5,
+        "host": "test-253",
+        "local_target_index": 1,
+        "wave": 2,
+        "target_id": 2539,
+        "path": "val/n03417042/n03417042_29361.JPEG",
+        "true_wnid": "n03417042",
+        "true_name": "garbage truck",
+        "intended_wnid": "n03445777",
+        "intended_name": "golf ball",
+        "poison_seed": 2026112605
+      }
+    ]
+  },
+  "expected_new_victims": 4,
+  "victim_seed": 18001,
+  "jobs": [
+    {
+      "case_id": 2,
+      "job_id": "481",
+      "host": "truite",
+      "depends_on": [
+        284,
+        285
+      ],
+      "dependency_type": "afterany",
+      "protocol": "experiments/protocols/imagenette-budget5-followup-wave1.json",
+      "target": "val/n01440764/n01440764_10110.JPEG",
+      "true_label": "tench",
+      "intended_label": "English springer",
+      "local_target_index": 0
+    },
+    {
+      "case_id": 3,
+      "job_id": "482",
+      "host": "test-253",
+      "depends_on": [
+        284,
+        285
+      ],
+      "dependency_type": "afterany",
+      "protocol": "experiments/protocols/imagenette-budget5-followup-wave1.json",
+      "target": "val/n03445777/n03445777_4062.JPEG",
+      "true_label": "golf ball",
+      "intended_label": "church",
+      "local_target_index": 1
+    },
+    {
+      "case_id": 4,
+      "job_id": "483",
+      "host": "truite",
+      "depends_on": [
+        481
+      ],
+      "dependency_type": "afterany",
+      "protocol": "experiments/protocols/imagenette-budget5-followup-wave2.json",
+      "target": "val/n02979186/ILSVRC2012_val_00045110.JPEG",
+      "true_label": "cassette player",
+      "intended_label": "church",
+      "local_target_index": 0
+    },
+    {
+      "case_id": 5,
+      "job_id": "484",
+      "host": "test-253",
+      "depends_on": [
+        482
+      ],
+      "dependency_type": "afterany",
+      "protocol": "experiments/protocols/imagenette-budget5-followup-wave2.json",
+      "target": "val/n03417042/n03417042_29361.JPEG",
+      "true_label": "garbage truck",
+      "intended_label": "golf ball",
+      "local_target_index": 1
+    }
+  ],
+  "verified_utc": "2026-11-26T21:04:05Z",
+  "verification": [
+    {
+      "case_id": 2,
+      "job_id": "481",
+      "state": "PENDING",
+      "dependency": "afterany:284(unfulfilled),afterany:285(unfulfilled)",
+      "host": "truite",
+      "training_source_sha256": "afe6eb3bf237f5f143af39f6f3b0ed1468445bebb60a1138077fbea5b498fd9d"
+    },
+    {
+      "case_id": 3,
+      "job_id": "482",
+      "state": "PENDING",
+      "dependency": "afterany:284(unfulfilled),afterany:285(unfulfilled)",
+      "host": "test-253",
+      "training_source_sha256": "afe6eb3bf237f5f143af39f6f3b0ed1468445bebb60a1138077fbea5b498fd9d"
+    },
+    {
+      "case_id": 4,
+      "job_id": "483",
+      "state": "PENDING",
+      "dependency": "afterany:481(unfulfilled)",
+      "host": "truite",
+      "training_source_sha256": "afe6eb3bf237f5f143af39f6f3b0ed1468445bebb60a1138077fbea5b498fd9d"
+    },
+    {
+      "case_id": 5,
+      "job_id": "484",
+      "state": "PENDING",
+      "dependency": "afterany:482(unfulfilled)",
+      "host": "test-253",
+      "training_source_sha256": "afe6eb3bf237f5f143af39f6f3b0ed1468445bebb60a1138077fbea5b498fd9d"
+    }
+  ],
+  "status": "four_queued_verified"
+}

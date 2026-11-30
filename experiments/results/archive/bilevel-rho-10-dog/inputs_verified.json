@@ -1,0 +1,26 @@
+{
+  "frozen_files": {
+    "manifest.json": "cd0cc70abcd24c1ef82e61edeff2e372cb0b365d2f111b4aa34674e1ff1ccac2",
+    "case.json": "4e342807ef452a4721f3442deaa0e15ac717a5492b0d08b311177dc4e2d24de8",
+    "inputs_verified.json": "46bb2bb7c8d907817dc9cf6f2f26fefa72abbb58e43e27782632cc348a2af2b1",
+    "runs/trial-0-standard.json": "6c687dca2562ba869dfcf9a7a27098ce2963c6b52367577b4a10b61e16415bbf",
+    "models/trial-0-standard.pt": "ee5eced2b72d0c42a2d286733b0b2046fcfb686e01d7b5e601db70a4bae6fc6f",
+    "poisons/2000000000.pt": "7d7ca1883d6adea588c3638047aae186eb51b90eeee92cff29c3192764f391eb",
+    "poisons/2000000000.json": "6d1e9a093a60cb1de3144d3b00f31a15480ab2d8978f3fd3bb518b66d3776277"
+  },
+  "baseline_reused": true,
+  "new_poison_generation": false,
+  "source_retraining": false,
+  "comparison_seed": 18001,
+  "optimizer": {
+    "learning_rate": 0.1,
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "clipping": false,
+    "warmup": false,
+    "adaptive_lambda": true,
+    "update_rescaling": false
+  },
+  "regularizer_samples": 8
+}

@@ -1,0 +1,33 @@
+{
+  "host": "gardon",
+  "protocol_sha256": "a246fb8697dbaf546f9a39ed42b37b55db8b723dada558d400aa40bae30fc1e1",
+  "assigned_cases": [
+    2,
+    6,
+    10
+  ],
+  "created_utc": "2026-11-28T08:38:28Z",
+  "jobs": [
+    {
+      "case_id": 2,
+      "job_id": "766",
+      "depends_on": null,
+      "victim_seed": 202611277921,
+      "poison_sha256": "bbb3f14ba3b2fefa8c201501b24f9bf850e7486185219c8b46488d398af3fc60"
+    },
+    {
+      "case_id": 6,
+      "job_id": "769",
+      "depends_on": "766",
+      "victim_seed": 202611277925,
+      "poison_sha256": "9fc5e8c2adc6ebf5c9f158ff249400ea2e2317091b62c87d7876f68b0cf24604"
+    },
+    {
+      "case_id": 10,
+      "job_id": "770",
+      "depends_on": "769",
+      "victim_seed": 202611277929,
+      "poison_sha256": "a51e3d650bac0dd19321e7ade540af702ae1e0696102c493661e8a4d724ffde5"
+    }
+  ]
+}

@@ -1,0 +1,2716 @@
+{
+  "metric": "norm(applied lambda * regularizer gradient) / norm(classification gradient)",
+  "precision": "Logged FP64 norms of the FP32 accumulated gradient increment (total gradient minus CE gradient).",
+  "window": "Only the first 32 updates of epoch 1, or the available finite prefix before failure.",
+  "interpolation": "No smoothing, extrapolation, or reconstruction from loss values. Lines connect consecutive recorded updates.",
+  "runs": [
+    {
+      "study": "bilevel-dog-tiny-lambdas",
+      "name": "trial-0-lambda-1e-12",
+      "case_key": 2000000000,
+      "target_id": 8745,
+      "seed": 18001,
+      "lambda_weight": 1e-12,
+      "outcome": "attack succeeded",
+      "failure_batch": null,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log": "80b8a2054f398119949581de343b418848465b9796d28427bb92606025a689df",
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4062.log": "19d5a0d0fe5d085b05f8114a2903317fd05f38b34ab653c89ffef2f8bccea851"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.285585596221126,
+          "weighted_regularizer_gradient_norm": 1.270596648361588e-10,
+          "gradient_ratio": 2.4038900235954698e-11,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 120
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.647055670235913,
+          "weighted_regularizer_gradient_norm": 3.2805859550141145e-10,
+          "gradient_ratio": 3.0812142404637443e-11,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 121
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 16.495351584850003,
+          "weighted_regularizer_gradient_norm": 2.4140114302633606e-08,
+          "gradient_ratio": 1.4634495165780438e-09,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 122
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 22.303309115870064,
+          "weighted_regularizer_gradient_norm": 0.0005991227209550401,
+          "gradient_ratio": 2.686250357928862e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 123
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 33.87002053002611,
+          "weighted_regularizer_gradient_norm": 0.0005443799884821861,
+          "gradient_ratio": 1.6072620564241695e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 124
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 15.161182275448068,
+          "weighted_regularizer_gradient_norm": 32.773792836191426,
+          "gradient_ratio": 2.16169110302599,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 125
+        },
+        {
+          "epoch": 1,
+          "processed": 896,
+          "batch": 7,
+          "ce_gradient_norm": 17.69158390658352,
+          "weighted_regularizer_gradient_norm": 6.759377924795312e-07,
+          "gradient_ratio": 3.820674259855254e-08,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 126
+        },
+        {
+          "epoch": 1,
+          "processed": 1024,
+          "batch": 8,
+          "ce_gradient_norm": 18.210423643775794,
+          "weighted_regularizer_gradient_norm": 2.1186946704232455e-06,
+          "gradient_ratio": 1.16345160984072e-07,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 127
+        },
+        {
+          "epoch": 1,
+          "processed": 1152,
+          "batch": 9,
+          "ce_gradient_norm": 11.42762891614573,
+          "weighted_regularizer_gradient_norm": 0.00629159220192342,
+          "gradient_ratio": 0.000550559722238988,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 128
+        },
+        {
+          "epoch": 1,
+          "processed": 1280,
+          "batch": 10,
+          "ce_gradient_norm": 70.28137688519358,
+          "weighted_regularizer_gradient_norm": 0.3007901323828115,
+          "gradient_ratio": 0.0042797985143939316,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 129
+        },
+        {
+          "epoch": 1,
+          "processed": 1408,
+          "batch": 11,
+          "ce_gradient_norm": 11.101663943318824,
+          "weighted_regularizer_gradient_norm": 3.918389659779496,
+          "gradient_ratio": 0.3529551677825423,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 130
+        },
+        {
+          "epoch": 1,
+          "processed": 1536,
+          "batch": 12,
+          "ce_gradient_norm": 6.12981142246363,
+          "weighted_regularizer_gradient_norm": 0.4986111800749383,
+          "gradient_ratio": 0.08134200968201101,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 131
+        },
+        {
+          "epoch": 1,
+          "processed": 1664,
+          "batch": 13,
+          "ce_gradient_norm": 17.2384090372318,
+          "weighted_regularizer_gradient_norm": 0.12373867429349626,
+          "gradient_ratio": 0.007178079718739903,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 132
+        },
+        {
+          "epoch": 1,
+          "processed": 1792,
+          "batch": 14,
+          "ce_gradient_norm": 4.425648802442687,
+          "weighted_regularizer_gradient_norm": 13.599655507827519,
+          "gradient_ratio": 3.0729179189097295,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 133
+        },
+        {
+          "epoch": 1,
+          "processed": 1920,
+          "batch": 15,
+          "ce_gradient_norm": 13.879933136171523,
+          "weighted_regularizer_gradient_norm": 2.4175459243878304e-06,
+          "gradient_ratio": 1.7417561746660242e-07,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 134
+        },
+        {
+          "epoch": 1,
+          "processed": 2048,
+          "batch": 16,
+          "ce_gradient_norm": 2.461228902918585,
+          "weighted_regularizer_gradient_norm": 0.00012341433432741164,
+          "gradient_ratio": 5.014337926109349e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 135
+        },
+        {
+          "epoch": 1,
+          "processed": 2176,
+          "batch": 17,
+          "ce_gradient_norm": 2.155182158566851,
+          "weighted_regularizer_gradient_norm": 5.362789992882155e-05,
+          "gradient_ratio": 2.4883233055568224e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 136
+        },
+        {
+          "epoch": 1,
+          "processed": 2304,
+          "batch": 18,
+          "ce_gradient_norm": 2.987452633296243,
+          "weighted_regularizer_gradient_norm": 3.995139175487879e-05,
+          "gradient_ratio": 1.3373062826036483e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 137
+        },
+        {
+          "epoch": 1,
+          "processed": 2432,
+          "batch": 19,
+          "ce_gradient_norm": 1.7200014868058282,
+          "weighted_regularizer_gradient_norm": 6.363571937879581e-06,
+          "gradient_ratio": 3.6997479285306963e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 138
+        },
+        {
+          "epoch": 1,
+          "processed": 2560,
+          "batch": 20,
+          "ce_gradient_norm": 0.7446391067642661,
+          "weighted_regularizer_gradient_norm": 4.449536869278175e-06,
+          "gradient_ratio": 5.975427329640351e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 139
+        },
+        {
+          "epoch": 1,
+          "processed": 2688,
+          "batch": 21,
+          "ce_gradient_norm": 1.5105567514725449,
+          "weighted_regularizer_gradient_norm": 2.967221139797034e-06,
+          "gradient_ratio": 1.9643228477874005e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 140
+        },
+        {
+          "epoch": 1,
+          "processed": 2816,
+          "batch": 22,
+          "ce_gradient_norm": 0.1866672699265903,
+          "weighted_regularizer_gradient_norm": 1.8557762350197538e-06,
+          "gradient_ratio": 9.941626273044897e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 141
+        },
+        {
+          "epoch": 1,
+          "processed": 2944,
+          "batch": 23,
+          "ce_gradient_norm": 1.0779737911640668,
+          "weighted_regularizer_gradient_norm": 9.115249963511026e-08,
+          "gradient_ratio": 8.455910559446701e-08,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 142
+        },
+        {
+          "epoch": 1,
+          "processed": 3072,
+          "batch": 24,
+          "ce_gradient_norm": 71.8690965866225,
+          "weighted_regularizer_gradient_norm": 5.621904336746362e-06,
+          "gradient_ratio": 7.822422437118551e-08,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 143
+        },
+        {
+          "epoch": 1,
+          "processed": 3200,
+          "batch": 25,
+          "ce_gradient_norm": 1.912374136941533,
+          "weighted_regularizer_gradient_norm": 0.02035648136337938,
+          "gradient_ratio": 0.010644612353906634,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 144
+        },
+        {
+          "epoch": 1,
+          "processed": 3328,
+          "batch": 26,
+          "ce_gradient_norm": 1.5137010004405427,
+          "weighted_regularizer_gradient_norm": 0.023721906394655063,
+          "gradient_ratio": 0.01567146113251634,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 145
+        },
+        {
+          "epoch": 1,
+          "processed": 3456,
+          "batch": 27,
+          "ce_gradient_norm": 2.2009058800703567,
+          "weighted_regularizer_gradient_norm": 0.010286117323077253,
+          "gradient_ratio": 0.004673583462255293,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 146
+        },
+        {
+          "epoch": 1,
+          "processed": 3584,
+          "batch": 28,
+          "ce_gradient_norm": 1.0042051459024721,
+          "weighted_regularizer_gradient_norm": 0.0024005336050682423,
+          "gradient_ratio": 0.002390481282498209,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 147
+        },
+        {
+          "epoch": 1,
+          "processed": 3712,
+          "batch": 29,
+          "ce_gradient_norm": 1.468301531627278,
+          "weighted_regularizer_gradient_norm": 0.0008065948086021417,
+          "gradient_ratio": 0.0005493386686780984,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 148
+        },
+        {
+          "epoch": 1,
+          "processed": 3840,
+          "batch": 30,
+          "ce_gradient_norm": 2.130267935266772,
+          "weighted_regularizer_gradient_norm": 0.00033559760137556375,
+          "gradient_ratio": 0.00015753774246878344,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 149
+        },
+        {
+          "epoch": 1,
+          "processed": 3968,
+          "batch": 31,
+          "ce_gradient_norm": 0.5218601194917858,
+          "weighted_regularizer_gradient_norm": 0.0001246680671297413,
+          "gradient_ratio": 0.00023889173070199246,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 150
+        },
+        {
+          "epoch": 1,
+          "processed": 4096,
+          "batch": 32,
+          "ce_gradient_norm": 0.6116481090775047,
+          "weighted_regularizer_gradient_norm": 4.481124876159726e-05,
+          "gradient_ratio": 7.326311991576683e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 151
+        }
+      ]
+    },
+    {
+      "study": "bilevel-dog-tiny-lambdas",
+      "name": "trial-0-lambda-1e-11",
+      "case_key": 2000000000,
+      "target_id": 8745,
+      "seed": 18001,
+      "lambda_weight": 1e-11,
+      "outcome": "attack blocked",
+      "failure_batch": null,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log": "80b8a2054f398119949581de343b418848465b9796d28427bb92606025a689df",
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4062.log": "19d5a0d0fe5d085b05f8114a2903317fd05f38b34ab653c89ffef2f8bccea851"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.285585600977166,
+          "weighted_regularizer_gradient_norm": 3.5848466845258486e-09,
+          "gradient_ratio": 6.782307496567845e-10,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 4
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.651136645927279,
+          "weighted_regularizer_gradient_norm": 1.067668264560133e-08,
+          "gradient_ratio": 1.0023984294374649e-09,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 5
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 16.550123722627127,
+          "weighted_regularizer_gradient_norm": 5.376406392597617e-07,
+          "gradient_ratio": 3.248559637803226e-08,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 6
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 22.674330099273128,
+          "weighted_regularizer_gradient_norm": 0.006059157770823851,
+          "gradient_ratio": 0.0002672254370601268,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 7
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 32.83439511525748,
+          "weighted_regularizer_gradient_norm": 0.048567471842808574,
+          "gradient_ratio": 0.0014791645063758233,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 8
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 12.609107925799012,
+          "weighted_regularizer_gradient_norm": 366.05062326959785,
+          "gradient_ratio": 29.030651924283692,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 9
+        },
+        {
+          "epoch": 1,
+          "processed": 896,
+          "batch": 7,
+          "ce_gradient_norm": 64.44920422030373,
+          "weighted_regularizer_gradient_norm": 6.452251668331555e-05,
+          "gradient_ratio": 1.0011375231688076e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 10
+        },
+        {
+          "epoch": 1,
+          "processed": 1024,
+          "batch": 8,
+          "ce_gradient_norm": 22.391023645991744,
+          "weighted_regularizer_gradient_norm": 0.0010130408315967986,
+          "gradient_ratio": 4.52431674233949e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 11
+        },
+        {
+          "epoch": 1,
+          "processed": 1152,
+          "batch": 9,
+          "ce_gradient_norm": 18.53103622862148,
+          "weighted_regularizer_gradient_norm": 0.006980691372839087,
+          "gradient_ratio": 0.00037670269955315816,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 12
+        },
+        {
+          "epoch": 1,
+          "processed": 1280,
+          "batch": 10,
+          "ce_gradient_norm": 17.060931496125736,
+          "weighted_regularizer_gradient_norm": 0.04392233556173388,
+          "gradient_ratio": 0.0025744394772177557,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 13
+        },
+        {
+          "epoch": 1,
+          "processed": 1408,
+          "batch": 11,
+          "ce_gradient_norm": 12.079822208182389,
+          "weighted_regularizer_gradient_norm": 0.3757372911096362,
+          "gradient_ratio": 0.03110453818228606,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 14
+        },
+        {
+          "epoch": 1,
+          "processed": 1536,
+          "batch": 12,
+          "ce_gradient_norm": 11.610323063791448,
+          "weighted_regularizer_gradient_norm": 0.10546747538424,
+          "gradient_ratio": 0.009083939766771547,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 15
+        },
+        {
+          "epoch": 1,
+          "processed": 1664,
+          "batch": 13,
+          "ce_gradient_norm": 6.999994604028055,
+          "weighted_regularizer_gradient_norm": 0.2428700799272172,
+          "gradient_ratio": 0.03469575244921772,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 16
+        },
+        {
+          "epoch": 1,
+          "processed": 1792,
+          "batch": 14,
+          "ce_gradient_norm": 6.466535229455079,
+          "weighted_regularizer_gradient_norm": 0.07233238772980378,
+          "gradient_ratio": 0.011185648135083165,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 17
+        },
+        {
+          "epoch": 1,
+          "processed": 1920,
+          "batch": 15,
+          "ce_gradient_norm": 5.636855638280614,
+          "weighted_regularizer_gradient_norm": 0.03479517750736302,
+          "gradient_ratio": 0.006172799117129147,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 18
+        },
+        {
+          "epoch": 1,
+          "processed": 2048,
+          "batch": 16,
+          "ce_gradient_norm": 4.7829935475907925,
+          "weighted_regularizer_gradient_norm": 0.031624480693867946,
+          "gradient_ratio": 0.006611859367821495,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 19
+        },
+        {
+          "epoch": 1,
+          "processed": 2176,
+          "batch": 17,
+          "ce_gradient_norm": 2.9736710497134125,
+          "weighted_regularizer_gradient_norm": 0.03765265517275929,
+          "gradient_ratio": 0.01266201087587952,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 20
+        },
+        {
+          "epoch": 1,
+          "processed": 2304,
+          "batch": 18,
+          "ce_gradient_norm": 4.045242263711758,
+          "weighted_regularizer_gradient_norm": 0.005387004539721301,
+          "gradient_ratio": 0.0013316889789385309,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 21
+        },
+        {
+          "epoch": 1,
+          "processed": 2432,
+          "batch": 19,
+          "ce_gradient_norm": 2.2532177463385117,
+          "weighted_regularizer_gradient_norm": 0.0023299914383736464,
+          "gradient_ratio": 0.0010340729129086135,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 22
+        },
+        {
+          "epoch": 1,
+          "processed": 2560,
+          "batch": 20,
+          "ce_gradient_norm": 1.416173387064001,
+          "weighted_regularizer_gradient_norm": 0.0027786104029591473,
+          "gradient_ratio": 0.00196205523161238,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 23
+        },
+        {
+          "epoch": 1,
+          "processed": 2688,
+          "batch": 21,
+          "ce_gradient_norm": 0.9133002539133337,
+          "weighted_regularizer_gradient_norm": 0.005265687620075111,
+          "gradient_ratio": 0.005765560227879659,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 24
+        },
+        {
+          "epoch": 1,
+          "processed": 2816,
+          "batch": 22,
+          "ce_gradient_norm": 0.9727101972628701,
+          "weighted_regularizer_gradient_norm": 0.0026206267344196254,
+          "gradient_ratio": 0.0026941495440202666,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 25
+        },
+        {
+          "epoch": 1,
+          "processed": 2944,
+          "batch": 23,
+          "ce_gradient_norm": 0.5893428428314234,
+          "weighted_regularizer_gradient_norm": 0.0005493751399391468,
+          "gradient_ratio": 0.0009321825939206172,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 26
+        },
+        {
+          "epoch": 1,
+          "processed": 3072,
+          "batch": 24,
+          "ce_gradient_norm": 0.8885246963256215,
+          "weighted_regularizer_gradient_norm": 0.0004959065858106757,
+          "gradient_ratio": 0.0005581235815520189,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 27
+        },
+        {
+          "epoch": 1,
+          "processed": 3200,
+          "batch": 25,
+          "ce_gradient_norm": 0.7648560102891508,
+          "weighted_regularizer_gradient_norm": 0.00047211336686160264,
+          "gradient_ratio": 0.0006172578374367772,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 28
+        },
+        {
+          "epoch": 1,
+          "processed": 3328,
+          "batch": 26,
+          "ce_gradient_norm": 0.5052478621600898,
+          "weighted_regularizer_gradient_norm": 7.907579210278211e-05,
+          "gradient_ratio": 0.00015650890983429167,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 29
+        },
+        {
+          "epoch": 1,
+          "processed": 3456,
+          "batch": 27,
+          "ce_gradient_norm": 0.35456004058636786,
+          "weighted_regularizer_gradient_norm": 8.631951751385338e-05,
+          "gradient_ratio": 0.00024345529002957867,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 30
+        },
+        {
+          "epoch": 1,
+          "processed": 3584,
+          "batch": 28,
+          "ce_gradient_norm": 0.43354321030909765,
+          "weighted_regularizer_gradient_norm": 6.70466847839649e-05,
+          "gradient_ratio": 0.00015464821773166163,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 31
+        },
+        {
+          "epoch": 1,
+          "processed": 3712,
+          "batch": 29,
+          "ce_gradient_norm": 0.36829456422552365,
+          "weighted_regularizer_gradient_norm": 0.0002650872866526396,
+          "gradient_ratio": 0.0007197697506344799,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 32
+        },
+        {
+          "epoch": 1,
+          "processed": 3840,
+          "batch": 30,
+          "ce_gradient_norm": 0.3175754500897924,
+          "weighted_regularizer_gradient_norm": 2.066809888924182e-05,
+          "gradient_ratio": 6.508090875222897e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 33
+        },
+        {
+          "epoch": 1,
+          "processed": 3968,
+          "batch": 31,
+          "ce_gradient_norm": 0.3330366324462165,
+          "weighted_regularizer_gradient_norm": 6.159949874389154e-05,
+          "gradient_ratio": 0.00018496313240808277,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 34
+        },
+        {
+          "epoch": 1,
+          "processed": 4096,
+          "batch": 32,
+          "ce_gradient_norm": 0.37174998877109006,
+          "weighted_regularizer_gradient_norm": 1.3224615700845992e-05,
+          "gradient_ratio": 3.557395050518541e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-dog-tiny-lambdas\\scheduler\\slurm-4055.log",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "study": "bilevel-new-target-2000000000",
+      "name": "trial-0-lambda-1e-10",
+      "case_key": 2000000000,
+      "target_id": 8745,
+      "seed": 18001,
+      "lambda_weight": 1e-10,
+      "outcome": "diverged",
+      "failure_batch": 9,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log": "51829fc7f4062e485ecbe4172dfb6c8af8fa62acc6a4ac41634b69f06931368d"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.28542540616339,
+          "weighted_regularizer_gradient_norm": 7.251906806735935e-08,
+          "gradient_ratio": 1.3720573557389365e-08,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 141
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.654954601540867,
+          "weighted_regularizer_gradient_norm": 1.8751537588595788e-07,
+          "gradient_ratio": 1.759889017817498e-08,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 142
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 16.63730079647046,
+          "weighted_regularizer_gradient_norm": 5.893557044673031e-06,
+          "gradient_ratio": 3.5423757235448467e-07,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 143
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 23.89073900374669,
+          "weighted_regularizer_gradient_norm": 0.046840445659776665,
+          "gradient_ratio": 0.001960610998782033,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 144
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 27.18448757031759,
+          "weighted_regularizer_gradient_norm": 0.1907916687618238,
+          "gradient_ratio": 0.007018402251221644,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 145
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 15.001929276097085,
+          "weighted_regularizer_gradient_norm": 2400.786178416913,
+          "gradient_ratio": 160.03182885564863,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 146
+        },
+        {
+          "epoch": 1,
+          "processed": 896,
+          "batch": 7,
+          "ce_gradient_norm": 79.81094857194144,
+          "weighted_regularizer_gradient_norm": 22672685.73275662,
+          "gradient_ratio": 284079.89302770287,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 147
+        },
+        {
+          "epoch": 1,
+          "processed": 1024,
+          "batch": 8,
+          "ce_gradient_norm": 1108079.2992604384,
+          "weighted_regularizer_gradient_norm": 3.5558009029529467e+18,
+          "gradient_ratio": 3208976925501.7964,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 148
+        }
+      ]
+    },
+    {
+      "study": "bilevel-new-target-2000000000",
+      "name": "trial-0-lambda-1e-08",
+      "case_key": 2000000000,
+      "target_id": 8745,
+      "seed": 18001,
+      "lambda_weight": 1e-08,
+      "outcome": "diverged",
+      "failure_batch": 8,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log": "51829fc7f4062e485ecbe4172dfb6c8af8fa62acc6a4ac41634b69f06931368d"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.285425387330974,
+          "weighted_regularizer_gradient_norm": 7.502050794137703e-06,
+          "gradient_ratio": 1.4193844855174612e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 152
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.655279620883704,
+          "weighted_regularizer_gradient_norm": 1.8882677298383004e-05,
+          "gradient_ratio": 1.7721428221718457e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 153
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 16.65436214105542,
+          "weighted_regularizer_gradient_norm": 0.0004422638871940591,
+          "gradient_ratio": 2.6555438355925647e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 154
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 24.20308437908602,
+          "weighted_regularizer_gradient_norm": 4.905541294603908,
+          "gradient_ratio": 0.20268248532996086,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 155
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 26.67669487692691,
+          "weighted_regularizer_gradient_norm": 0.073302795534603,
+          "gradient_ratio": 0.0027478214926094065,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 156
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 15.252392646025971,
+          "weighted_regularizer_gradient_norm": 3466.551721097726,
+          "gradient_ratio": 227.27920802648234,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 157
+        },
+        {
+          "epoch": 1,
+          "processed": 896,
+          "batch": 7,
+          "ce_gradient_norm": 130.97728799216705,
+          "weighted_regularizer_gradient_norm": 59681363808.473206,
+          "gradient_ratio": 455661929.8152088,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 158
+        }
+      ]
+    },
+    {
+      "study": "bilevel-new-target-2000000000",
+      "name": "trial-0-lambda-1e-07",
+      "case_key": 2000000000,
+      "target_id": 8745,
+      "seed": 18001,
+      "lambda_weight": 1e-07,
+      "outcome": "diverged",
+      "failure_batch": 11,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log": "51829fc7f4062e485ecbe4172dfb6c8af8fa62acc6a4ac41634b69f06931368d"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.285425397926798,
+          "weighted_regularizer_gradient_norm": 7.518705649903688e-05,
+          "gradient_ratio": 1.4225355735515427e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 162
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.657212901704936,
+          "weighted_regularizer_gradient_norm": 0.0001902933051742985,
+          "gradient_ratio": 1.7855822805590708e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 163
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 16.624673877810537,
+          "weighted_regularizer_gradient_norm": 0.005620303446886879,
+          "gradient_ratio": 0.0003380699969332012,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 164
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 21.861500566016993,
+          "weighted_regularizer_gradient_norm": 51.12503018279911,
+          "gradient_ratio": 2.3385874189382654,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 165
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 14.9783117260972,
+          "weighted_regularizer_gradient_norm": 0.07388435002662991,
+          "gradient_ratio": 0.0049327555319802025,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 166
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 21.497187353292276,
+          "weighted_regularizer_gradient_norm": 0.48937680353867746,
+          "gradient_ratio": 0.02276468988691815,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 167
+        },
+        {
+          "epoch": 1,
+          "processed": 896,
+          "batch": 7,
+          "ce_gradient_norm": 19.077143196347063,
+          "weighted_regularizer_gradient_norm": 20.164485107916093,
+          "gradient_ratio": 1.0569971038314183,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 168
+        },
+        {
+          "epoch": 1,
+          "processed": 1024,
+          "batch": 8,
+          "ce_gradient_norm": 35.67492712851892,
+          "weighted_regularizer_gradient_norm": 0.002950525929395653,
+          "gradient_ratio": 8.270587123461764e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 169
+        },
+        {
+          "epoch": 1,
+          "processed": 1152,
+          "batch": 9,
+          "ce_gradient_norm": 14.541320558550218,
+          "weighted_regularizer_gradient_norm": 1878.0132697983822,
+          "gradient_ratio": 129.15011826034743,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 170
+        },
+        {
+          "epoch": 1,
+          "processed": 1280,
+          "batch": 10,
+          "ce_gradient_norm": 442.93661536456506,
+          "weighted_regularizer_gradient_norm": 1.0822441319071616e+16,
+          "gradient_ratio": 24433386050426.33,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 171
+        }
+      ]
+    },
+    {
+      "study": "bilevel-new-target-2000000000",
+      "name": "trial-0-lambda-1e-06",
+      "case_key": 2000000000,
+      "target_id": 8745,
+      "seed": 18001,
+      "lambda_weight": 1e-06,
+      "outcome": "diverged",
+      "failure_batch": 10,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log": "51829fc7f4062e485ecbe4172dfb6c8af8fa62acc6a4ac41634b69f06931368d"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.285425414272349,
+          "weighted_regularizer_gradient_norm": 0.0007500150669070283,
+          "gradient_ratio": 0.0001419024975514263,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 175
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.650729103909525,
+          "weighted_regularizer_gradient_norm": 0.001991754459582839,
+          "gradient_ratio": 0.00018700639553884932,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 176
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 16.456420573741504,
+          "weighted_regularizer_gradient_norm": 0.057373312856349196,
+          "gradient_ratio": 0.0034863786203845728,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 177
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 22.42204829970972,
+          "weighted_regularizer_gradient_norm": 351.7092289736724,
+          "gradient_ratio": 15.685865281907619,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 178
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 53.127839615883836,
+          "weighted_regularizer_gradient_norm": 4.922901260672079,
+          "gradient_ratio": 0.09266142377075426,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 179
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 35.99529555660891,
+          "weighted_regularizer_gradient_norm": 355.4791737521804,
+          "gradient_ratio": 9.875712041122904,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 180
+        },
+        {
+          "epoch": 1,
+          "processed": 896,
+          "batch": 7,
+          "ce_gradient_norm": 30.294690896838226,
+          "weighted_regularizer_gradient_norm": 101.58438924900345,
+          "gradient_ratio": 3.353207649318037,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 181
+        },
+        {
+          "epoch": 1,
+          "processed": 1024,
+          "batch": 8,
+          "ce_gradient_norm": 33.936114211550716,
+          "weighted_regularizer_gradient_norm": 225735.43374545482,
+          "gradient_ratio": 6651.776109022583,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 182
+        },
+        {
+          "epoch": 1,
+          "processed": 1152,
+          "batch": 9,
+          "ce_gradient_norm": 1608.0642055030771,
+          "weighted_regularizer_gradient_norm": 2.8494458521943363e+18,
+          "gradient_ratio": 1771972687684381.0,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 183
+        }
+      ]
+    },
+    {
+      "study": "bilevel-new-target-2000000000",
+      "name": "trial-0-lambda-1e-05",
+      "case_key": 2000000000,
+      "target_id": 8745,
+      "seed": 18001,
+      "lambda_weight": 1e-05,
+      "outcome": "diverged",
+      "failure_batch": 6,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log": "51829fc7f4062e485ecbe4172dfb6c8af8fa62acc6a4ac41634b69f06931368d"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.2854254014360995,
+          "weighted_regularizer_gradient_norm": 0.007500252012945709,
+          "gradient_ratio": 0.0014190441531740888,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 187
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.672365565572099,
+          "weighted_regularizer_gradient_norm": 0.018967635853864812,
+          "gradient_ratio": 0.00177726631807407,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 188
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 16.30471448849846,
+          "weighted_regularizer_gradient_norm": 0.5434908336744928,
+          "gradient_ratio": 0.033333354843954964,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 189
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 14.995758559665056,
+          "weighted_regularizer_gradient_norm": 958.0097929832858,
+          "gradient_ratio": 63.88538393516813,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 190
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 353.2827650292509,
+          "weighted_regularizer_gradient_norm": 27780981232.14399,
+          "gradient_ratio": 78636672.89244579,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-new-target-2000000000\\scheduler\\slurm-3824.log",
+          "line": 191
+        }
+      ]
+    },
+    {
+      "study": "bilevel-small-lambda",
+      "name": "trial-0-lambda-1e-10",
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "seed": 18001,
+      "lambda_weight": 1e-10,
+      "outcome": "attack blocked",
+      "failure_batch": null,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-521.log": "4a05f26245d4e6107d0defe99bfd8202456d003db0c5b2c62304dd6dbc314f6a",
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log": "577ae14bab0511c974520c920e5bdfd804b67c9a9db99442282f2e45d68d7a04",
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log": "45c691b05a5ff0ddfda10bcf692d96d3fa588aa320f8ed62443546224794bbed"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.312673934216106,
+          "weighted_regularizer_gradient_norm": 7.45990488731942e-08,
+          "gradient_ratio": 1.4041714171980598e-08,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 8
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.91355835130695,
+          "weighted_regularizer_gradient_norm": 1.3231457865016376e-07,
+          "gradient_ratio": 1.2123871462538933e-08,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 9
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 17.852361777455766,
+          "weighted_regularizer_gradient_norm": 7.809295934245253e-06,
+          "gradient_ratio": 4.374376920877186e-07,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 10
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 12.917505642472387,
+          "weighted_regularizer_gradient_norm": 0.033343136278295424,
+          "gradient_ratio": 0.002581236440003103,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 11
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 9.342459297034972,
+          "weighted_regularizer_gradient_norm": 10.643917215169301,
+          "gradient_ratio": 1.1393057092094983,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 12
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 31.559058902440103,
+          "weighted_regularizer_gradient_norm": 0.0005528186280484613,
+          "gradient_ratio": 1.751695542498316e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 13
+        },
+        {
+          "epoch": 1,
+          "processed": 896,
+          "batch": 7,
+          "ce_gradient_norm": 17.248530544237447,
+          "weighted_regularizer_gradient_norm": 154.09971162097068,
+          "gradient_ratio": 8.934077672631293,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 14
+        },
+        {
+          "epoch": 1,
+          "processed": 1024,
+          "batch": 8,
+          "ce_gradient_norm": 53.25482157375807,
+          "weighted_regularizer_gradient_norm": 1.1998807300079052e-07,
+          "gradient_ratio": 2.2530931370149596e-09,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 15
+        },
+        {
+          "epoch": 1,
+          "processed": 1152,
+          "batch": 9,
+          "ce_gradient_norm": 21.58518219243968,
+          "weighted_regularizer_gradient_norm": 4.941942795097688e-06,
+          "gradient_ratio": 2.2895071030851103e-07,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 16
+        },
+        {
+          "epoch": 1,
+          "processed": 1280,
+          "batch": 10,
+          "ce_gradient_norm": 17.289462709030342,
+          "weighted_regularizer_gradient_norm": 2.8801805700682886e-05,
+          "gradient_ratio": 1.6658589214365586e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 17
+        },
+        {
+          "epoch": 1,
+          "processed": 1408,
+          "batch": 11,
+          "ce_gradient_norm": 10.7745023456082,
+          "weighted_regularizer_gradient_norm": 2.2509050931308444e-05,
+          "gradient_ratio": 2.089103534371903e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 18
+        },
+        {
+          "epoch": 1,
+          "processed": 1536,
+          "batch": 12,
+          "ce_gradient_norm": 11.707407510749015,
+          "weighted_regularizer_gradient_norm": 8.28726229498079e-06,
+          "gradient_ratio": 7.078648528610574e-07,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 19
+        },
+        {
+          "epoch": 1,
+          "processed": 1664,
+          "batch": 13,
+          "ce_gradient_norm": 10.598062609507874,
+          "weighted_regularizer_gradient_norm": 2.0584363243921177e-05,
+          "gradient_ratio": 1.942276055762707e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 20
+        },
+        {
+          "epoch": 1,
+          "processed": 1792,
+          "batch": 14,
+          "ce_gradient_norm": 10.373171976084254,
+          "weighted_regularizer_gradient_norm": 3.1679826896580416e-05,
+          "gradient_ratio": 3.054015393711728e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 21
+        },
+        {
+          "epoch": 1,
+          "processed": 1920,
+          "batch": 15,
+          "ce_gradient_norm": 5.978084703503114,
+          "weighted_regularizer_gradient_norm": 5.97058432720368e-05,
+          "gradient_ratio": 9.98745354629211e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 22
+        },
+        {
+          "epoch": 1,
+          "processed": 2048,
+          "batch": 16,
+          "ce_gradient_norm": 4.201158098036624,
+          "weighted_regularizer_gradient_norm": 0.0001307992969798533,
+          "gradient_ratio": 3.113410491287659e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 23
+        },
+        {
+          "epoch": 1,
+          "processed": 2176,
+          "batch": 17,
+          "ce_gradient_norm": 2.506114064308609,
+          "weighted_regularizer_gradient_norm": 0.0005206842949826398,
+          "gradient_ratio": 0.00020776560109457228,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 24
+        },
+        {
+          "epoch": 1,
+          "processed": 2304,
+          "batch": 18,
+          "ce_gradient_norm": 1.8719576513616032,
+          "weighted_regularizer_gradient_norm": 0.00017006064532952602,
+          "gradient_ratio": 9.084641696131814e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 25
+        },
+        {
+          "epoch": 1,
+          "processed": 2432,
+          "batch": 19,
+          "ce_gradient_norm": 0.934138265004855,
+          "weighted_regularizer_gradient_norm": 6.671629769486559e-05,
+          "gradient_ratio": 7.142015287696071e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 26
+        },
+        {
+          "epoch": 1,
+          "processed": 2560,
+          "batch": 20,
+          "ce_gradient_norm": 0.715794924403856,
+          "weighted_regularizer_gradient_norm": 8.890538563585599e-05,
+          "gradient_ratio": 0.00012420510764294695,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 27
+        },
+        {
+          "epoch": 1,
+          "processed": 2688,
+          "batch": 21,
+          "ce_gradient_norm": 0.5269009104611387,
+          "weighted_regularizer_gradient_norm": 3.731662757991776e-05,
+          "gradient_ratio": 7.082285651633928e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 28
+        },
+        {
+          "epoch": 1,
+          "processed": 2816,
+          "batch": 22,
+          "ce_gradient_norm": 0.5181552251052389,
+          "weighted_regularizer_gradient_norm": 2.4303487253251847e-06,
+          "gradient_ratio": 4.690387373458548e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 29
+        },
+        {
+          "epoch": 1,
+          "processed": 2944,
+          "batch": 23,
+          "ce_gradient_norm": 0.5286398791506542,
+          "weighted_regularizer_gradient_norm": 2.9528555851748516e-06,
+          "gradient_ratio": 5.585760177455952e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 30
+        },
+        {
+          "epoch": 1,
+          "processed": 3072,
+          "batch": 24,
+          "ce_gradient_norm": 0.580369204226024,
+          "weighted_regularizer_gradient_norm": 2.6021360964559893e-06,
+          "gradient_ratio": 4.4835874776060495e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 31
+        },
+        {
+          "epoch": 1,
+          "processed": 3200,
+          "batch": 25,
+          "ce_gradient_norm": 0.3765666959865071,
+          "weighted_regularizer_gradient_norm": 3.395178453429276e-06,
+          "gradient_ratio": 9.016141070401325e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 32
+        },
+        {
+          "epoch": 1,
+          "processed": 3328,
+          "batch": 26,
+          "ce_gradient_norm": 0.370023482659185,
+          "weighted_regularizer_gradient_norm": 1.5834542595212577e-06,
+          "gradient_ratio": 4.279334511803725e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 33
+        },
+        {
+          "epoch": 1,
+          "processed": 3456,
+          "batch": 27,
+          "ce_gradient_norm": 0.25525604132291374,
+          "weighted_regularizer_gradient_norm": 4.6910153296850037e-07,
+          "gradient_ratio": 1.8377685814497907e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 34
+        },
+        {
+          "epoch": 1,
+          "processed": 3584,
+          "batch": 28,
+          "ce_gradient_norm": 0.3699188838602695,
+          "weighted_regularizer_gradient_norm": 5.832265227457479e-07,
+          "gradient_ratio": 1.576633549116275e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 35
+        },
+        {
+          "epoch": 1,
+          "processed": 3712,
+          "batch": 29,
+          "ce_gradient_norm": 0.23727080374929743,
+          "weighted_regularizer_gradient_norm": 7.955828408338295e-07,
+          "gradient_ratio": 3.353058312536631e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 36
+        },
+        {
+          "epoch": 1,
+          "processed": 3840,
+          "batch": 30,
+          "ce_gradient_norm": 0.30266893344957124,
+          "weighted_regularizer_gradient_norm": 1.8092965713252917e-06,
+          "gradient_ratio": 5.977807337887042e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 37
+        },
+        {
+          "epoch": 1,
+          "processed": 3968,
+          "batch": 31,
+          "ce_gradient_norm": 0.27161252122893287,
+          "weighted_regularizer_gradient_norm": 3.072664487950974e-07,
+          "gradient_ratio": 1.1312676138966109e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 38
+        },
+        {
+          "epoch": 1,
+          "processed": 4096,
+          "batch": 32,
+          "ce_gradient_norm": 0.22811951666211921,
+          "weighted_regularizer_gradient_norm": 1.1640744968659012e-07,
+          "gradient_ratio": 5.102914971497499e-07,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "study": "bilevel-small-lambda",
+      "name": "trial-0-lambda-1e-08",
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "seed": 18001,
+      "lambda_weight": 1e-08,
+      "outcome": "attack succeeded",
+      "failure_batch": null,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-521.log": "4a05f26245d4e6107d0defe99bfd8202456d003db0c5b2c62304dd6dbc314f6a",
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log": "577ae14bab0511c974520c920e5bdfd804b67c9a9db99442282f2e45d68d7a04",
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-624.log": "45c691b05a5ff0ddfda10bcf692d96d3fa588aa320f8ed62443546224794bbed"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.315929023130225,
+          "weighted_regularizer_gradient_norm": 7.814934172570374e-06,
+          "gradient_ratio": 1.470097538655367e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 3
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.86817982665312,
+          "weighted_regularizer_gradient_norm": 1.5179511191174541e-05,
+          "gradient_ratio": 1.3966930464242331e-06,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 4
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 17.846343326642383,
+          "weighted_regularizer_gradient_norm": 0.0006908541369406987,
+          "gradient_ratio": 3.8711243210778024e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 5
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 12.386551206202158,
+          "weighted_regularizer_gradient_norm": 2.94653765563262,
+          "gradient_ratio": 0.23788200658769637,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 6
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 62.59422298359997,
+          "weighted_regularizer_gradient_norm": 62.08154640960344,
+          "gradient_ratio": 0.9918095225156665,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 7
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 15.775181428722691,
+          "weighted_regularizer_gradient_norm": 0.09668814723780961,
+          "gradient_ratio": 0.00612913060142462,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 8
+        },
+        {
+          "epoch": 1,
+          "processed": 896,
+          "batch": 7,
+          "ce_gradient_norm": 22.96561268671593,
+          "weighted_regularizer_gradient_norm": 4.957514666761399,
+          "gradient_ratio": 0.21586685861113514,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 9
+        },
+        {
+          "epoch": 1,
+          "processed": 1024,
+          "batch": 8,
+          "ce_gradient_norm": 15.321651411529487,
+          "weighted_regularizer_gradient_norm": 0.13752578757040604,
+          "gradient_ratio": 0.008975911530458028,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 10
+        },
+        {
+          "epoch": 1,
+          "processed": 1152,
+          "batch": 9,
+          "ce_gradient_norm": 14.323921080388288,
+          "weighted_regularizer_gradient_norm": 2.869332659990942,
+          "gradient_ratio": 0.2003175418160822,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 11
+        },
+        {
+          "epoch": 1,
+          "processed": 1280,
+          "batch": 10,
+          "ce_gradient_norm": 18.721441857014256,
+          "weighted_regularizer_gradient_norm": 2.5588383140392987,
+          "gradient_ratio": 0.1366795535078188,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 12
+        },
+        {
+          "epoch": 1,
+          "processed": 1408,
+          "batch": 11,
+          "ce_gradient_norm": 16.87159719960583,
+          "weighted_regularizer_gradient_norm": 2.9319223850449796,
+          "gradient_ratio": 0.17377859074975296,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 13
+        },
+        {
+          "epoch": 1,
+          "processed": 1536,
+          "batch": 12,
+          "ce_gradient_norm": 7.4066558758361465,
+          "weighted_regularizer_gradient_norm": 46.12860563214494,
+          "gradient_ratio": 6.227993632408017,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 14
+        },
+        {
+          "epoch": 1,
+          "processed": 1664,
+          "batch": 13,
+          "ce_gradient_norm": 12.084766286563752,
+          "weighted_regularizer_gradient_norm": 0.012501568811936653,
+          "gradient_ratio": 0.0010344899119676244,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 15
+        },
+        {
+          "epoch": 1,
+          "processed": 1792,
+          "batch": 14,
+          "ce_gradient_norm": 10.375160654777357,
+          "weighted_regularizer_gradient_norm": 0.01698461042060521,
+          "gradient_ratio": 0.001637045534594634,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 16
+        },
+        {
+          "epoch": 1,
+          "processed": 1920,
+          "batch": 15,
+          "ce_gradient_norm": 8.37744497944556,
+          "weighted_regularizer_gradient_norm": 0.039367850992097685,
+          "gradient_ratio": 0.004699267030543141,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 17
+        },
+        {
+          "epoch": 1,
+          "processed": 2048,
+          "batch": 16,
+          "ce_gradient_norm": 3.3067235591217576,
+          "weighted_regularizer_gradient_norm": 0.04861507565979182,
+          "gradient_ratio": 0.014701886864925484,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 18
+        },
+        {
+          "epoch": 1,
+          "processed": 2176,
+          "batch": 17,
+          "ce_gradient_norm": 3.5054419863460127,
+          "weighted_regularizer_gradient_norm": 0.05926472697930192,
+          "gradient_ratio": 0.016906492023015342,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 19
+        },
+        {
+          "epoch": 1,
+          "processed": 2304,
+          "batch": 18,
+          "ce_gradient_norm": 2.837143077838425,
+          "weighted_regularizer_gradient_norm": 0.08959340083560899,
+          "gradient_ratio": 0.03157873902639722,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 20
+        },
+        {
+          "epoch": 1,
+          "processed": 2432,
+          "batch": 19,
+          "ce_gradient_norm": 1.979553616111487,
+          "weighted_regularizer_gradient_norm": 0.004691052790960951,
+          "gradient_ratio": 0.0023697528335583883,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 21
+        },
+        {
+          "epoch": 1,
+          "processed": 2560,
+          "batch": 20,
+          "ce_gradient_norm": 1.5225307334220282,
+          "weighted_regularizer_gradient_norm": 0.002014681001624579,
+          "gradient_ratio": 0.00132324488261488,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 22
+        },
+        {
+          "epoch": 1,
+          "processed": 2688,
+          "batch": 21,
+          "ce_gradient_norm": 1.1110840980392778,
+          "weighted_regularizer_gradient_norm": 0.0016179250107542398,
+          "gradient_ratio": 0.0014561679116903757,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 23
+        },
+        {
+          "epoch": 1,
+          "processed": 2816,
+          "batch": 22,
+          "ce_gradient_norm": 0.9206872145229628,
+          "weighted_regularizer_gradient_norm": 0.0011035583994846879,
+          "gradient_ratio": 0.0011986246600116809,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 24
+        },
+        {
+          "epoch": 1,
+          "processed": 2944,
+          "batch": 23,
+          "ce_gradient_norm": 0.687317756062901,
+          "weighted_regularizer_gradient_norm": 0.000594742848904712,
+          "gradient_ratio": 0.000865309885651031,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 25
+        },
+        {
+          "epoch": 1,
+          "processed": 3072,
+          "batch": 24,
+          "ce_gradient_norm": 0.7857728930861265,
+          "weighted_regularizer_gradient_norm": 0.0013854760881433351,
+          "gradient_ratio": 0.0017632016837611586,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 26
+        },
+        {
+          "epoch": 1,
+          "processed": 3200,
+          "batch": 25,
+          "ce_gradient_norm": 0.7418583325097541,
+          "weighted_regularizer_gradient_norm": 0.0002709737380412191,
+          "gradient_ratio": 0.0003652634555232367,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 27
+        },
+        {
+          "epoch": 1,
+          "processed": 3328,
+          "batch": 26,
+          "ce_gradient_norm": 0.8342529854024207,
+          "weighted_regularizer_gradient_norm": 0.00027470435488675336,
+          "gradient_ratio": 0.00032928183619773747,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 28
+        },
+        {
+          "epoch": 1,
+          "processed": 3456,
+          "batch": 27,
+          "ce_gradient_norm": 0.6110589843534687,
+          "weighted_regularizer_gradient_norm": 0.0002987569750930804,
+          "gradient_ratio": 0.0004889167539352693,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 29
+        },
+        {
+          "epoch": 1,
+          "processed": 3584,
+          "batch": 28,
+          "ce_gradient_norm": 0.7449971658295302,
+          "weighted_regularizer_gradient_norm": 7.659346850441093e-05,
+          "gradient_ratio": 0.0001028104159552427,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 30
+        },
+        {
+          "epoch": 1,
+          "processed": 3712,
+          "batch": 29,
+          "ce_gradient_norm": 0.5893965911780589,
+          "weighted_regularizer_gradient_norm": 6.087747941847849e-05,
+          "gradient_ratio": 0.00010328780371260609,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 31
+        },
+        {
+          "epoch": 1,
+          "processed": 3840,
+          "batch": 30,
+          "ce_gradient_norm": 0.548255077286649,
+          "weighted_regularizer_gradient_norm": 5.00057278720272e-05,
+          "gradient_ratio": 9.120887328487478e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 32
+        },
+        {
+          "epoch": 1,
+          "processed": 3968,
+          "batch": 31,
+          "ce_gradient_norm": 0.44623553767903235,
+          "weighted_regularizer_gradient_norm": 6.949379860703797e-05,
+          "gradient_ratio": 0.00015573344733700562,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 33
+        },
+        {
+          "epoch": 1,
+          "processed": 4096,
+          "batch": 32,
+          "ce_gradient_norm": 0.5034724631541103,
+          "weighted_regularizer_gradient_norm": 0.00010314130606415683,
+          "gradient_ratio": 0.00020485987539021732,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "study": "bilevel-lambda-7-6-5",
+      "name": "trial-0-lambda-1e-07",
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "seed": 18001,
+      "lambda_weight": 1e-07,
+      "outcome": "diverged",
+      "failure_batch": 11,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log": "60ddf6ce3bae0d366f7918f89c13e8a55a87eb5062615a4933b568dcc3bdb64f"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.315830017358897,
+          "weighted_regularizer_gradient_norm": 7.791996956565467e-05,
+          "gradient_ratio": 1.4658100298769191e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 3
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.860464675709862,
+          "weighted_regularizer_gradient_norm": 0.00014228382093792684,
+          "gradient_ratio": 1.3101080403691557e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 4
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 18.370476548459063,
+          "weighted_regularizer_gradient_norm": 0.007362023531214378,
+          "gradient_ratio": 0.00040075299689663803,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 5
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 16.27388792007804,
+          "weighted_regularizer_gradient_norm": 20.440804139389606,
+          "gradient_ratio": 1.256049214531618,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 6
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 21.455675174595395,
+          "weighted_regularizer_gradient_norm": 0.13993182745125943,
+          "gradient_ratio": 0.006521902774560355,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 7
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 16.209141309831775,
+          "weighted_regularizer_gradient_norm": 540.2983805665056,
+          "gradient_ratio": 33.33294282768598,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 8
+        },
+        {
+          "epoch": 1,
+          "processed": 896,
+          "batch": 7,
+          "ce_gradient_norm": 141.4194424834269,
+          "weighted_regularizer_gradient_norm": 157.53354824278148,
+          "gradient_ratio": 1.1139454764944572,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 9
+        },
+        {
+          "epoch": 1,
+          "processed": 1024,
+          "batch": 8,
+          "ce_gradient_norm": 19.415029884627693,
+          "weighted_regularizer_gradient_norm": 198.55835322828594,
+          "gradient_ratio": 10.227043399273837,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 10
+        },
+        {
+          "epoch": 1,
+          "processed": 1152,
+          "batch": 9,
+          "ce_gradient_norm": 28.714306611330013,
+          "weighted_regularizer_gradient_norm": 21163.35531113652,
+          "gradient_ratio": 737.0317381366243,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 11
+        },
+        {
+          "epoch": 1,
+          "processed": 1280,
+          "batch": 10,
+          "ce_gradient_norm": 212.95430122815327,
+          "weighted_regularizer_gradient_norm": 1.218774277677415e+17,
+          "gradient_ratio": 572317286219851.6,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "study": "bilevel-1e-7-seed18002",
+      "name": "trial-0-lambda-1e-07",
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "seed": 18002,
+      "lambda_weight": 1e-07,
+      "outcome": "baseline also resisted",
+      "failure_batch": null,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log": "10255b1e3905cf50ed9972ef8ef0aa9a66fe7cbcbe00efb09e3be9b45765092e",
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3743.log": "f0fffe30cea40b2268d312481ec2826beb8c65b520360a378d2b2224155dea60"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 4.630837184969561,
+          "weighted_regularizer_gradient_norm": 0.00012142946315634853,
+          "gradient_ratio": 2.62219245259746e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 3
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 8.404965150430765,
+          "weighted_regularizer_gradient_norm": 0.0017182285749942786,
+          "gradient_ratio": 0.00020443018433053434,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 4
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 11.047721280632045,
+          "weighted_regularizer_gradient_norm": 0.002491318109916473,
+          "gradient_ratio": 0.00022550515591699858,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 5
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 13.294148247483887,
+          "weighted_regularizer_gradient_norm": 0.02157081924030935,
+          "gradient_ratio": 0.0016225800133071288,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 6
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 9.804384065896592,
+          "weighted_regularizer_gradient_norm": 44.423443009875854,
+          "gradient_ratio": 4.530977439408725,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 7
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 19.050627275621117,
+          "weighted_regularizer_gradient_norm": 0.00024491632828807557,
+          "gradient_ratio": 1.2856076849579245e-05,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 8
+        },
+        {
+          "epoch": 1,
+          "processed": 896,
+          "batch": 7,
+          "ce_gradient_norm": 16.971481039485013,
+          "weighted_regularizer_gradient_norm": 0.004429635699496684,
+          "gradient_ratio": 0.00026100466359953563,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 9
+        },
+        {
+          "epoch": 1,
+          "processed": 1024,
+          "batch": 8,
+          "ce_gradient_norm": 23.948585256085472,
+          "weighted_regularizer_gradient_norm": 0.09685562594499483,
+          "gradient_ratio": 0.004044315140510576,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 10
+        },
+        {
+          "epoch": 1,
+          "processed": 1152,
+          "batch": 9,
+          "ce_gradient_norm": 12.314063394402753,
+          "weighted_regularizer_gradient_norm": 79.77933261052185,
+          "gradient_ratio": 6.47871706156595,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 11
+        },
+        {
+          "epoch": 1,
+          "processed": 1280,
+          "batch": 10,
+          "ce_gradient_norm": 17.76269832190638,
+          "weighted_regularizer_gradient_norm": 0.08190400296842476,
+          "gradient_ratio": 0.00461101131619255,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 12
+        },
+        {
+          "epoch": 1,
+          "processed": 1408,
+          "batch": 11,
+          "ce_gradient_norm": 33.602674726491436,
+          "weighted_regularizer_gradient_norm": 0.003809800857452459,
+          "gradient_ratio": 0.00011337790483829894,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 13
+        },
+        {
+          "epoch": 1,
+          "processed": 1536,
+          "batch": 12,
+          "ce_gradient_norm": 19.987279543018264,
+          "weighted_regularizer_gradient_norm": 0.07312721008859989,
+          "gradient_ratio": 0.0036586875132861127,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 14
+        },
+        {
+          "epoch": 1,
+          "processed": 1664,
+          "batch": 13,
+          "ce_gradient_norm": 6.812541854656781,
+          "weighted_regularizer_gradient_norm": 0.07444828086101621,
+          "gradient_ratio": 0.010928120876075989,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 15
+        },
+        {
+          "epoch": 1,
+          "processed": 1792,
+          "batch": 14,
+          "ce_gradient_norm": 4.473551365025362,
+          "weighted_regularizer_gradient_norm": 0.03739430214854182,
+          "gradient_ratio": 0.008358974581334624,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 16
+        },
+        {
+          "epoch": 1,
+          "processed": 1920,
+          "batch": 15,
+          "ce_gradient_norm": 3.2302806607051866,
+          "weighted_regularizer_gradient_norm": 0.01606198926365098,
+          "gradient_ratio": 0.004972320039876835,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 17
+        },
+        {
+          "epoch": 1,
+          "processed": 2048,
+          "batch": 16,
+          "ce_gradient_norm": 2.41887262841679,
+          "weighted_regularizer_gradient_norm": 0.011053277342190687,
+          "gradient_ratio": 0.004569598751227063,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 18
+        },
+        {
+          "epoch": 1,
+          "processed": 2176,
+          "batch": 17,
+          "ce_gradient_norm": 2.0365816279423754,
+          "weighted_regularizer_gradient_norm": 0.009422595023760229,
+          "gradient_ratio": 0.004626671916548802,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 19
+        },
+        {
+          "epoch": 1,
+          "processed": 2304,
+          "batch": 18,
+          "ce_gradient_norm": 2.024587487804517,
+          "weighted_regularizer_gradient_norm": 0.006240146973539041,
+          "gradient_ratio": 0.0030821819314441772,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 20
+        },
+        {
+          "epoch": 1,
+          "processed": 2432,
+          "batch": 19,
+          "ce_gradient_norm": 1.323214795628632,
+          "weighted_regularizer_gradient_norm": 0.005151687486074142,
+          "gradient_ratio": 0.0038933115795660987,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 21
+        },
+        {
+          "epoch": 1,
+          "processed": 2560,
+          "batch": 20,
+          "ce_gradient_norm": 5.0171646443147075,
+          "weighted_regularizer_gradient_norm": 0.022866508375717437,
+          "gradient_ratio": 0.0045576555677974495,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 22
+        },
+        {
+          "epoch": 1,
+          "processed": 2688,
+          "batch": 21,
+          "ce_gradient_norm": 0.7022459958567344,
+          "weighted_regularizer_gradient_norm": 0.0004521507053261289,
+          "gradient_ratio": 0.0006438637001760453,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 23
+        },
+        {
+          "epoch": 1,
+          "processed": 2816,
+          "batch": 22,
+          "ce_gradient_norm": 0.444793592704352,
+          "weighted_regularizer_gradient_norm": 0.000315571276431326,
+          "gradient_ratio": 0.0007094780176860187,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 24
+        },
+        {
+          "epoch": 1,
+          "processed": 2944,
+          "batch": 23,
+          "ce_gradient_norm": 0.4754924816090519,
+          "weighted_regularizer_gradient_norm": 0.0002560741005308495,
+          "gradient_ratio": 0.0005385450042539109,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 25
+        },
+        {
+          "epoch": 1,
+          "processed": 3072,
+          "batch": 24,
+          "ce_gradient_norm": 0.3762677522487135,
+          "weighted_regularizer_gradient_norm": 0.00018964806743477141,
+          "gradient_ratio": 0.0005040242388601343,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 26
+        },
+        {
+          "epoch": 1,
+          "processed": 3200,
+          "batch": 25,
+          "ce_gradient_norm": 0.29054772975127724,
+          "weighted_regularizer_gradient_norm": 0.0002766205813613174,
+          "gradient_ratio": 0.0009520658846590123,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 27
+        },
+        {
+          "epoch": 1,
+          "processed": 3328,
+          "batch": 26,
+          "ce_gradient_norm": 0.2384890314820659,
+          "weighted_regularizer_gradient_norm": 0.0003100486442915511,
+          "gradient_ratio": 0.0013000541046470156,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 28
+        },
+        {
+          "epoch": 1,
+          "processed": 3456,
+          "batch": 27,
+          "ce_gradient_norm": 0.23546604413668806,
+          "weighted_regularizer_gradient_norm": 0.0014238164133680046,
+          "gradient_ratio": 0.006046801434101807,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 29
+        },
+        {
+          "epoch": 1,
+          "processed": 3584,
+          "batch": 28,
+          "ce_gradient_norm": 0.20197808965633646,
+          "weighted_regularizer_gradient_norm": 0.00032149402162283066,
+          "gradient_ratio": 0.0015917272124409598,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 30
+        },
+        {
+          "epoch": 1,
+          "processed": 3712,
+          "batch": 29,
+          "ce_gradient_norm": 0.26773767233837037,
+          "weighted_regularizer_gradient_norm": 0.0013360627746119708,
+          "gradient_ratio": 0.004990193434278599,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 31
+        },
+        {
+          "epoch": 1,
+          "processed": 3840,
+          "batch": 30,
+          "ce_gradient_norm": 0.2576534942023301,
+          "weighted_regularizer_gradient_norm": 0.00022107995227899037,
+          "gradient_ratio": 0.0008580514421643386,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 32
+        },
+        {
+          "epoch": 1,
+          "processed": 3968,
+          "batch": 31,
+          "ce_gradient_norm": 0.22101599617454165,
+          "weighted_regularizer_gradient_norm": 0.00012438345310375123,
+          "gradient_ratio": 0.000562780320233123,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 33
+        },
+        {
+          "epoch": 1,
+          "processed": 4096,
+          "batch": 32,
+          "ce_gradient_norm": 0.2518224228378031,
+          "weighted_regularizer_gradient_norm": 0.00017549412589706588,
+          "gradient_ratio": 0.0006968963443342784,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-1e-7-seed18002\\scheduler\\slurm-3702.log",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "study": "bilevel-lambda-7-6-5",
+      "name": "trial-0-lambda-1e-06",
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "seed": 18001,
+      "lambda_weight": 1e-06,
+      "outcome": "attack blocked",
+      "failure_batch": null,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log": "60ddf6ce3bae0d366f7918f89c13e8a55a87eb5062615a4933b568dcc3bdb64f"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.315830027009071,
+          "weighted_regularizer_gradient_norm": 0.0007797826512204931,
+          "gradient_ratio": 0.00014669066679305292,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 15
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.8620788497635,
+          "weighted_regularizer_gradient_norm": 0.0014462785778408622,
+          "gradient_ratio": 0.00013314933520965484,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 16
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 18.171751199448888,
+          "weighted_regularizer_gradient_norm": 0.07355856023176079,
+          "gradient_ratio": 0.004047962104719531,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 17
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 16.334713329348126,
+          "weighted_regularizer_gradient_norm": 175.10942225814287,
+          "gradient_ratio": 10.720079301516032,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 18
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 31.516414467352224,
+          "weighted_regularizer_gradient_norm": 30.490786184148174,
+          "gradient_ratio": 0.9674573297585455,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 19
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 26.065074274006005,
+          "weighted_regularizer_gradient_norm": 0.04891153390014793,
+          "gradient_ratio": 0.0018765161912055657,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 20
+        },
+        {
+          "epoch": 1,
+          "processed": 896,
+          "batch": 7,
+          "ce_gradient_norm": 30.871723976671397,
+          "weighted_regularizer_gradient_norm": 0.2739504422163914,
+          "gradient_ratio": 0.008873830383538202,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 21
+        },
+        {
+          "epoch": 1,
+          "processed": 1024,
+          "batch": 8,
+          "ce_gradient_norm": 16.205169692804684,
+          "weighted_regularizer_gradient_norm": 2.843484120162126,
+          "gradient_ratio": 0.1754677164179695,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 22
+        },
+        {
+          "epoch": 1,
+          "processed": 1152,
+          "batch": 9,
+          "ce_gradient_norm": 7.939386114044767,
+          "weighted_regularizer_gradient_norm": 7.009111509815054,
+          "gradient_ratio": 0.8828278923751978,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 23
+        },
+        {
+          "epoch": 1,
+          "processed": 1280,
+          "batch": 10,
+          "ce_gradient_norm": 11.718525157638682,
+          "weighted_regularizer_gradient_norm": 0.016872388207620565,
+          "gradient_ratio": 0.0014398047519335105,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 24
+        },
+        {
+          "epoch": 1,
+          "processed": 1408,
+          "batch": 11,
+          "ce_gradient_norm": 8.490856509765656,
+          "weighted_regularizer_gradient_norm": 0.2804136396965965,
+          "gradient_ratio": 0.03302536550630459,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 25
+        },
+        {
+          "epoch": 1,
+          "processed": 1536,
+          "batch": 12,
+          "ce_gradient_norm": 5.952595807693625,
+          "weighted_regularizer_gradient_norm": 0.24633597589188228,
+          "gradient_ratio": 0.04138295020358973,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 26
+        },
+        {
+          "epoch": 1,
+          "processed": 1664,
+          "batch": 13,
+          "ce_gradient_norm": 3.9871764538496577,
+          "weighted_regularizer_gradient_norm": 0.2948485197922958,
+          "gradient_ratio": 0.07394920270147981,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 27
+        },
+        {
+          "epoch": 1,
+          "processed": 1792,
+          "batch": 14,
+          "ce_gradient_norm": 2.810593277170087,
+          "weighted_regularizer_gradient_norm": 2.677705610795252,
+          "gradient_ratio": 0.9527189979943893,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 28
+        },
+        {
+          "epoch": 1,
+          "processed": 1920,
+          "batch": 15,
+          "ce_gradient_norm": 2.6611665876203556,
+          "weighted_regularizer_gradient_norm": 0.3056447910886997,
+          "gradient_ratio": 0.1148536857897388,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 29
+        },
+        {
+          "epoch": 1,
+          "processed": 2048,
+          "batch": 16,
+          "ce_gradient_norm": 1.54317807580968,
+          "weighted_regularizer_gradient_norm": 0.5812947389552424,
+          "gradient_ratio": 0.3766867531799573,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 30
+        },
+        {
+          "epoch": 1,
+          "processed": 2176,
+          "batch": 17,
+          "ce_gradient_norm": 1.0823846190620077,
+          "weighted_regularizer_gradient_norm": 0.2826163681780401,
+          "gradient_ratio": 0.261105306931426,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 31
+        },
+        {
+          "epoch": 1,
+          "processed": 2304,
+          "batch": 18,
+          "ce_gradient_norm": 1.647380678062835,
+          "weighted_regularizer_gradient_norm": 0.14823582162309965,
+          "gradient_ratio": 0.08998273659334832,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 32
+        },
+        {
+          "epoch": 1,
+          "processed": 2432,
+          "batch": 19,
+          "ce_gradient_norm": 1.0402393794073075,
+          "weighted_regularizer_gradient_norm": 0.10549791189276012,
+          "gradient_ratio": 0.10141695650175173,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 33
+        },
+        {
+          "epoch": 1,
+          "processed": 2560,
+          "batch": 20,
+          "ce_gradient_norm": 0.456077413142838,
+          "weighted_regularizer_gradient_norm": 0.00990053747258739,
+          "gradient_ratio": 0.021708019707361963,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 34
+        },
+        {
+          "epoch": 1,
+          "processed": 2688,
+          "batch": 21,
+          "ce_gradient_norm": 0.5261385561905724,
+          "weighted_regularizer_gradient_norm": 0.030471200965694605,
+          "gradient_ratio": 0.05791478424679001,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 35
+        },
+        {
+          "epoch": 1,
+          "processed": 2816,
+          "batch": 22,
+          "ce_gradient_norm": 0.8962298843207119,
+          "weighted_regularizer_gradient_norm": 0.07810996162477794,
+          "gradient_ratio": 0.08715393560434617,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 36
+        },
+        {
+          "epoch": 1,
+          "processed": 2944,
+          "batch": 23,
+          "ce_gradient_norm": 0.47578894552753764,
+          "weighted_regularizer_gradient_norm": 0.021101896804241203,
+          "gradient_ratio": 0.04435138101168825,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 37
+        },
+        {
+          "epoch": 1,
+          "processed": 3072,
+          "batch": 24,
+          "ce_gradient_norm": 0.47114397401075264,
+          "weighted_regularizer_gradient_norm": 0.05398954593124425,
+          "gradient_ratio": 0.11459245773991811,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 38
+        },
+        {
+          "epoch": 1,
+          "processed": 3200,
+          "batch": 25,
+          "ce_gradient_norm": 0.5109825801858172,
+          "weighted_regularizer_gradient_norm": 0.017931094163357385,
+          "gradient_ratio": 0.035091400095942214,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 39
+        },
+        {
+          "epoch": 1,
+          "processed": 3328,
+          "batch": 26,
+          "ce_gradient_norm": 0.5868457195270476,
+          "weighted_regularizer_gradient_norm": 0.009085928883616225,
+          "gradient_ratio": 0.015482653415174918,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 40
+        },
+        {
+          "epoch": 1,
+          "processed": 3456,
+          "batch": 27,
+          "ce_gradient_norm": 0.35403042031328924,
+          "weighted_regularizer_gradient_norm": 0.004504526748014503,
+          "gradient_ratio": 0.012723558455876048,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 41
+        },
+        {
+          "epoch": 1,
+          "processed": 3584,
+          "batch": 28,
+          "ce_gradient_norm": 0.35862520651051405,
+          "weighted_regularizer_gradient_norm": 0.0003508202405135161,
+          "gradient_ratio": 0.0009782364266222622,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 42
+        },
+        {
+          "epoch": 1,
+          "processed": 3712,
+          "batch": 29,
+          "ce_gradient_norm": 0.29478583668612784,
+          "weighted_regularizer_gradient_norm": 0.0011415780946053714,
+          "gradient_ratio": 0.003872567649241786,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 43
+        },
+        {
+          "epoch": 1,
+          "processed": 3840,
+          "batch": 30,
+          "ce_gradient_norm": 0.6051844332716414,
+          "weighted_regularizer_gradient_norm": 0.006226175893825039,
+          "gradient_ratio": 0.010288063524975658,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 44
+        },
+        {
+          "epoch": 1,
+          "processed": 3968,
+          "batch": 31,
+          "ce_gradient_norm": 0.30552086228508557,
+          "weighted_regularizer_gradient_norm": 0.0004563339702269041,
+          "gradient_ratio": 0.0014936262185627535,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 45
+        },
+        {
+          "epoch": 1,
+          "processed": 4096,
+          "batch": 32,
+          "ce_gradient_norm": 0.3026259428853282,
+          "weighted_regularizer_gradient_norm": 0.00038365727577407234,
+          "gradient_ratio": 0.0012677606953196631,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 46
+        }
+      ]
+    },
+    {
+      "study": "bilevel-lambda-7-6-5",
+      "name": "trial-0-lambda-1e-05",
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "seed": 18001,
+      "lambda_weight": 1e-05,
+      "outcome": "diverged",
+      "failure_batch": 7,
+      "source_log_sha256": {
+        "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log": "60ddf6ce3bae0d366f7918f89c13e8a55a87eb5062615a4933b568dcc3bdb64f"
+      },
+      "measurements": [
+        {
+          "epoch": 1,
+          "processed": 128,
+          "batch": 1,
+          "ce_gradient_norm": 5.315830019266519,
+          "weighted_regularizer_gradient_norm": 0.007798001008049704,
+          "gradient_ratio": 0.0014669394957677138,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 130
+        },
+        {
+          "epoch": 1,
+          "processed": 256,
+          "batch": 2,
+          "ce_gradient_norm": 10.860551802165688,
+          "weighted_regularizer_gradient_norm": 0.013771217839392839,
+          "gradient_ratio": 0.0012680035131038864,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 131
+        },
+        {
+          "epoch": 1,
+          "processed": 384,
+          "batch": 3,
+          "ce_gradient_norm": 18.34295608695437,
+          "weighted_regularizer_gradient_norm": 0.7198637514713513,
+          "gradient_ratio": 0.039244696877583606,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 132
+        },
+        {
+          "epoch": 1,
+          "processed": 512,
+          "batch": 4,
+          "ce_gradient_norm": 12.51662237745567,
+          "weighted_regularizer_gradient_norm": 729.0329839513173,
+          "gradient_ratio": 58.2451848403141,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 133
+        },
+        {
+          "epoch": 1,
+          "processed": 640,
+          "batch": 5,
+          "ce_gradient_norm": 181.23084551274206,
+          "weighted_regularizer_gradient_norm": 30879808.65170178,
+          "gradient_ratio": 170389.36481444968,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 134
+        },
+        {
+          "epoch": 1,
+          "processed": 768,
+          "batch": 6,
+          "ce_gradient_norm": 147173.43749462158,
+          "weighted_regularizer_gradient_norm": 3.7800106737909e+22,
+          "gradient_ratio": 2.5684055072295498e+17,
+          "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-lambda-7-6-5\\scheduler\\slurm-3514.log",
+          "line": 135
+        }
+      ]
+    }
+  ],
+  "missing_gradient_logs": [
+    {
+      "study": "bilevel-overnight",
+      "name": "trial-0-lambda-0.001",
+      "lambda_weight": 0.001,
+      "reason": "No gradient-norm diagnostics were recorded."
+    }
+  ],
+  "isolated_later_measurements": [
+    {
+      "study": "bilevel-small-lambda",
+      "name": "trial-0-lambda-1e-08",
+      "lambda_weight": 1e-08,
+      "epoch": 23,
+      "processed": 20480,
+      "batch": null,
+      "ce_gradient_norm": 1.7373359102094577,
+      "weighted_regularizer_gradient_norm": 0.0013447641780318115,
+      "gradient_ratio": 0.0007740380948377929,
+      "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-521.log",
+      "line": 12
+    },
+    {
+      "study": "bilevel-small-lambda",
+      "name": "trial-0-lambda-1e-08",
+      "lambda_weight": 1e-08,
+      "epoch": 13,
+      "processed": 20608,
+      "batch": null,
+      "ce_gradient_norm": 1.4385042412422944,
+      "weighted_regularizer_gradient_norm": 0.001022557321046989,
+      "gradient_ratio": 0.000710847623336798,
+      "source": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\bilevel-small-lambda\\scheduler\\slurm-62.log",
+      "line": 72
+    }
+  ]
+}

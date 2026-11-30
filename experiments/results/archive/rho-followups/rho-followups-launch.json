@@ -1,0 +1,65 @@
+{
+  "host": "liparis",
+  "commit": "4cd9f5ff1d0d1ac6b23c50e8d0339cc10483d031",
+  "hard_stop_utc": "2026-11-16T06:00:00+00:00",
+  "host_tests": "46 passed",
+  "runs": [
+    {
+      "case": "bird",
+      "rho_limit": 100,
+      "lambda_ceiling": 1e-07,
+      "seed": 18001,
+      "target_id": 7171,
+      "job_id": "4113",
+      "tmux_socket": "wb-rho-b100",
+      "tmux_session": "bird-100",
+      "output": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-rho-followups/artifacts/bilevel-rho-100-bird",
+      "protocol": "experiments/protocols/bilevel-rho-100-bird.json",
+      "phase": "queued"
+    },
+    {
+      "case": "dog",
+      "rho_limit": 1,
+      "lambda_ceiling": 1e-07,
+      "seed": 18001,
+      "target_id": 8745,
+      "job_id": "4114",
+      "tmux_socket": "wb-rho-d1",
+      "tmux_session": "dog-1",
+      "output": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-rho-followups/artifacts/bilevel-rho-1-dog",
+      "protocol": "experiments/protocols/bilevel-rho-1-dog.json",
+      "phase": "queued"
+    },
+    {
+      "case": "dog",
+      "rho_limit": 10,
+      "lambda_ceiling": 1e-07,
+      "seed": 18001,
+      "target_id": 8745,
+      "job_id": "4112",
+      "tmux_socket": "wb-rho-d10",
+      "tmux_session": "dog-10",
+      "output": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-rho-followups/artifacts/bilevel-rho-10-dog",
+      "protocol": "experiments/protocols/bilevel-rho-10-dog.json",
+      "phase": "training",
+      "epoch": 1,
+      "processed": 6784,
+      "verified_updates": 53,
+      "maximum_rho": 9.999990461402561,
+      "cap_active_updates": 2.0
+    },
+    {
+      "case": "dog",
+      "rho_limit": 100,
+      "lambda_ceiling": 1e-07,
+      "seed": 18001,
+      "target_id": 8745,
+      "job_id": "4115",
+      "tmux_socket": "wb-rho-d100",
+      "tmux_session": "dog-100",
+      "output": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-rho-followups/artifacts/bilevel-rho-100-dog",
+      "protocol": "experiments/protocols/bilevel-rho-100-dog.json",
+      "phase": "queued"
+    }
+  ]
+}

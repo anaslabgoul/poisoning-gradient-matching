@@ -1,0 +1,25 @@
+{
+  "status": "stopped_by_user",
+  "host": "liparis",
+  "remote_root": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-bilevel-r18",
+  "branch": "codex/bilevel-full-network",
+  "execution_commit": "1e0e3cecea892805833c407aaa322f55d70f81f3",
+  "github": "https://github.com/anaslabgoul/poisoning-gradient-matching/tree/codex/bilevel-full-network",
+  "initial_job_id": 4621,
+  "tmux_socket": "wb-bilevel",
+  "tmux_session": "resnet18",
+  "victim_models": 15,
+  "preparation_models": 1,
+  "lambdas": [
+    1.0,
+    0.1,
+    0.001,
+    0.0001
+  ],
+  "current_phase": "Cancelled; replaced by the single overnight run",
+  "tests": "14 checks passed on Linux; full ResNet18 GPU benchmark passed; full-data checkpoint-yield preflight passed",
+  "persistence": "Remote tmux controller submits scheduler slices and resumes atomic optimizer/minibatch/RNG checkpoints",
+  "expected_runtime": "Approximately 8-10 days plus queue time if all defended models remain numerically stable",
+  "result_path": "artifacts/bilevel-resnet18/results.json",
+  "protocol": "experiments/protocols/bilevel-resnet18-three-trials.json"
+}

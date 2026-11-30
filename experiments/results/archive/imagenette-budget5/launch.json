@@ -1,0 +1,140 @@
+{
+  "status": "both_restarted_running_verified",
+  "dataset": "Imagenette320",
+  "remote_repo": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-imagenette-budget5-20261126",
+  "bulk_root_on_each_host": "/Data/anas-imagenette-budget5-20261126",
+  "tmux_socket": "wb-imagenette-budget5-20261126",
+  "victim_seeds": [
+    18001
+  ],
+  "surrogate_seed": 314159,
+  "pretrained": false,
+  "both_source_and_victim_fresh": true,
+  "conditions": [
+    "standard"
+  ],
+  "new_victims_total": 2,
+  "epochs": 40,
+  "batch_size": 128,
+  "optimizer": {
+    "lr": 0.1,
+    "nesterov": true,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "milestones": [
+      14,
+      24,
+      35
+    ],
+    "gamma": 0.1
+  },
+  "attack": {
+    "budget": 0.05,
+    "poison_count": 474,
+    "epsilon_pixel_units": 16,
+    "restarts": 8,
+    "iterations": 250,
+    "ensemble": 1,
+    "tau": 0.1,
+    "poison_batch": 128,
+    "optimizer": "signAdam",
+    "effective_initial_adam_lr": 0.025,
+    "tau_semantics": "Original repository tau argument and batch scaling, not manually overridden."
+  },
+  "preprocessing": "Unchanged from the existing Imagenette experiments, including random-resized crops.",
+  "tests_passed": 7,
+  "full_128_image_gpu_preflight_passed_on_both_hosts": true,
+  "finite_checkpoints_and_actual_optimizer_verified": true,
+  "hosts": [
+    {
+      "host": "truite.polytechnique.fr",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "target_index": 0,
+      "job_id": "284",
+      "source_sha256": "afe6eb3bf237f5f143af39f6f3b0ed1468445bebb60a1138077fbea5b498fd9d",
+      "target": "val/n02102040/n02102040_1122.JPEG",
+      "true_label": "English springer",
+      "intended_label": "garbage truck",
+      "checkpoint_epoch": 5,
+      "checkpoint_finite": true,
+      "actual_optimizer": {
+        "lr": 0.1,
+        "momentum": 0.9,
+        "nesterov": true,
+        "weight_decay": 0.0005
+      },
+      "actual_scheduler": {
+        "milestones": [
+          14,
+          24,
+          35
+        ],
+        "gamma": 0.1
+      },
+      "status": {
+        "updated_utc": "2026-11-26T20:00:20Z",
+        "host": "truite.polytechnique.fr",
+        "target_index": 0,
+        "pid": 485702,
+        "phase": "training",
+        "condition": "surrogate",
+        "seed": 314159,
+        "epoch": 6,
+        "epochs": 40,
+        "processed": 4608,
+        "train_images": 9469,
+        "metrics": {
+          "classification": 1.60585618019104,
+          "ce_gradient_norm": 1.0795950030318688,
+          "learning_rate": 0.1
+        },
+        "train_seconds": 70.28165112300485
+      }
+    },
+    {
+      "host": "test-253.polytechnique.fr",
+      "gpu": "NVIDIA RTX 4500 Ada Generation",
+      "target_index": 1,
+      "job_id": "285",
+      "source_sha256": "afe6eb3bf237f5f143af39f6f3b0ed1468445bebb60a1138077fbea5b498fd9d",
+      "target": "val/n03888257/n03888257_15840.JPEG",
+      "true_label": "parachute",
+      "intended_label": "church",
+      "checkpoint_epoch": 6,
+      "checkpoint_finite": true,
+      "actual_optimizer": {
+        "lr": 0.1,
+        "momentum": 0.9,
+        "nesterov": true,
+        "weight_decay": 0.0005
+      },
+      "actual_scheduler": {
+        "milestones": [
+          14,
+          24,
+          35
+        ],
+        "gamma": 0.1
+      },
+      "status": {
+        "updated_utc": "2026-11-26T20:00:19Z",
+        "host": "test-253.polytechnique.fr",
+        "target_index": 1,
+        "pid": 335415,
+        "phase": "training",
+        "condition": "surrogate",
+        "seed": 314159,
+        "epoch": 7,
+        "epochs": 40,
+        "processed": 7424,
+        "train_images": 9469,
+        "metrics": {
+          "classification": 1.4557890892028809,
+          "ce_gradient_norm": 1.1641211071892372,
+          "learning_rate": 0.1
+        },
+        "train_seconds": 68.74063489600667
+      }
+    }
+  ]
+}

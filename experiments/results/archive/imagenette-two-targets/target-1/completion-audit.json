@@ -1,0 +1,54 @@
+{
+  "checked_utc": "2026-11-26T08:17:57.098333+00:00",
+  "host": "test-253.polytechnique.fr",
+  "status": "verified_complete",
+  "completed_utc": "2026-11-25T20:51:59Z",
+  "poison_sha256": "10e6ea8191cf16d165d850a460f32dedd70801b226238bf9e36b003984a160e9",
+  "rows": [
+    {
+      "condition": "surrogate",
+      "epochs": 80,
+      "updates": 11840,
+      "model_bytes": 44801803,
+      "accuracy": 0.9064491460616875,
+      "attack_success": 0,
+      "maximum_capped_update": null
+    },
+    {
+      "condition": "standard",
+      "epochs": 80,
+      "updates": 11840,
+      "model_bytes": 44801675,
+      "accuracy": 0.9084884017333673,
+      "attack_success": 0,
+      "maximum_capped_update": null
+    },
+    {
+      "condition": "gc",
+      "epochs": 80,
+      "updates": 11840,
+      "model_bytes": 44794379,
+      "accuracy": 0.9069589599796074,
+      "attack_success": 0,
+      "maximum_capped_update": null
+    },
+    {
+      "condition": "capped-gc",
+      "epochs": 80,
+      "updates": 11840,
+      "model_bytes": 44801803,
+      "accuracy": 0.9026255416772878,
+      "attack_success": 0,
+      "maximum_capped_update": 0.09999999999989459
+    },
+    {
+      "condition": "warmup-gc",
+      "epochs": 80,
+      "updates": 11840,
+      "model_bytes": 44801803,
+      "accuracy": 0.9077236808564874,
+      "attack_success": 0,
+      "maximum_capped_update": null
+    }
+  ]
+}

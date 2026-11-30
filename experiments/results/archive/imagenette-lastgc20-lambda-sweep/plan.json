@@ -1,0 +1,46 @@
+{
+  "root": "/Data/anas-imagenette-lastgc20-lambda-sweep-20261129",
+  "cases": 20,
+  "new_victim_trainings": 120,
+  "gradient_scope": "last-weight",
+  "epochs": 60,
+  "assignments": {
+    "truite": {
+      "method": "capped-gc",
+      "lambda_max": 1e-05,
+      "condition_id": "last-capped-gc-1e5",
+      "protocol_sha256": "e129ae5a2c101493a8e975697fd04fd155a39b0aadc49701bf8949df03889234"
+    },
+    "test-253": {
+      "method": "delayed-gc",
+      "lambda_max": 1e-05,
+      "condition_id": "last-delayed-gc-1e5",
+      "protocol_sha256": "338248afebcd78e6321b696e8d2863a7ca3aee2b619149ea5f5cad39ae66885d"
+    },
+    "gardon": {
+      "method": "capped-gc",
+      "lambda_max": 0.0001,
+      "condition_id": "last-capped-gc-1e4",
+      "protocol_sha256": "38532c99d43ed7b745bf5b6ad0023d281c8890d9a9178ffe3d99266457a765db"
+    },
+    "liparis": {
+      "method": "delayed-gc",
+      "lambda_max": 0.0001,
+      "condition_id": "last-delayed-gc-1e4",
+      "protocol_sha256": "d1016c1acc3536ff8756f3f5e98ed2fb098f4f175f3baa20cdd6327706cbb2f2"
+    },
+    "saumon": {
+      "method": "capped-gc",
+      "lambda_max": 0.001,
+      "condition_id": "last-capped-gc-1e3",
+      "protocol_sha256": "f95ca006a13be78969a0658de427eeaba01d58380aa9e0934280bf8a4bbbb946"
+    },
+    "lieu": {
+      "method": "delayed-gc",
+      "lambda_max": 0.001,
+      "condition_id": "last-delayed-gc-1e3",
+      "protocol_sha256": "7c1ff81e136b65b43470d94a5f11f5601cfca91c4287d7495e5db83c5ca4c502"
+    }
+  },
+  "source_bundle_sha256": "57afc0e465fa4e93ba9201784f3e99f4340fe393d2033840df70f3027c8513c5"
+}

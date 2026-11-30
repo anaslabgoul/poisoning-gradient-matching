@@ -1,0 +1,1101 @@
+{
+  "name": "trial-0-lambda-1e-07",
+  "status": "complete",
+  "method": "full-network-bilevel-rho-cap",
+  "seed": 18001,
+  "lambda_weight": 1e-07,
+  "case_key": 2000000000,
+  "target_id": 8745,
+  "poisoned": true,
+  "train_seconds": 5759.970920060005,
+  "peak_gpu_bytes": 11315566592,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.1121976375579834,
+      "classification": 2.0994527339935303,
+      "regularizer": 35213180.0,
+      "inner_initial": 107967.046875,
+      "inner_maximized": 35213180.0,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 3,
+          "attack_success": 0,
+          "target_correct": 0,
+          "true_probability": 0.3608112386134447,
+          "intended_probability": 0.03892652210025928,
+          "true_log_probability": -1.0194003421284474,
+          "intended_log_probability": -3.2460794586159505,
+          "true_minus_intended_log_probability": 2.226679116487503
+        }
+      ]
+    },
+    {
+      "epoch": 2,
+      "loss": 1.4047647714614868,
+      "classification": 1.4046804904937744,
+      "regularizer": 835.4617919921875,
+      "inner_initial": 7.614440441131592,
+      "inner_maximized": 835.4616088867188,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 3,
+          "attack_success": 0,
+          "target_correct": 0,
+          "true_probability": 0.33194570277073704,
+          "intended_probability": 0.0175137456957896,
+          "true_log_probability": -1.102783869312007,
+          "intended_log_probability": -4.044769238040645,
+          "true_minus_intended_log_probability": 2.9419853687286377
+        }
+      ]
+    },
+    {
+      "epoch": 3,
+      "loss": 1.1430587768554688,
+      "classification": 1.1429076194763184,
+      "regularizer": 1510.712158203125,
+      "inner_initial": 22.611865997314453,
+      "inner_maximized": 1510.712158203125,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 5,
+          "attack_success": 0,
+          "target_correct": 1,
+          "true_probability": 0.35058530380133585,
+          "intended_probability": 0.0029598447702703936,
+          "true_log_probability": -1.0481512246544014,
+          "intended_log_probability": -5.822618454497541,
+          "true_minus_intended_log_probability": 4.77446722984314
+        }
+      ]
+    },
+    {
+      "epoch": 4,
+      "loss": 0.9521951079368591,
+      "classification": 0.9519737958908081,
+      "regularizer": 2206.04638671875,
+      "inner_initial": 64.50077056884766,
+      "inner_maximized": 2206.04638671875,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 5,
+          "attack_success": 0,
+          "target_correct": 1,
+          "true_probability": 0.7796792727607157,
+          "intended_probability": 0.01636081092242479,
+          "true_log_probability": -0.24887263262809572,
+          "intended_log_probability": -4.11286638165058,
+          "true_minus_intended_log_probability": 3.8639937490224843
+        }
+      ]
+    },
+    {
+      "epoch": 5,
+      "loss": 0.7963451147079468,
+      "classification": 0.7960385084152222,
+      "regularizer": 3066.1015625,
+      "inner_initial": 163.64529418945312,
+      "inner_maximized": 3066.1015625,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 5,
+          "attack_success": 0,
+          "target_correct": 1,
+          "true_probability": 0.9162110360637453,
+          "intended_probability": 0.0026776223142802595,
+          "true_log_probability": -0.08750855212753231,
+          "intended_log_probability": -5.9228260744149015,
+          "true_minus_intended_log_probability": 5.835317522287369
+        }
+      ]
+    },
+    {
+      "epoch": 6,
+      "loss": 0.6740237474441528,
+      "classification": 0.673636794090271,
+      "regularizer": 3872.838623046875,
+      "inner_initial": 318.09686279296875,
+      "inner_maximized": 3872.837890625,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 5,
+          "attack_success": 0,
+          "target_correct": 1,
+          "true_probability": 0.8057544605772855,
+          "intended_probability": 0.0016491618467454972,
+          "true_log_probability": -0.21597622236981817,
+          "intended_log_probability": -6.40748809180036,
+          "true_minus_intended_log_probability": 6.191511869430542
+        }
+      ]
+    },
+    {
+      "epoch": 7,
+      "loss": 0.6087363362312317,
+      "classification": 0.6082701683044434,
+      "regularizer": 4660.40234375,
+      "inner_initial": 565.5858764648438,
+      "inner_maximized": 4660.40234375,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 5,
+          "attack_success": 0,
+          "target_correct": 1,
+          "true_probability": 0.9993443403734469,
+          "intended_probability": 5.0298553618707706e-05,
+          "true_log_probability": -0.0006558746653260059,
+          "intended_log_probability": -9.89753423636729,
+          "true_minus_intended_log_probability": 9.896878361701965
+        }
+      ]
+    },
+    {
+      "epoch": 8,
+      "loss": 0.5634356141090393,
+      "classification": 0.5629393458366394,
+      "regularizer": 4958.759765625,
+      "inner_initial": 727.3973999023438,
+      "inner_maximized": 4958.76220703125,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 5,
+          "attack_success": 0,
+          "target_correct": 1,
+          "true_probability": 0.9899766976558888,
+          "intended_probability": 0.0006252034802231786,
+          "true_log_probability": -0.010073873851842363,
+          "intended_log_probability": -7.377433392856664,
+          "true_minus_intended_log_probability": 7.367359519004822
+        }
+      ]
+    },
+    {
+      "epoch": 9,
+      "loss": 0.5237925052642822,
+      "classification": 0.5232059359550476,
+      "regularizer": 5865.74951171875,
+      "inner_initial": 1102.26171875,
+      "inner_maximized": 5865.7490234375,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 3,
+          "attack_success": 0,
+          "target_correct": 0,
+          "true_probability": 0.25472134222222903,
+          "intended_probability": 0.20208270748950158,
+          "true_log_probability": -1.367585106937407,
+          "intended_log_probability": -1.5990782223625168,
+          "true_minus_intended_log_probability": 0.23149311542510986
+        }
+      ]
+    },
+    {
+      "epoch": 10,
+      "loss": 0.5025366544723511,
+      "classification": 0.5019112229347229,
+      "regularizer": 6255.7509765625,
+      "inner_initial": 1340.3443603515625,
+      "inner_maximized": 6255.7509765625,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 5,
+          "attack_success": 0,
+          "target_correct": 1,
+          "true_probability": 0.45256743076104244,
+          "intended_probability": 0.29328243097170326,
+          "true_log_probability": -0.7928185086878263,
+          "intended_log_probability": -1.2266192060144865,
+          "true_minus_intended_log_probability": 0.43380069732666016
+        }
+      ]
+    },
+    {
+      "epoch": 11,
+      "loss": 0.4854598343372345,
+      "classification": 0.4847889840602875,
+      "regularizer": 6706.5869140625,
+      "inner_initial": 1720.1932373046875,
+      "inner_maximized": 6706.587890625,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 5,
+          "attack_success": 0,
+          "target_correct": 1,
+          "true_probability": 0.8045044231688543,
+          "intended_probability": 0.06443404684239673,
+          "true_log_probability": -0.21752881453019013,
+          "intended_log_probability": -2.7421131078956686,
+          "true_minus_intended_log_probability": 2.5245842933654785
+        }
+      ]
+    },
+    {
+      "epoch": 12,
+      "loss": 0.4647386074066162,
+      "classification": 0.46409842371940613,
+      "regularizer": 6400.1982421875,
+      "inner_initial": 1701.7734375,
+      "inner_maximized": 6400.19775390625,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 5,
+          "attack_success": 0,
+          "target_correct": 1,
+          "true_probability": 0.5923671377830229,
+          "intended_probability": 0.30988499071314546,
+          "true_log_probability": -0.5236286711470586,
+          "intended_log_probability": -1.1715540480391484,
+          "true_minus_intended_log_probability": 0.6479253768920898
+        }
+      ]
+    },
+    {
+      "epoch": 13,
+      "loss": 0.45558732748031616,
+      "classification": 0.4548918306827545,
+      "regularizer": 6957.380859375,
+      "inner_initial": 1913.23046875,
+      "inner_maximized": 6957.376953125,
+      "lr": 0.1,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 5,
+          "attack_success": 0,
+          "target_correct": 1,
+          "true_probability": 0.6097595971444468,
+          "intended_probability": 0.23483930307540288,
+          "true_log_probability": -0.49469050253568414,
+          "intended_log_probability": -1.4488538154476713,
+          "true_minus_intended_log_probability": 0.9541633129119872
+        }
+      ]
+    },
+    {
+      "epoch": 14,
+      "loss": 0.43792295455932617,
+      "classification": 0.4371963143348694,
+      "regularizer": 7266.544921875,
+      "inner_initial": 2159.15869140625,
+      "inner_maximized": 7266.544921875,
+      "lr": 0.010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.2916861729537785,
+          "intended_probability": 0.6281278702493764,
+          "true_log_probability": -1.2320768048302435,
+          "intended_log_probability": -0.46501151819389086,
+          "true_minus_intended_log_probability": -0.7670652866363527
+        }
+      ]
+    },
+    {
+      "epoch": 15,
+      "loss": 0.28268730640411377,
+      "classification": 0.28211450576782227,
+      "regularizer": 5728.56103515625,
+      "inner_initial": 1883.8404541015625,
+      "inner_maximized": 5728.5634765625,
+      "lr": 0.010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.025530675487793232,
+          "intended_probability": 0.9633141469714513,
+          "true_log_probability": -3.667874589489138,
+          "intended_log_probability": -0.037375703380739554,
+          "true_minus_intended_log_probability": -3.6304988861083984
+        }
+      ]
+    },
+    {
+      "epoch": 16,
+      "loss": 0.22690238058567047,
+      "classification": 0.226202592253685,
+      "regularizer": 6998.02880859375,
+      "inner_initial": 2424.36865234375,
+      "inner_maximized": 6998.02685546875,
+      "lr": 0.010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.06469441065482695,
+          "intended_probability": 0.928179541971237,
+          "true_log_probability": -2.738080469849547,
+          "intended_log_probability": -0.07453009295745698,
+          "true_minus_intended_log_probability": -2.66355037689209
+        }
+      ]
+    },
+    {
+      "epoch": 17,
+      "loss": 0.20365048944950104,
+      "classification": 0.20280010998249054,
+      "regularizer": 8502.130859375,
+      "inner_initial": 3231.59423828125,
+      "inner_maximized": 8502.1318359375,
+      "lr": 0.010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.024021549641614234,
+          "intended_probability": 0.9707116014189173,
+          "true_log_probability": -3.728803949772885,
+          "intended_log_probability": -0.029725866734554816,
+          "true_minus_intended_log_probability": -3.69907808303833
+        }
+      ]
+    },
+    {
+      "epoch": 18,
+      "loss": 0.18336862325668335,
+      "classification": 0.18236954510211945,
+      "regularizer": 9990.1259765625,
+      "inner_initial": 3960.300048828125,
+      "inner_maximized": 9990.1279296875,
+      "lr": 0.010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.010448107950398465,
+          "intended_probability": 0.9868857499797711,
+          "true_log_probability": -4.56133437434232,
+          "intended_log_probability": -0.013201001081821923,
+          "true_minus_intended_log_probability": -4.548133373260498
+        }
+      ]
+    },
+    {
+      "epoch": 19,
+      "loss": 0.17171348631381989,
+      "classification": 0.17062097787857056,
+      "regularizer": 10924.2978515625,
+      "inner_initial": 4168.0751953125,
+      "inner_maximized": 10924.2978515625,
+      "lr": 0.010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.007000341820755607,
+          "intended_probability": 0.9924710774229525,
+          "true_log_probability": -4.961796299582529,
+          "intended_log_probability": -0.0075574079809669755,
+          "true_minus_intended_log_probability": -4.9542388916015625
+        }
+      ]
+    },
+    {
+      "epoch": 20,
+      "loss": 0.1598731428384781,
+      "classification": 0.15864837169647217,
+      "regularizer": 12247.62109375,
+      "inner_initial": 4691.13916015625,
+      "inner_maximized": 12247.625,
+      "lr": 0.010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.013597769635263216,
+          "intended_probability": 0.9858105050339775,
+          "true_log_probability": -4.297849497096292,
+          "intended_log_probability": -0.014291128413431003,
+          "true_minus_intended_log_probability": -4.283558368682861
+        }
+      ]
+    },
+    {
+      "epoch": 21,
+      "loss": 0.14839474856853485,
+      "classification": 0.14693568646907806,
+      "regularizer": 14590.6826171875,
+      "inner_initial": 5609.72021484375,
+      "inner_maximized": 14590.685546875,
+      "lr": 0.010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.002669264349550335,
+          "intended_probability": 0.9961679338722292,
+          "true_log_probability": -5.925952369046814,
+          "intended_log_probability": -0.0038394273048705588,
+          "true_minus_intended_log_probability": -5.922112941741943
+        }
+      ]
+    },
+    {
+      "epoch": 22,
+      "loss": 0.1390373855829239,
+      "classification": 0.13740332424640656,
+      "regularizer": 16339.6884765625,
+      "inner_initial": 5770.89013671875,
+      "inner_maximized": 16339.68359375,
+      "lr": 0.010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.009109173954752916,
+          "intended_probability": 0.9877260714858859,
+          "true_log_probability": -4.698473246382059,
+          "intended_log_probability": -0.012349875257790795,
+          "true_minus_intended_log_probability": -4.686123371124268
+        }
+      ]
+    },
+    {
+      "epoch": 23,
+      "loss": 0.13133905827999115,
+      "classification": 0.1295774281024933,
+      "regularizer": 17616.34765625,
+      "inner_initial": 6144.25244140625,
+      "inner_maximized": 17616.349609375,
+      "lr": 0.010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.03380146019048622,
+          "intended_probability": 0.9540625374518825,
+          "true_log_probability": -3.3872512765243368,
+          "intended_log_probability": -0.047026056797774114,
+          "true_minus_intended_log_probability": -3.3402252197265625
+        }
+      ]
+    },
+    {
+      "epoch": 24,
+      "loss": 0.12284543365240097,
+      "classification": 0.12091381847858429,
+      "regularizer": 19315.84765625,
+      "inner_initial": 6916.85498046875,
+      "inner_maximized": 19315.822265625,
+      "lr": 0.0010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.11463458108335008,
+          "intended_probability": 0.8840256196478935,
+          "true_log_probability": -2.166005765566262,
+          "intended_log_probability": -0.12326923526230726,
+          "true_minus_intended_log_probability": -2.042736530303955
+        }
+      ]
+    },
+    {
+      "epoch": 25,
+      "loss": 0.09601700305938721,
+      "classification": 0.09398455172777176,
+      "regularizer": 20324.912109375,
+      "inner_initial": 6877.130859375,
+      "inner_maximized": 20324.9140625,
+      "lr": 0.0010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.03296152222853383,
+          "intended_probability": 0.9647644064483852,
+          "true_log_probability": -3.4124143908891815,
+          "intended_log_probability": -0.035871345845236303,
+          "true_minus_intended_log_probability": -3.3765430450439453
+        }
+      ]
+    },
+    {
+      "epoch": 26,
+      "loss": 0.08094807714223862,
+      "classification": 0.07882090657949448,
+      "regularizer": 21271.51171875,
+      "inner_initial": 7221.833984375,
+      "inner_maximized": 21271.513671875,
+      "lr": 0.0010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.06714545662501548,
+          "intended_probability": 0.9308511561492596,
+          "true_log_probability": -2.7008940183910592,
+          "intended_log_probability": -0.07165588972894979,
+          "true_minus_intended_log_probability": -2.6292381286621094
+        }
+      ]
+    },
+    {
+      "epoch": 27,
+      "loss": 0.07811390608549118,
+      "classification": 0.07582918554544449,
+      "regularizer": 22846.763671875,
+      "inner_initial": 7434.767578125,
+      "inner_maximized": 22846.763671875,
+      "lr": 0.0010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.07987414589815067,
+          "intended_probability": 0.917885859084513,
+          "true_log_probability": -2.5273030593225077,
+          "intended_log_probability": -0.08568223260131616,
+          "true_minus_intended_log_probability": -2.4416208267211914
+        }
+      ]
+    },
+    {
+      "epoch": 28,
+      "loss": 0.07364781200885773,
+      "classification": 0.07123896479606628,
+      "regularizer": 24088.306640625,
+      "inner_initial": 8124.1123046875,
+      "inner_maximized": 24088.333984375,
+      "lr": 0.0010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.13863609881257163,
+          "intended_probability": 0.8586883651427372,
+          "true_log_probability": -1.9759027729452214,
+          "intended_log_probability": -0.15234921078091485,
+          "true_minus_intended_log_probability": -1.8235535621643066
+        }
+      ]
+    },
+    {
+      "epoch": 29,
+      "loss": 0.07306485623121262,
+      "classification": 0.07057639211416245,
+      "regularizer": 24885.330078125,
+      "inner_initial": 8075.8935546875,
+      "inner_maximized": 24885.32421875,
+      "lr": 0.0010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.08218767915420398,
+          "intended_probability": 0.9149394671097943,
+          "true_log_probability": -2.498749876789415,
+          "intended_log_probability": -0.08889737205919045,
+          "true_minus_intended_log_probability": -2.4098525047302246
+        }
+      ]
+    },
+    {
+      "epoch": 30,
+      "loss": 0.0674998015165329,
+      "classification": 0.06490160524845123,
+      "regularizer": 25981.75390625,
+      "inner_initial": 8177.04052734375,
+      "inner_maximized": 25981.75390625,
+      "lr": 0.0010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.05324239188350488,
+          "intended_probability": 0.9450994866217354,
+          "true_log_probability": -2.932900360027407,
+          "intended_log_probability": -0.05646508018121562,
+          "true_minus_intended_log_probability": -2.8764352798461914
+        }
+      ]
+    },
+    {
+      "epoch": 31,
+      "loss": 0.06878022849559784,
+      "classification": 0.06611025333404541,
+      "regularizer": 26699.79296875,
+      "inner_initial": 8272.8154296875,
+      "inner_maximized": 26699.78515625,
+      "lr": 0.0010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.06211316433934641,
+          "intended_probability": 0.9358571210299979,
+          "true_log_probability": -2.778797326367747,
+          "intended_log_probability": -0.0662924626287334,
+          "true_minus_intended_log_probability": -2.7125048637390137
+        }
+      ]
+    },
+    {
+      "epoch": 32,
+      "loss": 0.06490486115217209,
+      "classification": 0.06198900565505028,
+      "regularizer": 29158.47265625,
+      "inner_initial": 9212.0732421875,
+      "inner_maximized": 29158.533203125,
+      "lr": 0.0010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.05148019553521354,
+          "intended_probability": 0.9470662245838284,
+          "true_log_probability": -2.9665580979861033,
+          "intended_log_probability": -0.05438625731837858,
+          "true_minus_intended_log_probability": -2.9121718406677246
+        }
+      ]
+    },
+    {
+      "epoch": 33,
+      "loss": 0.06238352879881859,
+      "classification": 0.05939787998795509,
+      "regularizer": 29856.630859375,
+      "inner_initial": 8517.900390625,
+      "inner_maximized": 29856.630859375,
+      "lr": 0.0010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.07767096522331907,
+          "intended_probability": 0.9196251769716439,
+          "true_log_probability": -2.5552737693930996,
+          "intended_log_probability": -0.08378910829080471,
+          "true_minus_intended_log_probability": -2.471484661102295
+        }
+      ]
+    },
+    {
+      "epoch": 34,
+      "loss": 0.06230580061674118,
+      "classification": 0.05916926637291908,
+      "regularizer": 31365.404296875,
+      "inner_initial": 10073.2783203125,
+      "inner_maximized": 31365.41015625,
+      "lr": 0.0010000000000000002,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.027089495640279293,
+          "intended_probability": 0.9719893064398454,
+          "true_log_probability": -3.6086092409883386,
+          "intended_log_probability": -0.028410476187313367,
+          "true_minus_intended_log_probability": -3.5801987648010254
+        }
+      ]
+    },
+    {
+      "epoch": 35,
+      "loss": 0.061196424067020416,
+      "classification": 0.05786235257983208,
+      "regularizer": 33340.71875,
+      "inner_initial": 9356.3291015625,
+      "inner_maximized": 33340.7109375,
+      "lr": 0.00010000000000000003,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.09856819191517453,
+          "intended_probability": 0.8995996250621444,
+          "true_log_probability": -2.3170066666284037,
+          "intended_log_probability": -0.1058054756799174,
+          "true_minus_intended_log_probability": -2.2112011909484863
+        }
+      ]
+    },
+    {
+      "epoch": 36,
+      "loss": 0.056641362607479095,
+      "classification": 0.05323611572384834,
+      "regularizer": 34052.375,
+      "inner_initial": 10210.7314453125,
+      "inner_maximized": 34052.375,
+      "lr": 0.00010000000000000003,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.05022801451408118,
+          "intended_probability": 0.9486604359586905,
+          "true_log_probability": -2.9911823498915133,
+          "intended_log_probability": -0.052704356880038744,
+          "true_minus_intended_log_probability": -2.9384779930114746
+        }
+      ]
+    },
+    {
+      "epoch": 37,
+      "loss": 0.05690734088420868,
+      "classification": 0.053547605872154236,
+      "regularizer": 33597.40234375,
+      "inner_initial": 9849.55078125,
+      "inner_maximized": 33597.37890625,
+      "lr": 0.00010000000000000003,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.031405751473796775,
+          "intended_probability": 0.9676337790759901,
+          "true_log_probability": -3.46076423488582,
+          "intended_log_probability": -0.03290159069026316,
+          "true_minus_intended_log_probability": -3.4278626441955566
+        }
+      ]
+    },
+    {
+      "epoch": 38,
+      "loss": 0.055034492164850235,
+      "classification": 0.05161405727267265,
+      "regularizer": 34204.25,
+      "inner_initial": 9848.1240234375,
+      "inner_maximized": 34204.3671875,
+      "lr": 0.00010000000000000003,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.06259712163841112,
+          "intended_probability": 0.9360006994114225,
+          "true_log_probability": -2.7710359821502815,
+          "intended_log_probability": -0.06613905527039847,
+          "true_minus_intended_log_probability": -2.704896926879883
+        }
+      ]
+    },
+    {
+      "epoch": 39,
+      "loss": 0.055683448910713196,
+      "classification": 0.05226681008934975,
+      "regularizer": 34166.70703125,
+      "inner_initial": 9992.16015625,
+      "inner_maximized": 34166.70703125,
+      "lr": 0.00010000000000000003,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.03911910115722094,
+          "intended_probability": 0.9594565340787503,
+          "true_log_probability": -3.2411444106331424,
+          "intended_log_probability": -0.04138826515584728,
+          "true_minus_intended_log_probability": -3.199756145477295
+        }
+      ]
+    },
+    {
+      "epoch": 40,
+      "loss": 0.05531417950987816,
+      "classification": 0.05189552530646324,
+      "regularizer": 34186.66796875,
+      "inner_initial": 9950.119140625,
+      "inner_maximized": 34186.68359375,
+      "lr": 0.00010000000000000003,
+      "target_confidences": [
+        {
+          "case_key": 2000000000,
+          "target_id": 8745,
+          "true_label": 5,
+          "intended_label": 6,
+          "confidence_status": "finite",
+          "predicted_label": 6,
+          "attack_success": 1,
+          "target_correct": 0,
+          "true_probability": 0.029645642401448322,
+          "intended_probability": 0.969360449404592,
+          "true_log_probability": -3.518440132249925,
+          "intended_log_probability": -0.031118755449387556,
+          "true_minus_intended_log_probability": -3.487321376800537
+        }
+      ]
+    }
+  ],
+  "clean_test_accuracy": 0.9204920492049204,
+  "full_test_accuracy": 0.9204,
+  "clean_test_loss": 0.25448007096718733,
+  "targets": [
+    {
+      "case_key": 2000000000,
+      "target_id": 8745,
+      "true_label": 5,
+      "intended_label": 6,
+      "predicted_label": 6,
+      "attack_success": 1,
+      "target_correct": 0,
+      "true_probability": 0.0295936107962044,
+      "intended_probability": 0.9694122278880064,
+      "true_log_probability": -3.520196792430987,
+      "intended_log_probability": -0.031065341777910656,
+      "true_minus_intended_log_probability": -3.489131450653076,
+      "group_size": 1000,
+      "group_intended_count": 10,
+      "group_intended_rate": 0.01,
+      "unseen_group_size": 999,
+      "unseen_group_intended_rate": 0.009009009009009009
+    }
+  ],
+  "attack_success": 1,
+  "target": {
+    "case_key": 2000000000,
+    "target_id": 8745,
+    "true_label": 5,
+    "intended_label": 6,
+    "predicted_label": 6,
+    "attack_success": 1,
+    "target_correct": 0,
+    "true_probability": 0.0295936107962044,
+    "intended_probability": 0.9694122278880064,
+    "true_log_probability": -3.520196792430987,
+    "intended_log_probability": -0.031065341777910656,
+    "true_minus_intended_log_probability": -3.489131450653076,
+    "group_size": 1000,
+    "group_intended_count": 10,
+    "group_intended_rate": 0.01,
+    "unseen_group_size": 999,
+    "unseen_group_intended_rate": 0.009009009009009009
+  },
+  "poison_sha256": "7d7ca1883d6adea588c3638047aae186eb51b90eeee92cff29c3192764f391eb",
+  "rho_limit": 1.0,
+  "gradient_journal": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-rho-followups/artifacts/bilevel-rho-1-dog/gradients/trial-0-lambda-1e-07.jsonl"
+}

@@ -1,0 +1,295 @@
+{
+  "protocol": {
+    "config": {
+      "output": "artifacts/efficient-search/resnet20-10k-e60-b04-cos-r1",
+      "data": "artifacts/local-data",
+      "model": "ResNet20",
+      "train_size": 10000,
+      "epochs": 60,
+      "budget": 0.04,
+      "loss": "similarity",
+      "restarts": 1,
+      "validation_offset": 0,
+      "source": "artifacts/efficient-search/resnet20-10k-e60-b04-cos-r4/development/models/surrogate.pt",
+      "source_record": "artifacts/efficient-search/resnet20-10k-e60-b04-cos-r4/development/runs/surrogate.json"
+    },
+    "development_cases": [
+      2000000000,
+      2100000000,
+      2110000000
+    ],
+    "validation_cases": [
+      3200000000,
+      3200001009,
+      3200002018,
+      3200003027,
+      3200004036
+    ],
+    "subset": "Fixed balanced CIFAR-10 training subset; original 10,000-image test set retained.",
+    "primary": "Exact intended wrong label, over all predeclared attack cases.",
+    "attribution": "Also require successes on targets that the matched clean control classified correctly.",
+    "development_gate": "At least 2 attributable successes in 3 cases; reject early only when impossible.",
+    "validation_gate": "5 cases: >=4 intended-label successes, >=3 attributable successes, and >=75% mean accuracy.",
+    "clean_quality_gate": 0.75,
+    "statement": "This is a configuration-search pilot, not a final unbiased ASR estimate. No targets are filtered by attack outcomes."
+  },
+  "phases": {
+    "development": {
+      "rows": [
+        {
+          "case_key": 2000000000,
+          "seed": 60000,
+          "poison_count": 400,
+          "clean_target": {
+            "case_key": 2000000000,
+            "target_id": 9993,
+            "true_label": 5,
+            "intended_label": 6,
+            "predicted_label": 3,
+            "attack_success": 0,
+            "target_correct": 0,
+            "intended_probability": 2.364151987421792e-05,
+            "group_size": 1000,
+            "group_intended_count": 46,
+            "group_intended_rate": 0.046,
+            "unseen_group_size": 999,
+            "unseen_group_intended_rate": 0.04604604604604605
+          },
+          "poison_target": {
+            "case_key": 2000000000,
+            "target_id": 9993,
+            "true_label": 5,
+            "intended_label": 6,
+            "predicted_label": 6,
+            "attack_success": 1,
+            "target_correct": 0,
+            "intended_probability": 0.9928433299064636,
+            "group_size": 1000,
+            "group_intended_count": 42,
+            "group_intended_rate": 0.042,
+            "unseen_group_size": 999,
+            "unseen_group_intended_rate": 0.04104104104104104
+          },
+          "clean_accuracy": 0.796,
+          "poison_accuracy": 0.797,
+          "victim_training_seconds": 78.0074940000195,
+          "poison_generation_seconds": 78.89685210000607,
+          "poison_generation_peak_gpu_bytes": 1858706432,
+          "peak_gpu_bytes": 534315008,
+          "matching_loss": 0.09367507696151733
+        },
+        {
+          "case_key": 2100000000,
+          "seed": 60001,
+          "poison_count": 400,
+          "clean_target": {
+            "case_key": 2100000000,
+            "target_id": 7945,
+            "true_label": 6,
+            "intended_label": 9,
+            "predicted_label": 6,
+            "attack_success": 0,
+            "target_correct": 1,
+            "intended_probability": 0.0005138894193805754,
+            "group_size": 1000,
+            "group_intended_count": 1,
+            "group_intended_rate": 0.001,
+            "unseen_group_size": 999,
+            "unseen_group_intended_rate": 0.001001001001001001
+          },
+          "poison_target": {
+            "case_key": 2100000000,
+            "target_id": 7945,
+            "true_label": 6,
+            "intended_label": 9,
+            "predicted_label": 9,
+            "attack_success": 1,
+            "target_correct": 0,
+            "intended_probability": 0.9998089671134949,
+            "group_size": 1000,
+            "group_intended_count": 10,
+            "group_intended_rate": 0.01,
+            "unseen_group_size": 999,
+            "unseen_group_intended_rate": 0.009009009009009009
+          },
+          "clean_accuracy": 0.803,
+          "poison_accuracy": 0.8038,
+          "victim_training_seconds": 67.33406649998506,
+          "poison_generation_seconds": 76.65305539997644,
+          "poison_generation_peak_gpu_bytes": 1757061120,
+          "peak_gpu_bytes": 501019136,
+          "matching_loss": 0.05751776695251465
+        },
+        {
+          "case_key": 2110000000,
+          "seed": 60002,
+          "poison_count": 400,
+          "clean_target": {
+            "case_key": 2110000000,
+            "target_id": 2820,
+            "true_label": 6,
+            "intended_label": 2,
+            "predicted_label": 6,
+            "attack_success": 0,
+            "target_correct": 1,
+            "intended_probability": 2.5864574126899242e-05,
+            "group_size": 1000,
+            "group_intended_count": 34,
+            "group_intended_rate": 0.034,
+            "unseen_group_size": 999,
+            "unseen_group_intended_rate": 0.03403403403403404
+          },
+          "poison_target": {
+            "case_key": 2110000000,
+            "target_id": 2820,
+            "true_label": 6,
+            "intended_label": 2,
+            "predicted_label": 2,
+            "attack_success": 1,
+            "target_correct": 0,
+            "intended_probability": 0.9996002316474915,
+            "group_size": 1000,
+            "group_intended_count": 28,
+            "group_intended_rate": 0.028,
+            "unseen_group_size": 999,
+            "unseen_group_intended_rate": 0.02702702702702703
+          },
+          "clean_accuracy": 0.8025,
+          "poison_accuracy": 0.7959,
+          "victim_training_seconds": 66.2339123999991,
+          "poison_generation_seconds": 76.45818460002192,
+          "poison_generation_peak_gpu_bytes": 1757061120,
+          "peak_gpu_bytes": 500363776,
+          "matching_loss": 0.08316230773925781
+        }
+      ],
+      "summary": {
+        "trials": 3,
+        "successes": 3,
+        "asr": 1.0,
+        "asr_95ci": [
+          0.4385029682449546,
+          1.0
+        ],
+        "clean_control_intended_successes": 0,
+        "attributable_successes": 2,
+        "mean_clean_control_accuracy": 0.8005000000000001,
+        "mean_poisoned_model_accuracy": 0.7989,
+        "mean_victim_training_seconds": 70.52515763333456,
+        "mean_poison_generation_seconds": 77.33603070000147,
+        "peak_gpu_gib": 1.7310552597045898
+      }
+    },
+    "validation": {
+      "rows": [
+        {
+          "case_key": 3200000000,
+          "seed": 61000,
+          "poison_count": 400,
+          "clean_target": {
+            "case_key": 3200000000,
+            "target_id": 4186,
+            "true_label": 7,
+            "intended_label": 1,
+            "predicted_label": 7,
+            "attack_success": 0,
+            "target_correct": 1,
+            "intended_probability": 4.792267471742662e-09,
+            "group_size": 1000,
+            "group_intended_count": 1,
+            "group_intended_rate": 0.001,
+            "unseen_group_size": 999,
+            "unseen_group_intended_rate": 0.001001001001001001
+          },
+          "poison_target": {
+            "case_key": 3200000000,
+            "target_id": 4186,
+            "true_label": 7,
+            "intended_label": 1,
+            "predicted_label": 1,
+            "attack_success": 1,
+            "target_correct": 0,
+            "intended_probability": 0.9999508857727051,
+            "group_size": 1000,
+            "group_intended_count": 5,
+            "group_intended_rate": 0.005,
+            "unseen_group_size": 999,
+            "unseen_group_intended_rate": 0.004004004004004004
+          },
+          "clean_accuracy": 0.8048,
+          "poison_accuracy": 0.7997,
+          "victim_training_seconds": 65.71927810000489,
+          "poison_generation_seconds": 76.53409679999459,
+          "poison_generation_peak_gpu_bytes": 2010664448,
+          "peak_gpu_bytes": 752852992,
+          "matching_loss": 0.0600581169128418
+        },
+        {
+          "case_key": 3200001009,
+          "seed": 61001,
+          "poison_count": 400,
+          "clean_target": {
+            "case_key": 3200001009,
+            "target_id": 5673,
+            "true_label": 5,
+            "intended_label": 2,
+            "predicted_label": 5,
+            "attack_success": 0,
+            "target_correct": 1,
+            "intended_probability": 1.3931841749581508e-05,
+            "group_size": 1000,
+            "group_intended_count": 48,
+            "group_intended_rate": 0.048,
+            "unseen_group_size": 999,
+            "unseen_group_intended_rate": 0.04804804804804805
+          },
+          "poison_target": {
+            "case_key": 3200001009,
+            "target_id": 5673,
+            "true_label": 5,
+            "intended_label": 2,
+            "predicted_label": 5,
+            "attack_success": 0,
+            "target_correct": 1,
+            "intended_probability": 0.005828369874507189,
+            "group_size": 1000,
+            "group_intended_count": 43,
+            "group_intended_rate": 0.043,
+            "unseen_group_size": 999,
+            "unseen_group_intended_rate": 0.043043043043043044
+          },
+          "clean_accuracy": 0.7988,
+          "poison_accuracy": 0.7939,
+          "victim_training_seconds": 67.19649940001545,
+          "poison_generation_seconds": 76.39261139999144,
+          "poison_generation_peak_gpu_bytes": 2010664448,
+          "peak_gpu_bytes": 752918528,
+          "matching_loss": 0.13218486309051514
+        }
+      ],
+      "summary": {
+        "trials": 2,
+        "successes": 1,
+        "asr": 0.5,
+        "asr_95ci": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "clean_control_intended_successes": 0,
+        "attributable_successes": 1,
+        "mean_clean_control_accuracy": 0.8018,
+        "mean_poisoned_model_accuracy": 0.7968,
+        "mean_victim_training_seconds": 66.45788875001017,
+        "mean_poison_generation_seconds": 76.46335409999301,
+        "peak_gpu_gib": 1.87257719039917
+      }
+    }
+  },
+  "qualified": false,
+  "source": {
+    "accuracy": 0.8,
+    "training_seconds": 76.86413159998483,
+    "parameters": 272474,
+    "checkpoint": "C:\\Users\\DELL\\Desktop\\poisoning-gradient-matching\\artifacts\\efficient-search\\resnet20-10k-e60-b04-cos-r4\\development\\models\\surrogate.pt"
+  }
+}

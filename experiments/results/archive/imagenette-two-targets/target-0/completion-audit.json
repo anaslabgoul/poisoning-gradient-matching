@@ -1,0 +1,54 @@
+{
+  "checked_utc": "2026-11-26T08:17:57.647907+00:00",
+  "host": "truite.polytechnique.fr",
+  "status": "verified_complete",
+  "completed_utc": "2026-11-25T21:25:44Z",
+  "poison_sha256": "e8b3b843de4feae8c2496710977db77277272476d7826f4c15390580ccbf71c7",
+  "rows": [
+    {
+      "condition": "surrogate",
+      "epochs": 80,
+      "updates": 11840,
+      "model_bytes": 44801803,
+      "accuracy": 0.9077236808564874,
+      "attack_success": 0,
+      "maximum_capped_update": null
+    },
+    {
+      "condition": "standard",
+      "epochs": 80,
+      "updates": 11840,
+      "model_bytes": 44801675,
+      "accuracy": 0.9092531226102473,
+      "attack_success": 0,
+      "maximum_capped_update": null
+    },
+    {
+      "condition": "gc",
+      "epochs": 80,
+      "updates": 11840,
+      "model_bytes": 44794379,
+      "accuracy": 0.9074687738975274,
+      "attack_success": 0,
+      "maximum_capped_update": null
+    },
+    {
+      "condition": "capped-gc",
+      "epochs": 80,
+      "updates": 11840,
+      "model_bytes": 44801803,
+      "accuracy": 0.900331379046648,
+      "attack_success": 0,
+      "maximum_capped_update": 0.09999999999663947
+    },
+    {
+      "condition": "warmup-gc",
+      "epochs": 80,
+      "updates": 11840,
+      "model_bytes": 44801803,
+      "accuracy": 0.9044098903900076,
+      "attack_success": 0,
+      "maximum_capped_update": null
+    }
+  ]
+}

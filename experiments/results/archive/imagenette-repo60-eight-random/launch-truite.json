@@ -1,0 +1,35 @@
+{
+  "host": "truite",
+  "protocol_sha256": "29a63e70308cfa9ea575dcca4356ca8cc120021901fe3dc15bf9926e4e65529c",
+  "created_utc": "2026-11-27T21:21:55Z",
+  "jobs": [
+    {
+      "case_id": 0,
+      "job_id": "747",
+      "depends_on": null,
+      "target": "val/n03028079/n03028079_3542.JPEG",
+      "victim_seed": 747815054
+    },
+    {
+      "case_id": 2,
+      "job_id": "748",
+      "depends_on": "747",
+      "target": "val/n03417042/n03417042_27022.JPEG",
+      "victim_seed": 747815056
+    },
+    {
+      "case_id": 4,
+      "job_id": "749",
+      "depends_on": "748",
+      "target": "val/n01440764/n01440764_2920.JPEG",
+      "victim_seed": 747815058
+    },
+    {
+      "case_id": 6,
+      "job_id": "750",
+      "depends_on": "749",
+      "target": "val/n01440764/n01440764_3761.JPEG",
+      "victim_seed": 747815060
+    }
+  ]
+}

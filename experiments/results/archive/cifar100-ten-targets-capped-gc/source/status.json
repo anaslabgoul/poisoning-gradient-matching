@@ -1,0 +1,17 @@
+{
+  "phase": "training",
+  "condition": "surrogate",
+  "epoch": 40,
+  "epochs": 40,
+  "processed": 50000,
+  "train_images": 50000,
+  "lambda_weight": null,
+  "metrics": {
+    "loss": 0.18460243940353394,
+    "classification": 0.18460243940353394,
+    "regularizer": 0.0,
+    "inner_initial": 0.0,
+    "inner_maximized": 0.0
+  },
+  "pid": 860123
+}

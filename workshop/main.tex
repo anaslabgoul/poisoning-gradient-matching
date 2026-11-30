@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+
+\title{Revisiting Witches' Brew: Defenses and Low-Frequency Poisoning}
+\author{Author names}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study defenses against Witches' Brew targeted clean-label poisoning.
+We introduce a regularization-based defense designed to reduce sensitivity
+to perturbations and address training divergence, and a gradient-matching
+defense using correctly labeled reference images without knowledge of
+the attacker's targets or poisoned samples. We compare full-model and
+final-layer gradients, with and without noise-free warm-up epochs.
+We also investigate low-frequency poisoning perturbations as a means
+of bypassing low-frequency purification. Our evaluation examines attack
+success, clean accuracy, training stability, and computational cost.
+\end{abstract}
+
+\section{Introduction}
+Witches' Brew~\cite{geiping2021witches} constructs clean-label poisons
+by aligning their training gradients with an attacker's target objective.
+We investigate defenses that reduce perturbation sensitivity or use
+correctly labeled reference images to guide learning. We also examine
+whether low-frequency purification remains effective when the attacker
+restricts perturbations to the frequency subspace retained by the defense.
+Our contributions are:
+\begin{itemize}
+    \item A sensitivity regularizer designed to mitigate poisoning
+    while addressing training divergence.
+    \item A reference-based gradient-matching defense requiring no
+    knowledge of targets or poisoned samples, with comparisons of
+    full-model versus final-layer gradients and noise-free warm-up.
+    \item A low-frequency extension of Witches' Brew to evaluate
+    adaptive bypass of low-frequency purification.
+\end{itemize}
+
+\section{Model}
+Let $f_\theta$ denote the classifier, $\widetilde{\mathcal D}$ the
+potentially poisoned training set, and $\mathcal R$ the correctly
+labeled reference set. The defender does not know the poisoned
+indices or the attacker's targets.
+% Define the sensitivity regularizer and its stabilization mechanism.
+% Define reference-based gradient matching and the reference-set assumptions.
+% Specify gradient scope, noise, and warm-up.
+% Define the low-frequency projection and perturbation constraints.
+
+\section{Experiments}
+We compare the defenses using targeted attack success, clean accuracy,
+training stability, runtime, and memory usage. We evaluate full-model
+and final-layer gradients with and without noise-free warm-up, and
+compare standard and low-frequency poisoning against purification.
+% Add datasets, architectures, budgets, baselines, seeds, and results.
+% Noise-free warm-up does not imply poison-free training data.
+
+\section{Distributions}
+% Describe the training, reference, and test data distributions.
+% Specify perturbation/noise distributions and low-frequency support.
+
+\begin{thebibliography}{1}
+\bibitem{geiping2021witches}
+J. Geiping et al.
+\newblock Witches' Brew: Industrial Scale Data Poisoning via Gradient Matching.
+\newblock \emph{ICLR}, 2021.
+\end{thebibliography}
+
+\end{document}

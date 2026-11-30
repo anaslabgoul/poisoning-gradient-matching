@@ -1,0 +1,65 @@
+{
+  "gpu": "NVIDIA RTX 4500 Ada Generation",
+  "batch_size": 128,
+  "regularizer_samples": 8,
+  "inner_steps": 3,
+  "lambda_max": 1e-07,
+  "update_cap": 0.1,
+  "results": [
+    {
+      "scope": "ce",
+      "chunk_size": 1,
+      "measurements": [
+        {
+          "seconds": 1.176833233970683,
+          "finite": true,
+          "peak_memory_bytes": 4920292352,
+          "parameter_count": 11181642
+        },
+        {
+          "seconds": 0.13945568597409874,
+          "finite": true,
+          "peak_memory_bytes": 3256788992,
+          "parameter_count": 11181642
+        }
+      ]
+    },
+    {
+      "scope": "last-weight",
+      "chunk_size": 4,
+      "measurements": [
+        {
+          "seconds": 0.41380735801067203,
+          "finite": true,
+          "peak_memory_bytes": 3256788992,
+          "parameter_count": 11181642
+        },
+        {
+          "seconds": 0.21204087504884228,
+          "finite": true,
+          "peak_memory_bytes": 3256788992,
+          "parameter_count": 11181642
+        }
+      ]
+    },
+    {
+      "scope": "all",
+      "chunk_size": 1,
+      "measurements": [
+        {
+          "seconds": 1.2099914030404761,
+          "finite": true,
+          "peak_memory_bytes": 3256788992,
+          "parameter_count": 11181642
+        },
+        {
+          "seconds": 0.8955748449661769,
+          "finite": true,
+          "peak_memory_bytes": 3256788992,
+          "parameter_count": 11181642
+        }
+      ]
+    }
+  ],
+  "note": "Synthetic probe batch from first 128 dataset examples; timing includes backward and capped optimizer; second repetition reduces first-use overhead. Not an experimental outcome."
+}

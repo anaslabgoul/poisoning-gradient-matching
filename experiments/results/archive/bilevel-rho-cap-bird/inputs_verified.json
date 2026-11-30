@@ -1,0 +1,23 @@
+{
+  "frozen_files": {
+    "manifest.json": "b4c23d41b306a924aaccb8abce47a19818577b01a64845a1773a174f5320b849",
+    "runs/trial-0-standard.json": "41e7d159b112a70076b4d5a68c18409dd5f9c9922a69ec1aebb1448a33283bea",
+    "models/trial-0-standard.pt": "b26a678ade77d607fe4e5f7304e83fb10d2bb6b8ef2a215f53e28a2e0c7d3572",
+    "poisons/3800000000.pt": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487"
+  },
+  "baseline_reused": true,
+  "new_poison_generation": false,
+  "source_retraining": false,
+  "comparison_seed": 18001,
+  "optimizer": {
+    "learning_rate": 0.1,
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "clipping": false,
+    "warmup": false,
+    "adaptive_lambda": true,
+    "update_rescaling": false
+  },
+  "regularizer_samples": 8
+}

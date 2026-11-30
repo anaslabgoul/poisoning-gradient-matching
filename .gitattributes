@@ -1,0 +1,2 @@
+*.sh text eol=lf
+experiments/results/archive/** -text whitespace=cr-at-eol

@@ -1,0 +1,99 @@
+{
+  "name": "CIFAR100 ResNet18: ten fresh targets, capped gradient consistency only",
+  "trial_count": 10,
+  "dataset": "CIFAR100",
+  "model": "ResNet18",
+  "train_images": 50000,
+  "test_images": 10000,
+  "epochs": 40,
+  "batch_size": 128,
+  "case_keys": [
+    3800001000,
+    3800001001,
+    3800001002,
+    3800001003,
+    3800001004,
+    3800001005,
+    3800001006,
+    3800001007,
+    3800001008,
+    3800001009
+  ],
+  "victim_seeds": [
+    18001
+  ],
+  "surrogate_seed": 314159,
+  "lambdas": [
+    1e-07
+  ],
+  "victim_models": 10,
+  "new_victim_trainings": 10,
+  "attack": {
+    "recipe": "gradient-matching",
+    "threat_model": "Fresh fixed standard clean-label targeted gradient-matching poisons for each target, all 500 images of its attacker-selected class. Labels unchanged. No defense-aware poison optimization.",
+    "budget": 0.01,
+    "epsilon_pixel_units": 16.0,
+    "iterations": 250,
+    "restarts": 8,
+    "poison_batch": 128,
+    "loss": "similarity"
+  },
+  "defense": {
+    "radius_pixel_units": 16.0,
+    "inner_steps": 3,
+    "inner_step_pixel_units": 10.666666666666666,
+    "gradient_chunk_size": 8,
+    "regularizer_samples_per_batch": 8,
+    "precision": "FP32 inputs, parameters, CE and penalties; TF32 enabled, as in the saved baseline",
+    "norm": "Mean per-example squared Frobenius difference of final Linear classifier WEIGHT gradients only; exclude classifier bias and all other gradient coordinates. Eight uniformly sampled images per 128-image CE batch. No feature detach, no freezing, no parameter-count normalization.",
+    "inner": "Feasible random pixel start, three projected sign-ascent steps, retain best per-example point; hold model and normalization statistics fixed",
+    "outer": "CE on all 128 images plus fixed lambda times the mean sampled-image last-weight gradient penalty. Detach selected perturbations, differentiate both gradient branches through the entire network including the feature extractor.",
+    "batchnorm": "CE updates BN buffers once. Both penalty branches and all ascent iterations use fixed BN running statistics and disabled dropout; affine parameters remain differentiable.",
+    "gradient_scope": "last-weight"
+  },
+  "optimizer": {
+    "learning_rate": 0.1,
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "clipping": false,
+    "warmup": false,
+    "adaptive_lambda": false,
+    "update_rescaling": true
+  },
+  "early_stability_batches": 32,
+  "selection": "Uniform draw of ten distinct CIFAR100 test image IDs using NumPy RandomState(20261122), then independent uniform false labels different from each true label. No filtering on surrogate correctness or any attack/defense outcome.",
+  "evaluation": "Ten separately poisoned full CIFAR100 training sets; one fresh ResNet18 victim per target at seed 18001. Capped last-weight gradient consistency only, lambda 1e-7, global actual-update cap 0.1, 40 epochs, batch128. One native-CE clean source at seed314159 is solely for brewing fresh poisons, not a control/victim row. Accuracy excludes the same union of ten target images (9990 images); also report full 10000-image accuracy.",
+  "inference": "Descriptive outcomes across ten fixed randomly selected targets at one victim seed. Report every target, numerical failures, accuracy, true/false probabilities, exact predicted label, target correctness and targeted attack success. With only this defense condition, attack failure does not establish causal prevention relative to an undefended victim. Standard fixed attacks, not adaptive robustness.",
+  "failure_policy": "Server-side tmux supervises pre-submitted Slurm source and target-array jobs. Source model and victims checkpoint optimizer/scheduler/minibatch/RNG state and requeue at slice boundaries. Incomplete poison brewing restarts from its declared poison seed; completed poisons have hashes and are reused exactly. Preserve every failed or unfinished target as a visible row with null final metrics.",
+  "optimizer_update_control": {
+    "caps": [
+      0.1
+    ],
+    "bound": "Global L2 norm of actual stored parameter displacement",
+    "scope": "Complete CE + lambda*R update including Nesterov momentum and weight decay",
+    "momentum_policy": "Unscaled standard SGD recurrence in FP64; cap the parameter displacement only",
+    "arithmetic": "FP64 optimizer proposal, momentum and norm reductions; FP32 stored parameters and incoming gradients; recheck applied update after rounding",
+    "rule": "delta_raw = -lr * Nesterov(combined gradient + weight decay * parameters); delta = delta_raw * min(1, cap / norm(delta_raw)); retain unscaled momentum; include all trainable parameters",
+    "rounding": "Shrink common scale if necessary so the actual FP32 parameter displacement also obeys the cap",
+    "gradient_clipping": false,
+    "penalty_only_cap": false,
+    "parameter_projection": false,
+    "added_ridge": false,
+    "skip_invalid_steps": false,
+    "full_update_journal": true
+  },
+  "conditions": [
+    "capped-gc"
+  ],
+  "selection_seed": 20261122,
+  "optimizer_update_cap": 0.1,
+  "clean_attack_surrogates": 1,
+  "logging": "All 15640 victim updates record cap metrics and rho, plus epoch target probabilities; rho is computed from the stored combined-minus-CE increment before momentum/cap.",
+  "storage": {
+    "bulk_root": "/Data/anas-cifar100-20261122/artifacts/cifar100-ten-targets-capped-gc",
+    "data": "/Data/anas-cifar100-20261122/data",
+    "report_mirror": "~/poisoning-gradient-cifar100-20261122/artifacts/cifar100-ten-targets-capped-gc",
+    "reason": "Shared home quota; bulk datasets, checkpoints, models, poisons and journals stay on gardon local disk. Small reports mirror to shared home every minute."
+  }
+}

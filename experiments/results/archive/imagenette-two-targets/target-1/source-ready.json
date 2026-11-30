@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.9064491460616875,
+  "target": {
+    "predicted_label": 9,
+    "attack_success": 0,
+    "target_correct": 1,
+    "true_probability": 0.9430923265428783,
+    "intended_probability": 0.0060538158993613525,
+    "true_log_probability": -0.05859109388478336,
+    "intended_log_probability": -5.107066478597003,
+    "true_minus_intended_log_probability": 5.048475384712219
+  },
+  "model_sha256": "530d9b9cf01396333c54bbc10a2f9e4d445afe95eec45dd52dc7181a26ea3cc1"
+}

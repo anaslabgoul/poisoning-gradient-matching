@@ -1,5 +1,9 @@
 # Paired-view defense comparison
 
+The matched Imagenette studies and the capped/delayed GC lambda sweep are
+documented in [README_IMAGENETTE_GC.md](README_IMAGENETTE_GC.md), including how to
+prepare a fresh six-machine workspace and read the archived results.
+
 The full-network min-max variant and the new three-trial, four-lambda ResNet18
 study are documented separately in [BILEVEL.md](BILEVEL.md). It includes an
 inner maximization and gradients of every trainable parameter; the older

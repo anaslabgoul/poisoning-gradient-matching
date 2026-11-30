@@ -1,0 +1,172 @@
+{
+  "error": "Nonfinite normalization buffer.",
+  "epoch_zero_based": 0,
+  "offset": 1920,
+  "all_parameters_finite": true,
+  "parameter_norm": 3016307284.567873,
+  "maximum_parameter_abs": 764282560.0,
+  "all_momentum_finite": true,
+  "momentum_norm": 14598374261.157242,
+  "nonfinite_tensors": [
+    {
+      "name": "layers.0.1.bn2.running_var",
+      "shape": [
+        64
+      ],
+      "nan": 0,
+      "positive_inf": 2,
+      "negative_inf": 0,
+      "nonfinite": 2
+    }
+  ],
+  "last_successful_update": {
+    "parameter_norm": 1092916006.06651,
+    "parameter_update_norm": 1068479057.2476913,
+    "momentum_norm": 5662940019.6955385,
+    "total_gradient_norm_by_layer": {
+      "conv1": 1404200785.4810748,
+      "bn1": 656737487.9612279,
+      "layers.0.0.conv1": 739411478.7530603,
+      "layers.0.0.bn1": 178224204.61250678,
+      "layers.0.0.conv2": 1696514130.306482,
+      "layers.0.0.bn2": 2711113891.8378344,
+      "layers.0.1.conv1": 1146773770.5885367,
+      "layers.0.1.bn1": 967326412.1384119,
+      "layers.0.1.conv2": 1750336762.3906145,
+      "layers.0.1.bn2": 216364392.57519847,
+      "layers.1.0.conv1": 1283337825.3369966,
+      "layers.1.0.bn1": 945903511.371351,
+      "layers.1.0.conv2": 200830783.32762843,
+      "layers.1.0.bn2": 424933582.6349267,
+      "layers.1.0.downsample.0": 100710036.6841826,
+      "layers.1.0.downsample.1": 17068815.186925538,
+      "layers.1.1.conv1": 422973315.4905678,
+      "layers.1.1.bn1": 218146183.3447142,
+      "layers.1.1.conv2": 593410200.979835,
+      "layers.1.1.bn2": 219242210.997413,
+      "layers.2.0.conv1": 162808638.57645065,
+      "layers.2.0.bn1": 70094828.40105711,
+      "layers.2.0.conv2": 266657122.22441655,
+      "layers.2.0.bn2": 253869140.68594897,
+      "layers.2.0.downsample.0": 74284802.93810159,
+      "layers.2.0.downsample.1": 46119168.16742809,
+      "layers.2.1.conv1": 1614547950.4639554,
+      "layers.2.1.bn1": 20753567.720292345,
+      "layers.2.1.conv2": 1351111837.9830408,
+      "layers.2.1.bn2": 1340361385.6909082,
+      "layers.3.0.conv1": 779598096.4042495,
+      "layers.3.0.bn1": 1211483749.0203116,
+      "layers.3.0.conv2": 787555714.1587135,
+      "layers.3.0.bn2": 324972859.1588206,
+      "layers.3.0.downsample.0": 19700700.762144614,
+      "layers.3.0.downsample.1": 197620205.42723885,
+      "layers.3.1.conv1": 173948249.06989652,
+      "layers.3.1.bn1": 36013015.50978954,
+      "layers.3.1.conv2": 455562298.7358148,
+      "layers.3.1.bn2": 52450558.68417236,
+      "fc": 368912946.4450965
+    },
+    "batchnorm": {
+      "bn1": {
+        "minimum_running_variance": 938.1705322265625,
+        "maximum_running_variance": 82025889398784.0,
+        "maximum_running_mean_abs": 150613.578125
+      },
+      "layers.0.0.bn1": {
+        "minimum_running_variance": 2140788621312.0,
+        "maximum_running_variance": 3.236986319585079e+26,
+        "maximum_running_mean_abs": 3120873078784.0
+      },
+      "layers.0.0.bn2": {
+        "minimum_running_variance": 34089023307776.0,
+        "maximum_running_variance": 3.8094673713220404e+26,
+        "maximum_running_mean_abs": 7689916645376.0
+      },
+      "layers.0.1.bn1": {
+        "minimum_running_variance": 20074805067776.0,
+        "maximum_running_variance": 1.9801177810577602e+26,
+        "maximum_running_mean_abs": 3147811782656.0
+      },
+      "layers.0.1.bn2": {
+        "minimum_running_variance": 1446353590812672.0,
+        "maximum_running_variance": 7.471107258003855e+27,
+        "maximum_running_mean_abs": 35567341404160.0
+      },
+      "layers.1.0.bn1": {
+        "minimum_running_variance": 1567563317248.0,
+        "maximum_running_variance": 4.031748718948857e+29,
+        "maximum_running_mean_abs": 203148446662656.0
+      },
+      "layers.1.0.bn2": {
+        "minimum_running_variance": 54259560448.0,
+        "maximum_running_variance": 5.438202993527787e+25,
+        "maximum_running_mean_abs": 3813790973952.0
+      },
+      "layers.1.0.downsample.1": {
+        "minimum_running_variance": 821233385472.0,
+        "maximum_running_variance": 5.222145595798184e+26,
+        "maximum_running_mean_abs": 6907931131904.0
+      },
+      "layers.1.1.bn1": {
+        "minimum_running_variance": 19291217920.0,
+        "maximum_running_variance": 2.0807942072539633e+27,
+        "maximum_running_mean_abs": 12853786443776.0
+      },
+      "layers.1.1.bn2": {
+        "minimum_running_variance": 102247636992.0,
+        "maximum_running_variance": 1.882699234332415e+26,
+        "maximum_running_mean_abs": 2884568350720.0
+      },
+      "layers.2.0.bn1": {
+        "minimum_running_variance": 15952762880.0,
+        "maximum_running_variance": 1.1278353346191516e+27,
+        "maximum_running_mean_abs": 8391139786752.0
+      },
+      "layers.2.0.bn2": {
+        "minimum_running_variance": 1233169022976.0,
+        "maximum_running_variance": 2.1096465382987235e+27,
+        "maximum_running_mean_abs": 13070571143168.0
+      },
+      "layers.2.0.downsample.1": {
+        "minimum_running_variance": 13094575104.0,
+        "maximum_running_variance": 2.16910352117141e+25,
+        "maximum_running_mean_abs": 1118742642688.0
+      },
+      "layers.2.1.bn1": {
+        "minimum_running_variance": 153641009152.0,
+        "maximum_running_variance": 2.9100692104010547e+27,
+        "maximum_running_mean_abs": 8428807782400.0
+      },
+      "layers.2.1.bn2": {
+        "minimum_running_variance": 9328193961984.0,
+        "maximum_running_variance": 3.940622157402218e+30,
+        "maximum_running_mean_abs": 263491814424576.0
+      },
+      "layers.3.0.bn1": {
+        "minimum_running_variance": 10823852032.0,
+        "maximum_running_variance": 2.145988505691827e+26,
+        "maximum_running_mean_abs": 2450823839744.0
+      },
+      "layers.3.0.bn2": {
+        "minimum_running_variance": 760555136.0,
+        "maximum_running_variance": 2.3689536441454966e+24,
+        "maximum_running_mean_abs": 637409230848.0
+      },
+      "layers.3.0.downsample.1": {
+        "minimum_running_variance": 1576632704.0,
+        "maximum_running_variance": 3.289585893098443e+23,
+        "maximum_running_mean_abs": 68522663936.0
+      },
+      "layers.3.1.bn1": {
+        "minimum_running_variance": 42845114368.0,
+        "maximum_running_variance": 9.795177568823758e+26,
+        "maximum_running_mean_abs": 19636995227648.0
+      },
+      "layers.3.1.bn2": {
+        "minimum_running_variance": 511971753984.0,
+        "maximum_running_variance": 8.500649264400198e+27,
+        "maximum_running_mean_abs": 32660099432448.0
+      }
+    }
+  }
+}

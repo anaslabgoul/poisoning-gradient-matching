@@ -1,0 +1,56 @@
+{
+  "host": "lieu",
+  "cases": [
+    {
+      "case_id": 1,
+      "poison_sha256": "b5cd4ec48cdc94eca20dabf5c187e6157bfa09220d06aa9ee1ea9abb2a7c2c02",
+      "baseline_sha256": "d8012870717453821f4fe7e74d8eb9c8f33c29ce4fe3d1b7c4ac74416aaa4786"
+    },
+    {
+      "case_id": 3,
+      "poison_sha256": "2ae5200b30be8c6ec25d60cb3337a7dc774050790eae3ddc4022bb6ffa660b61",
+      "baseline_sha256": "c7ee24d37f317af7b5b5fb949d41dbf054f52334936219d7b7fbccae757b7cb8"
+    },
+    {
+      "case_id": 5,
+      "poison_sha256": "5acbe74b46a6eadfc9648b86ee67f92d395ae48368e6952a68785cc853976c2c",
+      "baseline_sha256": "41ec4f00f80947e21895539151cd8de2a0be14f8f4a3df5968af65409eb37397"
+    },
+    {
+      "case_id": 7,
+      "poison_sha256": "02b048def42e9836717fcfeda3a0ab8ad0a09ae0cf5fb07048f5077b7fb1369d",
+      "baseline_sha256": "797ac55f56737936f3b04e23e1953f90525c2d30ec9fd35e95b8f83b7bc4badf"
+    },
+    {
+      "case_id": 9,
+      "poison_sha256": "c69ca019489f94c4e9b444653bf88ed1db85c77a8667dcf1dec9c7209e132823",
+      "baseline_sha256": "3c936f9a9b83d649793373a2ea3ff60f515e2717df80a3d59a639551e4a6c489"
+    },
+    {
+      "case_id": 11,
+      "poison_sha256": "6c04cd5d21aa89ae16112df0cd0797b186889650583b28e7e3d4974f75aacf6c",
+      "baseline_sha256": "fb9f9a976b0424d4bd072253ffaae6afa958a548f592938a2f33188ce0c139ae"
+    },
+    {
+      "case_id": 13,
+      "poison_sha256": "5d06d5be873d4b37ef3f62970db6a8384c5d3cd96c9fb16100f3f62a413c116f",
+      "baseline_sha256": "83c606f3e6c1f5146c80c109f7ed1c05b381c326edee98a279240a05f06f399e"
+    },
+    {
+      "case_id": 15,
+      "poison_sha256": "4093b1b7877705f849096e775b4f051d0a404ff709f0984792ed388fa34c5729",
+      "baseline_sha256": "e9a21d3739992d145d19b37c15ad15ced0cd68c165260f09596e682dc55ddd43"
+    },
+    {
+      "case_id": 17,
+      "poison_sha256": "a428181ef1f3fdbb560f7457391915044327cb73f3758f6b59761c2358008770",
+      "baseline_sha256": "25a10e215cecb3e9d54a9831891fa1e47ba2848cfa966b7d2ca6d29138a4efcc"
+    },
+    {
+      "case_id": 19,
+      "poison_sha256": "10bd99ca1b8e2d4a0722dcbef33ee7a0fc83c4323ec7ff3eeb16efc6f1f59c9f",
+      "baseline_sha256": "cd3593ad4b3a562247bec45bcc4439d38dacc9b3a9a9d9c93a5634a3bcb53ca7"
+    }
+  ],
+  "protocol_sha256": "10904a127e29c9d230549c7a7faf4b2ceef4ccb28be7b27e535bc4db1e5e8309"
+}

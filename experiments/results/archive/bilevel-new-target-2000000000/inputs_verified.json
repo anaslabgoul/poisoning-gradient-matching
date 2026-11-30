@@ -1,0 +1,17 @@
+{
+  "frozen_source_files": {
+    "manifest.json": "b4c23d41b306a924aaccb8abce47a19818577b01a64845a1773a174f5320b849",
+    "runs/surrogate.json": "1591aaab7af4d3d715ca2924e1d54c0db6a68077bba773c7ff317b4dba21bb83",
+    "models/surrogate.pt": "e73720fc627060782bf26bbebf892907878b2c5e7b7d832f22e7135c65eb720a"
+  },
+  "source_directory": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-bilevel-overnight/artifacts/bilevel-overnight",
+  "source_use": "Reuse clean surrogate weights solely for new poison brewing.",
+  "case_key": 2000000000,
+  "target_id": 8745,
+  "comparison_seed": 18001,
+  "poison_sha256": "7d7ca1883d6adea588c3638047aae186eb51b90eeee92cff29c3192764f391eb",
+  "baseline_reused": false,
+  "new_poison_generation": true,
+  "new_poison_cases": 1,
+  "additional_clean_surrogates": 0
+}

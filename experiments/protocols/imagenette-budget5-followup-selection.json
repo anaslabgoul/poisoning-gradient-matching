@@ -1,0 +1,58 @@
+{
+  "selection_seed": 20261126,
+  "selection": "Four distinct true classes drawn uniformly without replacement from the eight classes not previously targeted; uniform image within each class, uniform different attacker label. No model predictions or outcomes inspected.",
+  "cases": [
+    {
+      "case_id": 2,
+      "host": "truite",
+      "local_target_index": 0,
+      "wave": 1,
+      "target_id": 12,
+      "path": "val/n01440764/n01440764_10110.JPEG",
+      "true_wnid": "n01440764",
+      "true_name": "tench",
+      "intended_wnid": "n02102040",
+      "intended_name": "English springer",
+      "poison_seed": 2026112602
+    },
+    {
+      "case_id": 3,
+      "host": "test-253",
+      "local_target_index": 1,
+      "wave": 1,
+      "target_id": 3346,
+      "path": "val/n03445777/n03445777_4062.JPEG",
+      "true_wnid": "n03445777",
+      "true_name": "golf ball",
+      "intended_wnid": "n03028079",
+      "intended_name": "church",
+      "poison_seed": 2026112603
+    },
+    {
+      "case_id": 4,
+      "host": "truite",
+      "local_target_index": 0,
+      "wave": 2,
+      "target_id": 792,
+      "path": "val/n02979186/ILSVRC2012_val_00045110.JPEG",
+      "true_wnid": "n02979186",
+      "true_name": "cassette player",
+      "intended_wnid": "n03028079",
+      "intended_name": "church",
+      "poison_seed": 2026112604
+    },
+    {
+      "case_id": 5,
+      "host": "test-253",
+      "local_target_index": 1,
+      "wave": 2,
+      "target_id": 2539,
+      "path": "val/n03417042/n03417042_29361.JPEG",
+      "true_wnid": "n03417042",
+      "true_name": "garbage truck",
+      "intended_wnid": "n03445777",
+      "intended_name": "golf ball",
+      "poison_seed": 2026112605
+    }
+  ]
+}

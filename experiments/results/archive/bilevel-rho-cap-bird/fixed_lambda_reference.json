@@ -1,0 +1,24 @@
+{
+  "name": "trial-0-lambda-1e-07",
+  "status": "numerical_failure",
+  "seed": 18001,
+  "lambda_weight": 1e-07,
+  "case_key": 3800000000,
+  "target_id": 7171,
+  "epoch": 1,
+  "offset": 1280,
+  "error": "Nonfinite classification loss.",
+  "history": [],
+  "last_finite_metrics": {
+    "classification": 19603.0078125,
+    "regularizer": 7.144289664392423e+24,
+    "loss": 7.144289831852442e+17,
+    "inner_initial": 6.074177643070288e+21,
+    "inner_maximized": 7.144289664392423e+24,
+    "ce_gradient_norm": 212.95430122815327,
+    "weighted_regularizer_gradient_norm": 1.218774277677415e+17,
+    "regularizer_to_ce_gradient_ratio": 572317286219851.6,
+    "gradient_cosine": 0.08122256996969576
+  },
+  "interpretation": "Failed optimization; never count this as a prevented attack or silently alter lambda."
+}

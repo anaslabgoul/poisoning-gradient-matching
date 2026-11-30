@@ -1,0 +1,9 @@
+{
+  "case_key": 3800000000,
+  "seconds": 1725.4458194450126,
+  "peak_gpu_bytes": 3998279168,
+  "matching_loss": 0.32656365633010864,
+  "count": 500,
+  "pixel_linf": 0.062745101749897,
+  "sha256": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487"
+}

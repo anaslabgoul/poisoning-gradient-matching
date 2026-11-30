@@ -1,0 +1,19 @@
+{
+  "updated_utc": "2026-11-26T18:33:09Z",
+  "host": "truite.polytechnique.fr",
+  "target_index": 0,
+  "pid": 452638,
+  "phase": "training",
+  "condition": "standard",
+  "seed": 18001,
+  "epoch": 7,
+  "epochs": 80,
+  "processed": 6848,
+  "train_images": 9469,
+  "metrics": {
+    "classification": 1.0923105478286743,
+    "ce_gradient_norm": 1.8334729787030324,
+    "learning_rate": 0.05
+  },
+  "train_seconds": 79.86607341199124
+}

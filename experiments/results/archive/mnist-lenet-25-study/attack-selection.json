@@ -1,0 +1,41 @@
+{
+  "selected_budget": 0.04,
+  "selected_loss": "SE",
+  "development": [
+    {
+      "budget": 0.01,
+      "attack_loss": "similarity",
+      "successes": 0,
+      "trials": 3,
+      "outcomes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 0.04,
+      "attack_loss": "similarity",
+      "successes": 0,
+      "trials": 3,
+      "outcomes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 0.04,
+      "attack_loss": "SE",
+      "successes": 0,
+      "trials": 3,
+      "outcomes": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "rule": "First setting in [(0.01,cosine),(0.04,cosine),(0.04,squared-gradient)] with >=1 success in three disjoint development cases; otherwise flag weak baseline.",
+  "weak_development_baseline": true
+}

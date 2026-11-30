@@ -1,0 +1,8 @@
+{
+  "phase": "complete_with_failures",
+  "attempted": 6,
+  "expected": 6,
+  "new_defended_trainings": 5,
+  "new_undefended_trainings": 1,
+  "cached_baselines": 0
+}

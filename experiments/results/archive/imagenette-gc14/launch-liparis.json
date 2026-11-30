@@ -1,0 +1,33 @@
+{
+  "host": "liparis",
+  "protocol_sha256": "a246fb8697dbaf546f9a39ed42b37b55db8b723dada558d400aa40bae30fc1e1",
+  "assigned_cases": [
+    3,
+    7,
+    11
+  ],
+  "created_utc": "2026-11-28T08:38:29Z",
+  "jobs": [
+    {
+      "case_id": 3,
+      "job_id": "767",
+      "depends_on": null,
+      "victim_seed": 202611277922,
+      "poison_sha256": "2ae5200b30be8c6ec25d60cb3337a7dc774050790eae3ddc4022bb6ffa660b61"
+    },
+    {
+      "case_id": 7,
+      "job_id": "771",
+      "depends_on": "767",
+      "victim_seed": 202611277926,
+      "poison_sha256": "02b048def42e9836717fcfeda3a0ab8ad0a09ae0cf5fb07048f5077b7fb1369d"
+    },
+    {
+      "case_id": 11,
+      "job_id": "772",
+      "depends_on": "771",
+      "victim_seed": 202611277930,
+      "poison_sha256": "6c04cd5d21aa89ae16112df0cd0797b186889650583b28e7e3d4974f75aacf6c"
+    }
+  ]
+}

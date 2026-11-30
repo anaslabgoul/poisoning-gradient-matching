@@ -1,0 +1,228 @@
+{
+  "host": "lieu",
+  "protocol_sha256": "10904a127e29c9d230549c7a7faf4b2ceef4ccb28be7b27e535bc4db1e5e8309",
+  "planned_tasks": [
+    {
+      "case_id": 1,
+      "method": "delayed-gc"
+    },
+    {
+      "case_id": 1,
+      "method": "capped-gc"
+    },
+    {
+      "case_id": 3,
+      "method": "delayed-gc"
+    },
+    {
+      "case_id": 3,
+      "method": "capped-gc"
+    },
+    {
+      "case_id": 5,
+      "method": "delayed-gc"
+    },
+    {
+      "case_id": 5,
+      "method": "capped-gc"
+    },
+    {
+      "case_id": 7,
+      "method": "delayed-gc"
+    },
+    {
+      "case_id": 7,
+      "method": "capped-gc"
+    },
+    {
+      "case_id": 9,
+      "method": "delayed-gc"
+    },
+    {
+      "case_id": 9,
+      "method": "capped-gc"
+    },
+    {
+      "case_id": 11,
+      "method": "delayed-gc"
+    },
+    {
+      "case_id": 11,
+      "method": "capped-gc"
+    },
+    {
+      "case_id": 13,
+      "method": "delayed-gc"
+    },
+    {
+      "case_id": 13,
+      "method": "capped-gc"
+    },
+    {
+      "case_id": 15,
+      "method": "delayed-gc"
+    },
+    {
+      "case_id": 15,
+      "method": "capped-gc"
+    },
+    {
+      "case_id": 17,
+      "method": "delayed-gc"
+    },
+    {
+      "case_id": 17,
+      "method": "capped-gc"
+    },
+    {
+      "case_id": 19,
+      "method": "delayed-gc"
+    },
+    {
+      "case_id": 19,
+      "method": "capped-gc"
+    }
+  ],
+  "jobs": [
+    {
+      "case_id": 1,
+      "method": "delayed-gc",
+      "job_id": "3267",
+      "depends_on": null,
+      "victim_seed": 202611277920
+    },
+    {
+      "case_id": 1,
+      "method": "capped-gc",
+      "job_id": "3268",
+      "depends_on": "3267",
+      "victim_seed": 202611277920
+    },
+    {
+      "case_id": 3,
+      "method": "delayed-gc",
+      "job_id": "3269",
+      "depends_on": "3268",
+      "victim_seed": 202611277922
+    },
+    {
+      "case_id": 3,
+      "method": "capped-gc",
+      "job_id": "3270",
+      "depends_on": "3269",
+      "victim_seed": 202611277922
+    },
+    {
+      "case_id": 5,
+      "method": "delayed-gc",
+      "job_id": "3271",
+      "depends_on": "3270",
+      "victim_seed": 202611277924
+    },
+    {
+      "case_id": 5,
+      "method": "capped-gc",
+      "job_id": "3272",
+      "depends_on": "3271",
+      "victim_seed": 202611277924
+    },
+    {
+      "case_id": 7,
+      "method": "delayed-gc",
+      "job_id": "3273",
+      "depends_on": "3272",
+      "victim_seed": 202611277926
+    },
+    {
+      "case_id": 7,
+      "method": "capped-gc",
+      "job_id": "3274",
+      "depends_on": "3273",
+      "victim_seed": 202611277926
+    },
+    {
+      "case_id": 9,
+      "method": "delayed-gc",
+      "job_id": "3275",
+      "depends_on": "3274",
+      "victim_seed": 202611277928
+    },
+    {
+      "case_id": 9,
+      "method": "capped-gc",
+      "job_id": "3276",
+      "depends_on": "3275",
+      "victim_seed": 202611277928
+    },
+    {
+      "case_id": 11,
+      "method": "delayed-gc",
+      "job_id": "3277",
+      "depends_on": "3276",
+      "victim_seed": 202611277930
+    },
+    {
+      "case_id": 11,
+      "method": "capped-gc",
+      "job_id": "3278",
+      "depends_on": "3277",
+      "victim_seed": 202611277930
+    },
+    {
+      "case_id": 13,
+      "method": "delayed-gc",
+      "job_id": "3279",
+      "depends_on": "3278",
+      "victim_seed": 202611277932
+    },
+    {
+      "case_id": 13,
+      "method": "capped-gc",
+      "job_id": "3280",
+      "depends_on": "3279",
+      "victim_seed": 202611277932
+    },
+    {
+      "case_id": 15,
+      "method": "delayed-gc",
+      "job_id": "3281",
+      "depends_on": "3280",
+      "victim_seed": 202611277934
+    },
+    {
+      "case_id": 15,
+      "method": "capped-gc",
+      "job_id": "3282",
+      "depends_on": "3281",
+      "victim_seed": 202611277934
+    },
+    {
+      "case_id": 17,
+      "method": "delayed-gc",
+      "job_id": "3283",
+      "depends_on": "3282",
+      "victim_seed": 202611277936
+    },
+    {
+      "case_id": 17,
+      "method": "capped-gc",
+      "job_id": "3284",
+      "depends_on": "3283",
+      "victim_seed": 202611277936
+    },
+    {
+      "case_id": 19,
+      "method": "delayed-gc",
+      "job_id": "3285",
+      "depends_on": "3284",
+      "victim_seed": 202611277938
+    },
+    {
+      "case_id": 19,
+      "method": "capped-gc",
+      "job_id": "3286",
+      "depends_on": "3285",
+      "victim_seed": 202611277938
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "host": "liparis",
+  "job_id": 4081,
+  "tmux_socket": "wb-rho-10",
+  "tmux_session": "rho-10",
+  "repository": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-rho-10",
+  "output": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-rho-10/artifacts/bilevel-rho-cap-10-bird",
+  "commit": "1d4c05d7eb1ac2705a89ecb586eabaed733dac84",
+  "branch": "codex/bilevel-rho-cap-10-bird",
+  "rho_limit": 10,
+  "lambda_ceiling": 1E-07,
+  "seed": 18001,
+  "target_id": 7171,
+  "true_class": "bird",
+  "attacker_class": "airplane",
+  "local_tests": "40 passed, one GPU test skipped",
+  "host_tests": "41 passed",
+  "verified_updates": 56,
+  "maximum_rho_at_launch_check": 3.9321779886047263,
+  "hard_stop_utc": "2026-11-15T21:00:00+00:00",
+  "recorded_at_utc": "2026-11-15T15:56:11.7864971Z"
+}

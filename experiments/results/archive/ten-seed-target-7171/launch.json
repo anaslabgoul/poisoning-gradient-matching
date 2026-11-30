@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "remote": "lituanie.polytechnique.fr",
+  "remote_root": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-seed-study-20261120",
+  "output": "artifacts/ten-seed-target-7171",
+  "execution_commit": "3740ad3",
+  "tmux_socket": "wb-ten-seeds-20261120",
+  "tmux_session": "ten-seeds",
+  "seeds": [
+    18001,
+    18002,
+    18003,
+    18004,
+    18005,
+    18006,
+    18007,
+    18008,
+    18009,
+    18010
+  ],
+  "target_id": 7171,
+  "true_label": "bird",
+  "false_label": "airplane",
+  "conditions": [
+    {
+      "key": "standard",
+      "lambda_weight": 0,
+      "update_cap": null
+    },
+    {
+      "key": "capped-ce",
+      "lambda_weight": 0,
+      "update_cap": 0.1
+    },
+    {
+      "key": "capped-gc",
+      "lambda_weight": 1e-07,
+      "update_cap": 0.1
+    }
+  ],
+  "new_victim_trainings": 30,
+  "reused_models": 0,
+  "epochs": 40,
+  "batch_size": 128,
+  "gpu": "NVIDIA RTX A4000",
+  "tests": "37 tests passed locally and on lituanie; pairing, seed scope, fresh-run and audit checks passed.",
+  "scheduler": "Pre-submit all ten seed tasks in one serial Slurm array 0-9%1. Each seed task trains three models, checkpoints every two minutes/epoch, and self-requeues after an intentional slice yield. Array eligible for node-failure requeue.",
+  "previous_experiment_unchanged": true,
+  "array_job_id": 36,
+  "active_seed": 18001,
+  "queued_seed_tasks": 9,
+  "previous_experiment_job": 35,
+  "verified_report_rows": 30,
+  "verified_tmux_alive": true,
+  "completed_models": 30,
+  "numerical_failures": 0,
+  "results_retrieved": true,
+  "cap_bound_violations": 0
+}

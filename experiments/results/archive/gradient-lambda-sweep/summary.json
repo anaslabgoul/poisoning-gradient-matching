@@ -1,0 +1,843 @@
+{
+  "complete": true,
+  "completed_new_runs": 250,
+  "expected_new_runs": 250,
+  "settings": [
+    {
+      "index": 0,
+      "lambda": 0.0,
+      "directory": "lambda-00",
+      "complete": true,
+      "completed": 25,
+      "expected": 25,
+      "frozen_baseline": {
+        "trials": 25,
+        "successes": 16,
+        "asr": 0.64,
+        "mean_clean_accuracy": 0.79864
+      },
+      "method": "gradient-consistency",
+      "paired": {
+        "trials": 25,
+        "baseline_successes": 16,
+        "defended_successes": 17,
+        "baseline_asr": 0.64,
+        "defended_asr": 0.68,
+        "asr_reduction_pp": -4.0,
+        "relative_asr_reduction": -0.0625,
+        "baseline_accuracy": 0.79864,
+        "defended_accuracy": 0.795528,
+        "accuracy_change_pp": -0.31120000000000125,
+        "attacks_prevented": 2,
+        "attacks_introduced": 3,
+        "asr_reduction_seed_bootstrap_95ci_pp": [
+          -21.73913043478261,
+          12.0
+        ],
+        "accuracy_change_seed_bootstrap_95ci_pp": [
+          -0.4648240740740759,
+          -0.15439576923076964
+        ]
+      },
+      "per_target": [
+        {
+          "target_id": 2189,
+          "trials": 5,
+          "true_label": 2,
+          "intended_label": 4,
+          "baseline_successes": 1,
+          "defended_successes": 0,
+          "asr_reduction_pp": 20.0,
+          "accuracy_change_pp": -0.6180000000000008
+        },
+        {
+          "target_id": 4913,
+          "trials": 10,
+          "true_label": 1,
+          "intended_label": 8,
+          "baseline_successes": 10,
+          "defended_successes": 10,
+          "asr_reduction_pp": 0.0,
+          "accuracy_change_pp": -0.16800000000000037
+        },
+        {
+          "target_id": 9890,
+          "trials": 10,
+          "true_label": 0,
+          "intended_label": 9,
+          "baseline_successes": 5,
+          "defended_successes": 7,
+          "asr_reduction_pp": -20.0,
+          "accuracy_change_pp": -0.3010000000000024
+        }
+      ],
+      "uncertainty": "Descriptive paired seed-block bootstrap, 10,000 draws; conditional on these three fixed target images. Not a population-wide robustness claim.",
+      "status": {
+        "phase": "complete",
+        "completed": 25,
+        "expected": 25,
+        "wall_seconds": 1347.9957642555237
+      }
+    },
+    {
+      "index": 1,
+      "lambda": 1e-05,
+      "directory": "lambda-01",
+      "complete": true,
+      "completed": 25,
+      "expected": 25,
+      "frozen_baseline": {
+        "trials": 25,
+        "successes": 16,
+        "asr": 0.64,
+        "mean_clean_accuracy": 0.79864
+      },
+      "method": "gradient-consistency",
+      "paired": {
+        "trials": 25,
+        "baseline_successes": 16,
+        "defended_successes": 19,
+        "baseline_asr": 0.64,
+        "defended_asr": 0.76,
+        "asr_reduction_pp": -12.0,
+        "relative_asr_reduction": -0.1875,
+        "baseline_accuracy": 0.79864,
+        "defended_accuracy": 0.7955120000000001,
+        "accuracy_change_pp": -0.3128000000000002,
+        "attacks_prevented": 1,
+        "attacks_introduced": 4,
+        "asr_reduction_seed_bootstrap_95ci_pp": [
+          -28.0,
+          4.0
+        ],
+        "accuracy_change_seed_bootstrap_95ci_pp": [
+          -0.476108695652175,
+          -0.17642526455026342
+        ]
+      },
+      "per_target": [
+        {
+          "target_id": 2189,
+          "trials": 5,
+          "true_label": 2,
+          "intended_label": 4,
+          "baseline_successes": 1,
+          "defended_successes": 0,
+          "asr_reduction_pp": 20.0,
+          "accuracy_change_pp": -0.1540000000000008
+        },
+        {
+          "target_id": 4913,
+          "trials": 10,
+          "true_label": 1,
+          "intended_label": 8,
+          "baseline_successes": 10,
+          "defended_successes": 10,
+          "asr_reduction_pp": 0.0,
+          "accuracy_change_pp": -0.49799999999999844
+        },
+        {
+          "target_id": 9890,
+          "trials": 10,
+          "true_label": 0,
+          "intended_label": 9,
+          "baseline_successes": 5,
+          "defended_successes": 9,
+          "asr_reduction_pp": -40.0,
+          "accuracy_change_pp": -0.20700000000000163
+        }
+      ],
+      "uncertainty": "Descriptive paired seed-block bootstrap, 10,000 draws; conditional on these three fixed target images. Not a population-wide robustness claim.",
+      "status": {
+        "phase": "complete",
+        "completed": 25,
+        "expected": 25,
+        "wall_seconds": 1346.9493148326874
+      }
+    },
+    {
+      "index": 2,
+      "lambda": 0.0001,
+      "directory": "lambda-02",
+      "complete": true,
+      "completed": 25,
+      "expected": 25,
+      "frozen_baseline": {
+        "trials": 25,
+        "successes": 16,
+        "asr": 0.64,
+        "mean_clean_accuracy": 0.79864
+      },
+      "method": "gradient-consistency",
+      "paired": {
+        "trials": 25,
+        "baseline_successes": 16,
+        "defended_successes": 18,
+        "baseline_asr": 0.64,
+        "defended_asr": 0.72,
+        "asr_reduction_pp": -8.0,
+        "relative_asr_reduction": -0.125,
+        "baseline_accuracy": 0.79864,
+        "defended_accuracy": 0.7946639999999999,
+        "accuracy_change_pp": -0.3975999999999997,
+        "attacks_prevented": 2,
+        "attacks_introduced": 4,
+        "asr_reduction_seed_bootstrap_95ci_pp": [
+          -23.80952380952381,
+          7.407407407407407
+        ],
+        "accuracy_change_seed_bootstrap_95ci_pp": [
+          -0.5333392857142852,
+          -0.2467900000000009
+        ]
+      },
+      "per_target": [
+        {
+          "target_id": 2189,
+          "trials": 5,
+          "true_label": 2,
+          "intended_label": 4,
+          "baseline_successes": 1,
+          "defended_successes": 0,
+          "asr_reduction_pp": 20.0,
+          "accuracy_change_pp": -0.544
+        },
+        {
+          "target_id": 4913,
+          "trials": 10,
+          "true_label": 1,
+          "intended_label": 8,
+          "baseline_successes": 10,
+          "defended_successes": 10,
+          "asr_reduction_pp": 0.0,
+          "accuracy_change_pp": -0.3290000000000004
+        },
+        {
+          "target_id": 9890,
+          "trials": 10,
+          "true_label": 0,
+          "intended_label": 9,
+          "baseline_successes": 5,
+          "defended_successes": 8,
+          "asr_reduction_pp": -30.0,
+          "accuracy_change_pp": -0.3929999999999989
+        }
+      ],
+      "uncertainty": "Descriptive paired seed-block bootstrap, 10,000 draws; conditional on these three fixed target images. Not a population-wide robustness claim.",
+      "status": {
+        "phase": "complete",
+        "completed": 25,
+        "expected": 25,
+        "wall_seconds": 1346.0751991271973
+      }
+    },
+    {
+      "index": 3,
+      "lambda": 0.0003,
+      "directory": "lambda-03",
+      "complete": true,
+      "completed": 25,
+      "expected": 25,
+      "frozen_baseline": {
+        "trials": 25,
+        "successes": 16,
+        "asr": 0.64,
+        "mean_clean_accuracy": 0.79864
+      },
+      "method": "gradient-consistency",
+      "paired": {
+        "trials": 25,
+        "baseline_successes": 16,
+        "defended_successes": 14,
+        "baseline_asr": 0.64,
+        "defended_asr": 0.56,
+        "asr_reduction_pp": 8.0,
+        "relative_asr_reduction": 0.125,
+        "baseline_accuracy": 0.79864,
+        "defended_accuracy": 0.7967960000000001,
+        "accuracy_change_pp": -0.18439999999999968,
+        "attacks_prevented": 5,
+        "attacks_introduced": 3,
+        "asr_reduction_seed_bootstrap_95ci_pp": [
+          -13.043478260869565,
+          29.62962962962963
+        ],
+        "accuracy_change_seed_bootstrap_95ci_pp": [
+          -0.3895652173913054,
+          0.026086956521738237
+        ]
+      },
+      "per_target": [
+        {
+          "target_id": 2189,
+          "trials": 5,
+          "true_label": 2,
+          "intended_label": 4,
+          "baseline_successes": 1,
+          "defended_successes": 0,
+          "asr_reduction_pp": 20.0,
+          "accuracy_change_pp": -0.3239999999999976
+        },
+        {
+          "target_id": 4913,
+          "trials": 10,
+          "true_label": 1,
+          "intended_label": 8,
+          "baseline_successes": 10,
+          "defended_successes": 10,
+          "asr_reduction_pp": 0.0,
+          "accuracy_change_pp": -0.16800000000000037
+        },
+        {
+          "target_id": 9890,
+          "trials": 10,
+          "true_label": 0,
+          "intended_label": 9,
+          "baseline_successes": 5,
+          "defended_successes": 4,
+          "asr_reduction_pp": 10.0,
+          "accuracy_change_pp": -0.131
+        }
+      ],
+      "uncertainty": "Descriptive paired seed-block bootstrap, 10,000 draws; conditional on these three fixed target images. Not a population-wide robustness claim.",
+      "status": {
+        "phase": "complete",
+        "completed": 25,
+        "expected": 25,
+        "wall_seconds": 1345.7040824890137
+      }
+    },
+    {
+      "index": 4,
+      "lambda": 0.001,
+      "directory": "lambda-04",
+      "complete": true,
+      "completed": 25,
+      "expected": 25,
+      "frozen_baseline": {
+        "trials": 25,
+        "successes": 16,
+        "asr": 0.64,
+        "mean_clean_accuracy": 0.79864
+      },
+      "method": "gradient-consistency",
+      "paired": {
+        "trials": 25,
+        "baseline_successes": 16,
+        "defended_successes": 15,
+        "baseline_asr": 0.64,
+        "defended_asr": 0.6,
+        "asr_reduction_pp": 4.0,
+        "relative_asr_reduction": 0.0625,
+        "baseline_accuracy": 0.79864,
+        "defended_accuracy": 0.795568,
+        "accuracy_change_pp": -0.30720000000000036,
+        "attacks_prevented": 3,
+        "attacks_introduced": 2,
+        "asr_reduction_seed_bootstrap_95ci_pp": [
+          -13.043478260869565,
+          20.833333333333332
+        ],
+        "accuracy_change_seed_bootstrap_95ci_pp": [
+          -0.43999999999999984,
+          -0.17110833333333342
+        ]
+      },
+      "per_target": [
+        {
+          "target_id": 2189,
+          "trials": 5,
+          "true_label": 2,
+          "intended_label": 4,
+          "baseline_successes": 1,
+          "defended_successes": 0,
+          "asr_reduction_pp": 20.0,
+          "accuracy_change_pp": -0.5920000000000014
+        },
+        {
+          "target_id": 4913,
+          "trials": 10,
+          "true_label": 1,
+          "intended_label": 8,
+          "baseline_successes": 10,
+          "defended_successes": 10,
+          "asr_reduction_pp": 0.0,
+          "accuracy_change_pp": -0.20899999999999921
+        },
+        {
+          "target_id": 9890,
+          "trials": 10,
+          "true_label": 0,
+          "intended_label": 9,
+          "baseline_successes": 5,
+          "defended_successes": 5,
+          "asr_reduction_pp": 0.0,
+          "accuracy_change_pp": -0.263000000000001
+        }
+      ],
+      "uncertainty": "Descriptive paired seed-block bootstrap, 10,000 draws; conditional on these three fixed target images. Not a population-wide robustness claim.",
+      "status": {
+        "phase": "complete",
+        "completed": 25,
+        "expected": 25,
+        "wall_seconds": 1349.3455781936646
+      }
+    },
+    {
+      "index": 5,
+      "lambda": 0.003,
+      "directory": "lambda-05",
+      "complete": true,
+      "completed": 25,
+      "expected": 25,
+      "frozen_baseline": {
+        "trials": 25,
+        "successes": 16,
+        "asr": 0.64,
+        "mean_clean_accuracy": 0.79864
+      },
+      "method": "gradient-consistency",
+      "paired": {
+        "trials": 25,
+        "baseline_successes": 16,
+        "defended_successes": 16,
+        "baseline_asr": 0.64,
+        "defended_asr": 0.64,
+        "asr_reduction_pp": 0.0,
+        "relative_asr_reduction": 0.0,
+        "baseline_accuracy": 0.79864,
+        "defended_accuracy": 0.7961600000000001,
+        "accuracy_change_pp": -0.24800000000000022,
+        "attacks_prevented": 1,
+        "attacks_introduced": 1,
+        "asr_reduction_seed_bootstrap_95ci_pp": [
+          -12.5,
+          11.11111111111111
+        ],
+        "accuracy_change_seed_bootstrap_95ci_pp": [
+          -0.3914298941798931,
+          -0.11499999999999995
+        ]
+      },
+      "per_target": [
+        {
+          "target_id": 2189,
+          "trials": 5,
+          "true_label": 2,
+          "intended_label": 4,
+          "baseline_successes": 1,
+          "defended_successes": 0,
+          "asr_reduction_pp": 20.0,
+          "accuracy_change_pp": -0.4919999999999991
+        },
+        {
+          "target_id": 4913,
+          "trials": 10,
+          "true_label": 1,
+          "intended_label": 8,
+          "baseline_successes": 10,
+          "defended_successes": 10,
+          "asr_reduction_pp": 0.0,
+          "accuracy_change_pp": 0.015999999999999348
+        },
+        {
+          "target_id": 9890,
+          "trials": 10,
+          "true_label": 0,
+          "intended_label": 9,
+          "baseline_successes": 5,
+          "defended_successes": 6,
+          "asr_reduction_pp": -10.0,
+          "accuracy_change_pp": -0.39000000000000035
+        }
+      ],
+      "uncertainty": "Descriptive paired seed-block bootstrap, 10,000 draws; conditional on these three fixed target images. Not a population-wide robustness claim.",
+      "status": {
+        "phase": "complete",
+        "completed": 25,
+        "expected": 25,
+        "wall_seconds": 1347.804550409317
+      }
+    },
+    {
+      "index": 6,
+      "lambda": 0.01,
+      "directory": "lambda-06",
+      "complete": true,
+      "completed": 25,
+      "expected": 25,
+      "frozen_baseline": {
+        "trials": 25,
+        "successes": 16,
+        "asr": 0.64,
+        "mean_clean_accuracy": 0.79864
+      },
+      "method": "gradient-consistency",
+      "paired": {
+        "trials": 25,
+        "baseline_successes": 16,
+        "defended_successes": 14,
+        "baseline_asr": 0.64,
+        "defended_asr": 0.56,
+        "asr_reduction_pp": 8.0,
+        "relative_asr_reduction": 0.125,
+        "baseline_accuracy": 0.79864,
+        "defended_accuracy": 0.797876,
+        "accuracy_change_pp": -0.07640000000000091,
+        "attacks_prevented": 5,
+        "attacks_introduced": 3,
+        "asr_reduction_seed_bootstrap_95ci_pp": [
+          -14.285714285714286,
+          29.166666666666668
+        ],
+        "accuracy_change_seed_bootstrap_95ci_pp": [
+          -0.24636525974026133,
+          0.10791874999999967
+        ]
+      },
+      "per_target": [
+        {
+          "target_id": 2189,
+          "trials": 5,
+          "true_label": 2,
+          "intended_label": 4,
+          "baseline_successes": 1,
+          "defended_successes": 0,
+          "asr_reduction_pp": 20.0,
+          "accuracy_change_pp": -0.4420000000000002
+        },
+        {
+          "target_id": 4913,
+          "trials": 10,
+          "true_label": 1,
+          "intended_label": 8,
+          "baseline_successes": 10,
+          "defended_successes": 10,
+          "asr_reduction_pp": 0.0,
+          "accuracy_change_pp": -0.015000000000000568
+        },
+        {
+          "target_id": 9890,
+          "trials": 10,
+          "true_label": 0,
+          "intended_label": 9,
+          "baseline_successes": 5,
+          "defended_successes": 4,
+          "asr_reduction_pp": 10.0,
+          "accuracy_change_pp": 0.044999999999998375
+        }
+      ],
+      "uncertainty": "Descriptive paired seed-block bootstrap, 10,000 draws; conditional on these three fixed target images. Not a population-wide robustness claim.",
+      "status": {
+        "phase": "complete",
+        "completed": 25,
+        "expected": 25,
+        "wall_seconds": 1347.5364508628845
+      }
+    },
+    {
+      "index": 7,
+      "lambda": 0.03,
+      "directory": "lambda-07",
+      "complete": true,
+      "completed": 25,
+      "expected": 25,
+      "frozen_baseline": {
+        "trials": 25,
+        "successes": 16,
+        "asr": 0.64,
+        "mean_clean_accuracy": 0.79864
+      },
+      "method": "gradient-consistency",
+      "paired": {
+        "trials": 25,
+        "baseline_successes": 16,
+        "defended_successes": 13,
+        "baseline_asr": 0.64,
+        "defended_asr": 0.52,
+        "asr_reduction_pp": 12.0,
+        "relative_asr_reduction": 0.1875,
+        "baseline_accuracy": 0.79864,
+        "defended_accuracy": 0.7958200000000001,
+        "accuracy_change_pp": -0.28200000000000136,
+        "attacks_prevented": 5,
+        "attacks_introduced": 2,
+        "asr_reduction_seed_bootstrap_95ci_pp": [
+          -8.0,
+          30.434782608695652
+        ],
+        "accuracy_change_seed_bootstrap_95ci_pp": [
+          -0.4884615384615389,
+          -0.04999000000000092
+        ]
+      },
+      "per_target": [
+        {
+          "target_id": 2189,
+          "trials": 5,
+          "true_label": 2,
+          "intended_label": 4,
+          "baseline_successes": 1,
+          "defended_successes": 0,
+          "asr_reduction_pp": 20.0,
+          "accuracy_change_pp": -0.5640000000000023
+        },
+        {
+          "target_id": 4913,
+          "trials": 10,
+          "true_label": 1,
+          "intended_label": 8,
+          "baseline_successes": 10,
+          "defended_successes": 10,
+          "asr_reduction_pp": 0.0,
+          "accuracy_change_pp": -0.28100000000000236
+        },
+        {
+          "target_id": 9890,
+          "trials": 10,
+          "true_label": 0,
+          "intended_label": 9,
+          "baseline_successes": 5,
+          "defended_successes": 3,
+          "asr_reduction_pp": 20.0,
+          "accuracy_change_pp": -0.1419999999999999
+        }
+      ],
+      "uncertainty": "Descriptive paired seed-block bootstrap, 10,000 draws; conditional on these three fixed target images. Not a population-wide robustness claim.",
+      "status": {
+        "phase": "complete",
+        "completed": 25,
+        "expected": 25,
+        "wall_seconds": 1347.3190257549286
+      }
+    },
+    {
+      "index": 8,
+      "lambda": 0.1,
+      "directory": "lambda-08",
+      "complete": true,
+      "completed": 25,
+      "expected": 25,
+      "frozen_baseline": {
+        "trials": 25,
+        "successes": 16,
+        "asr": 0.64,
+        "mean_clean_accuracy": 0.79864
+      },
+      "method": "gradient-consistency",
+      "paired": {
+        "trials": 25,
+        "baseline_successes": 16,
+        "defended_successes": 12,
+        "baseline_asr": 0.64,
+        "defended_asr": 0.48,
+        "asr_reduction_pp": 16.0,
+        "relative_asr_reduction": 0.25,
+        "baseline_accuracy": 0.79864,
+        "defended_accuracy": 0.7907600000000001,
+        "accuracy_change_pp": -0.7879999999999998,
+        "attacks_prevented": 4,
+        "attacks_introduced": 0,
+        "asr_reduction_seed_bootstrap_95ci_pp": [
+          4.0,
+          29.166666666666668
+        ],
+        "accuracy_change_seed_bootstrap_95ci_pp": [
+          -0.9599999999999994,
+          -0.6113043478260877
+        ]
+      },
+      "per_target": [
+        {
+          "target_id": 2189,
+          "trials": 5,
+          "true_label": 2,
+          "intended_label": 4,
+          "baseline_successes": 1,
+          "defended_successes": 0,
+          "asr_reduction_pp": 20.0,
+          "accuracy_change_pp": -1.2339999999999995
+        },
+        {
+          "target_id": 4913,
+          "trials": 10,
+          "true_label": 1,
+          "intended_label": 8,
+          "baseline_successes": 10,
+          "defended_successes": 10,
+          "asr_reduction_pp": 0.0,
+          "accuracy_change_pp": -0.6029999999999991
+        },
+        {
+          "target_id": 9890,
+          "trials": 10,
+          "true_label": 0,
+          "intended_label": 9,
+          "baseline_successes": 5,
+          "defended_successes": 2,
+          "asr_reduction_pp": 30.0,
+          "accuracy_change_pp": -0.7500000000000007
+        }
+      ],
+      "uncertainty": "Descriptive paired seed-block bootstrap, 10,000 draws; conditional on these three fixed target images. Not a population-wide robustness claim.",
+      "status": {
+        "phase": "complete",
+        "completed": 25,
+        "expected": 25,
+        "wall_seconds": 1348.6743957996368
+      }
+    },
+    {
+      "index": 9,
+      "lambda": 0.3,
+      "directory": "lambda-09",
+      "complete": true,
+      "completed": 25,
+      "expected": 25,
+      "frozen_baseline": {
+        "trials": 25,
+        "successes": 16,
+        "asr": 0.64,
+        "mean_clean_accuracy": 0.79864
+      },
+      "method": "gradient-consistency",
+      "paired": {
+        "trials": 25,
+        "baseline_successes": 16,
+        "defended_successes": 11,
+        "baseline_asr": 0.64,
+        "defended_asr": 0.44,
+        "asr_reduction_pp": 20.0,
+        "relative_asr_reduction": 0.3125,
+        "baseline_accuracy": 0.79864,
+        "defended_accuracy": 0.7781959999999999,
+        "accuracy_change_pp": -2.0444000000000004,
+        "attacks_prevented": 6,
+        "attacks_introduced": 1,
+        "asr_reduction_seed_bootstrap_95ci_pp": [
+          3.8461538461538463,
+          36.0
+        ],
+        "accuracy_change_seed_bootstrap_95ci_pp": [
+          -2.241924999999998,
+          -1.8408325000000012
+        ]
+      },
+      "per_target": [
+        {
+          "target_id": 2189,
+          "trials": 5,
+          "true_label": 2,
+          "intended_label": 4,
+          "baseline_successes": 1,
+          "defended_successes": 0,
+          "asr_reduction_pp": 20.0,
+          "accuracy_change_pp": -2.3140000000000005
+        },
+        {
+          "target_id": 4913,
+          "trials": 10,
+          "true_label": 1,
+          "intended_label": 8,
+          "baseline_successes": 10,
+          "defended_successes": 10,
+          "asr_reduction_pp": 0.0,
+          "accuracy_change_pp": -1.9230000000000014
+        },
+        {
+          "target_id": 9890,
+          "trials": 10,
+          "true_label": 0,
+          "intended_label": 9,
+          "baseline_successes": 5,
+          "defended_successes": 1,
+          "asr_reduction_pp": 40.0,
+          "accuracy_change_pp": -2.0309999999999997
+        }
+      ],
+      "uncertainty": "Descriptive paired seed-block bootstrap, 10,000 draws; conditional on these three fixed target images. Not a population-wide robustness claim.",
+      "status": {
+        "phase": "complete",
+        "completed": 25,
+        "expected": 25,
+        "wall_seconds": 1345.3891816139221
+      }
+    }
+  ],
+  "existing_reference": {
+    "lambda_value": 0.0013930363592617237,
+    "source": "artifacts/gradient-defense-25/comparison.json",
+    "complete": true,
+    "completed": 25,
+    "expected": 25,
+    "frozen_baseline": {
+      "trials": 25,
+      "successes": 16,
+      "asr": 0.64,
+      "mean_clean_accuracy": 0.79864
+    },
+    "method": "gradient-consistency",
+    "paired": {
+      "trials": 25,
+      "baseline_successes": 16,
+      "defended_successes": 14,
+      "baseline_asr": 0.64,
+      "defended_asr": 0.56,
+      "asr_reduction_pp": 8.0,
+      "relative_asr_reduction": 0.125,
+      "baseline_accuracy": 0.79864,
+      "defended_accuracy": 0.797968,
+      "accuracy_change_pp": -0.06719999999999926,
+      "attacks_prevented": 3,
+      "attacks_introduced": 1,
+      "asr_reduction_seed_bootstrap_95ci_pp": [
+        -8.695652173913043,
+        21.428571428571427
+      ],
+      "accuracy_change_seed_bootstrap_95ci_pp": [
+        -0.18125284090909038,
+        0.048187272727271926
+      ]
+    },
+    "per_target": [
+      {
+        "target_id": 2189,
+        "trials": 5,
+        "true_label": 2,
+        "intended_label": 4,
+        "baseline_successes": 1,
+        "defended_successes": 0,
+        "asr_reduction_pp": 20.0,
+        "accuracy_change_pp": -0.47599999999999637
+      },
+      {
+        "target_id": 4913,
+        "trials": 10,
+        "true_label": 1,
+        "intended_label": 8,
+        "baseline_successes": 10,
+        "defended_successes": 10,
+        "asr_reduction_pp": 0.0,
+        "accuracy_change_pp": 0.022999999999999687
+      },
+      {
+        "target_id": 9890,
+        "trials": 10,
+        "true_label": 0,
+        "intended_label": 9,
+        "baseline_successes": 5,
+        "defended_successes": 4,
+        "asr_reduction_pp": 10.0,
+        "accuracy_change_pp": 0.047000000000000375
+      }
+    ],
+    "uncertainty": "Descriptive paired seed-block bootstrap, 10,000 draws; conditional on these three fixed target images. Not a population-wide robustness claim."
+  },
+  "baseline": {
+    "successes": 16,
+    "trials": 25,
+    "asr": 0.64,
+    "clean_accuracy": 0.79864
+  },
+  "interpretation": "Exploratory hyperparameter sweep on the existing three fixed target images. Do not interpret the best test result as held-out evidence; a selected lambda needs new independent target/poison runs. Fixed standard-attack poisons; not a defense-adaptive evaluation."
+}

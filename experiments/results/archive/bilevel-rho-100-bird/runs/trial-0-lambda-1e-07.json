@@ -1,0 +1,46 @@
+{
+  "name": "trial-0-lambda-1e-07",
+  "status": "numerical_failure",
+  "seed": 18001,
+  "lambda_weight": 1e-07,
+  "case_key": 3800000000,
+  "target_id": 7171,
+  "epoch": 1,
+  "offset": 1920,
+  "error": "Nonfinite normalization buffer.",
+  "history": [],
+  "last_finite_metrics": {
+    "classification": 28103092994048.0,
+    "regularizer": 2.2809498571015487e+30,
+    "loss": 531164511076352.0,
+    "inner_initial": 8.985471757233773e+26,
+    "inner_maximized": 2.2809498571015487e+30,
+    "lambda_effective": 2.205491071303829e-16,
+    "rho_limit": 100.0,
+    "rho_cap_active": 1.0,
+    "regularizer_to_ce_gradient_ratio": 99.99990478542875,
+    "ce_gradient_norm": 56198066.307604626,
+    "nominal_penalty_gradient_norm": 2.5480952194188467e+18,
+    "weighted_regularizer_gradient_norm": 5619801279.885674,
+    "rho_uncontrolled": 45341332662.082054,
+    "rho_applied": 99.99990478542875,
+    "gradient_cosine": 0.012923879369932086
+  },
+  "interpretation": "Failed optimization; never count this as a prevented attack or silently alter lambda.",
+  "last_observed_target_confidences": [
+    {
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "true_label": 2,
+      "intended_label": 0,
+      "confidence_status": "nonfinite_logits",
+      "true_probability": null,
+      "intended_probability": null,
+      "true_log_probability": null,
+      "intended_log_probability": null,
+      "true_minus_intended_log_probability": null
+    }
+  ],
+  "final_confidence_available": false,
+  "failure_checkpoint": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-rho-followups/artifacts/bilevel-rho-100-bird/failures/trial-0-lambda-1e-07.pt"
+}

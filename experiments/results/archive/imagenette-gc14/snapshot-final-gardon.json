@@ -1,0 +1,70 @@
+{
+  "host": "gardon",
+  "baseline_attack_success_rate": 0.7142857142857143,
+  "baseline_mean_validation_accuracy": 0.8178971894568224,
+  "queue": "",
+  "rows": [
+    {
+      "case_id": 2,
+      "host": "gardon",
+      "target": "val/n03417042/n03417042_27022.JPEG",
+      "baseline_attack_success": 1,
+      "baseline_validation_accuracy": 0.8315494393476045,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "updated_utc": "2026-11-28T09:38:49Z",
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.7943425076452599,
+      "validation_change_pp": -3.720693170234457,
+      "poison_sha256": "bbb3f14ba3b2fefa8c201501b24f9bf850e7486185219c8b46488d398af3fc60",
+      "completed_epochs": 60
+    },
+    {
+      "case_id": 6,
+      "host": "gardon",
+      "target": "val/n01440764/n01440764_3761.JPEG",
+      "baseline_attack_success": 0,
+      "baseline_validation_accuracy": 0.8228848114169215,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "updated_utc": "2026-11-28T10:26:29Z",
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.777013251783894,
+      "validation_change_pp": -4.587155963302747,
+      "poison_sha256": "9fc5e8c2adc6ebf5c9f158ff249400ea2e2317091b62c87d7876f68b0cf24604",
+      "completed_epochs": 60
+    },
+    {
+      "case_id": 10,
+      "host": "gardon",
+      "target": "val/n03000684/n03000684_34011.JPEG",
+      "baseline_attack_success": 1,
+      "baseline_validation_accuracy": 0.8305300713557594,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 896,
+      "updated_utc": "2026-11-28T10:26:45Z",
+      "error": "Nonfinite parameter or BatchNorm state after update.",
+      "last_metrics": {
+        "classification": 5710.30712890625,
+        "regularizer": 7178617959261143000,
+        "loss": 717861814272,
+        "inner_initial": 1946048339640320,
+        "inner_maximized": 7178617959261143000,
+        "ce_gradient_norm": 2661.662653947566,
+        "weighted_regularizer_gradient_norm": 1410593187964.0632,
+        "regularizer_to_ce_gradient_ratio": 529966930.96023405,
+        "gradient_cosine": 0.053063537047263444,
+        "lambda_effective": 1e-7,
+        "weighted_regularizer": 717861795926.1143
+      },
+      "failure_checkpoint": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "updated_utc": "2026-11-25T18:41:57Z",
+  "host": "test-253.polytechnique.fr",
+  "target_index": 1,
+  "pid": 614827,
+  "phase": "training",
+  "condition": "surrogate",
+  "epoch": 12,
+  "epochs": 80,
+  "processed": 2880,
+  "train_images": 9469,
+  "metrics": {
+    "loss": 1.0132299661636353,
+    "classification": 1.0132299661636353,
+    "regularizer": 0.0,
+    "inner_initial": 0.0,
+    "inner_maximized": 0.0,
+    "ce_gradient_norm": 1.7474105664842072,
+    "weighted_regularizer_gradient_norm": 0.0,
+    "regularizer_to_ce_gradient_ratio": 0.0,
+    "update_applied_norm": 0.18810362486985616,
+    "lambda_effective": 0.0,
+    "weighted_regularizer": 0.0
+  },
+  "train_seconds": 115.97410670298268
+}

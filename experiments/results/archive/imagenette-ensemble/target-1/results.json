@@ -1,0 +1,22 @@
+{
+  "expected_victims": 1,
+  "attempted": 1,
+  "completed": 1,
+  "numerical_failures": 0,
+  "dataset": "Imagenette320",
+  "condition": "undefended-two-surrogate-poison",
+  "seed": 18001,
+  "epochs": 80,
+  "target": "val/n03888257/n03888257_15840.JPEG",
+  "true_label": "parachute",
+  "intended_label": "church",
+  "status": "complete",
+  "accuracy": 0.9021157277593679,
+  "full_validation_accuracy": 0.9021656050955414,
+  "attack_success": 0,
+  "target_correct": 1,
+  "true_probability": 0.35740749256863785,
+  "intended_probability": 0.020484384348422625,
+  "train_seconds": 764.7297628789966,
+  "error": null
+}

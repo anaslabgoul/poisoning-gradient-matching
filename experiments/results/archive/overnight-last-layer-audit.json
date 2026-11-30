@@ -1,0 +1,33 @@
+{
+  "target_id": 7171,
+  "seed": 18001,
+  "accuracy_images": 9999,
+  "probabilities_checked": true,
+  "exact_intended_label_outcomes_checked": true,
+  "reports": {
+    "last-layer-bird-sweep": {
+      "phase": "complete_with_failures",
+      "attempted": 9,
+      "completed": 5,
+      "numerical_failures": 4,
+      "gpu": "NVIDIA RTX 2000 Ada Generation",
+      "torch": "2.8.0+cu128",
+      "commit": "c741331700d554de9ddd74e1eba3096e509ef4b7",
+      "poison_sha256": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487",
+      "all_completed_histories_40_epochs": true,
+      "report_sha256": "c4c43735e61b2ba6cd5c31e574bb3254afa6d5e9d2f998935b725bda9121c980"
+    },
+    "last-layer-ridge-bird-sweep": {
+      "phase": "complete_with_failures",
+      "attempted": 19,
+      "completed": 13,
+      "numerical_failures": 6,
+      "gpu": "NVIDIA RTX A4000",
+      "torch": "2.8.0+cu128",
+      "commit": "d75506fe00906b3dc60c4a6706610ad34273bc57",
+      "poison_sha256": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487",
+      "all_completed_histories_40_epochs": true,
+      "report_sha256": "fe3caf2dd637e4fb58b4158f4a7551f652ab55bfdb519ca9212af5dda738139a"
+    }
+  }
+}

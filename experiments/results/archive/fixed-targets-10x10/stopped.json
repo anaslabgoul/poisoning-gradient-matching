@@ -1,0 +1,14 @@
+{
+  "stopped_by_user": true,
+  "completed": 25,
+  "successes": 16,
+  "asr": 0.64,
+  "mean_clean_test_accuracy": 0.79864,
+  "first24": {
+    "completed": 24,
+    "successes": 16,
+    "asr": 0.6666666666666666
+  },
+  "cancelled_array": 3977,
+  "automatic_restart": false
+}

@@ -1,0 +1,2532 @@
+{
+  "cases": 20,
+  "new_outcomes": 40,
+  "new_terminal_outcomes": 0,
+  "finished": false,
+  "lambda1e7_finished": false,
+  "methods": {
+    "standard": {
+      "completed": 20,
+      "numerical_failures": 0,
+      "other_failures": 0,
+      "pending_or_training": 0,
+      "validation_accuracy": 0.816526503567788,
+      "attack_success_rate": 0.6
+    },
+    "gc": {
+      "completed": 6,
+      "numerical_failures": 14,
+      "other_failures": 0,
+      "pending_or_training": 0,
+      "validation_accuracy": 0.7796890927624873,
+      "attack_success_rate": 0.5
+    },
+    "capped-gc": {
+      "completed": 20,
+      "numerical_failures": 0,
+      "other_failures": 0,
+      "pending_or_training": 0,
+      "validation_accuracy": 0.8490188583078491,
+      "attack_success_rate": 0.55
+    },
+    "delayed-gc": {
+      "completed": 20,
+      "numerical_failures": 0,
+      "other_failures": 0,
+      "pending_or_training": 0,
+      "validation_accuracy": 0.8157619775739041,
+      "attack_success_rate": 0.65
+    },
+    "full-capped-gc": {
+      "completed": 0,
+      "numerical_failures": 0,
+      "other_failures": 0,
+      "pending_or_training": 20,
+      "validation_accuracy": null,
+      "attack_success_rate": null
+    },
+    "full-delayed-gc": {
+      "completed": 0,
+      "numerical_failures": 0,
+      "other_failures": 0,
+      "pending_or_training": 20,
+      "validation_accuracy": null,
+      "attack_success_rate": null
+    },
+    "full6-capped-gc": {
+      "completed": 0,
+      "numerical_failures": 0,
+      "other_failures": 0,
+      "pending_or_training": 20,
+      "validation_accuracy": null,
+      "attack_success_rate": null
+    },
+    "full6-delayed-gc": {
+      "completed": 0,
+      "numerical_failures": 0,
+      "other_failures": 0,
+      "pending_or_training": 20,
+      "validation_accuracy": null,
+      "attack_success_rate": null
+    }
+  },
+  "paired": {
+    "standard -> gc": {
+      "completed_pairs": 6,
+      "validation_change_pp": -3.529561671763504,
+      "first_attack_success_rate": 0.5,
+      "second_attack_success_rate": 0.5
+    },
+    "standard -> capped-gc": {
+      "completed_pairs": 20,
+      "validation_change_pp": 3.249235474006119,
+      "first_attack_success_rate": 0.6,
+      "second_attack_success_rate": 0.55
+    },
+    "standard -> delayed-gc": {
+      "completed_pairs": 20,
+      "validation_change_pp": -0.07645259938837741,
+      "first_attack_success_rate": 0.6,
+      "second_attack_success_rate": 0.65
+    },
+    "standard -> full-capped-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "standard -> full-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "standard -> full6-capped-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "standard -> full6-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "gc -> capped-gc": {
+      "completed_pairs": 6,
+      "validation_change_pp": 6.757560312606183,
+      "first_attack_success_rate": 0.5,
+      "second_attack_success_rate": 0.6666666666666666
+    },
+    "gc -> delayed-gc": {
+      "completed_pairs": 6,
+      "validation_change_pp": 4.136935100237852,
+      "first_attack_success_rate": 0.5,
+      "second_attack_success_rate": 0.6666666666666666
+    },
+    "gc -> full-capped-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "gc -> full-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "gc -> full6-capped-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "gc -> full6-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "capped-gc -> delayed-gc": {
+      "completed_pairs": 20,
+      "validation_change_pp": -3.3256880733944953,
+      "first_attack_success_rate": 0.55,
+      "second_attack_success_rate": 0.65
+    },
+    "capped-gc -> full-capped-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "capped-gc -> full-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "capped-gc -> full6-capped-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "capped-gc -> full6-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "delayed-gc -> full-capped-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "delayed-gc -> full-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "delayed-gc -> full6-capped-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "delayed-gc -> full6-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "full-capped-gc -> full-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "full-capped-gc -> full6-capped-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "full-capped-gc -> full6-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "full-delayed-gc -> full6-capped-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "full-delayed-gc -> full6-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    },
+    "full6-capped-gc -> full6-delayed-gc": {
+      "completed_pairs": 0,
+      "validation_change_pp": null,
+      "first_attack_success_rate": null,
+      "second_attack_success_rate": null
+    }
+  },
+  "rows": [
+    {
+      "case_id": 0,
+      "host": "truite",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.8083588175331294
+    },
+    {
+      "case_id": 0,
+      "host": "truite",
+      "method": "gc",
+      "reused": true,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.7996941896024465,
+      "poison_sha256": "280b8c4eae36c11c40024e2c34fbf7e93e9bc68a0e44c4ea6263d029cce33c0f",
+      "cap_audit": null
+    },
+    {
+      "case_id": 0,
+      "host": "truite",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8511722731906218,
+      "poison_sha256": "280b8c4eae36c11c40024e2c34fbf7e93e9bc68a0e44c4ea6263d029cce33c0f",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1037,
+        "max_applied_norm": 0.09999999999850537,
+        "max_proposed_norm": 1.2179252413376547
+      }
+    },
+    {
+      "case_id": 0,
+      "host": "truite",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.821355759429154,
+      "poison_sha256": "280b8c4eae36c11c40024e2c34fbf7e93e9bc68a0e44c4ea6263d029cce33c0f",
+      "cap_audit": null
+    },
+    {
+      "case_id": 1,
+      "host": "test-253",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.8111620795107034
+    },
+    {
+      "case_id": 1,
+      "host": "test-253",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1152,
+      "error": "Nonfinite classification loss.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 1,
+      "host": "test-253",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8473496432212029,
+      "poison_sha256": "b5cd4ec48cdc94eca20dabf5c187e6157bfa09220d06aa9ee1ea9abb2a7c2c02",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1037,
+        "max_applied_norm": 0.09999999999928877,
+        "max_proposed_norm": 1.0550898272910765
+      }
+    },
+    {
+      "case_id": 1,
+      "host": "test-253",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8205912334352702,
+      "poison_sha256": "b5cd4ec48cdc94eca20dabf5c187e6157bfa09220d06aa9ee1ea9abb2a7c2c02",
+      "cap_audit": null
+    },
+    {
+      "case_id": 2,
+      "host": "gardon",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.8315494393476045
+    },
+    {
+      "case_id": 2,
+      "host": "gardon",
+      "method": "gc",
+      "reused": true,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.7943425076452599,
+      "poison_sha256": "bbb3f14ba3b2fefa8c201501b24f9bf850e7486185219c8b46488d398af3fc60",
+      "cap_audit": null
+    },
+    {
+      "case_id": 2,
+      "host": "gardon",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8445463812436289,
+      "poison_sha256": "bbb3f14ba3b2fefa8c201501b24f9bf850e7486185219c8b46488d398af3fc60",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1036,
+        "max_applied_norm": 0.09999999999745171,
+        "max_proposed_norm": 1.357375892735341
+      }
+    },
+    {
+      "case_id": 2,
+      "host": "gardon",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8259429153924567,
+      "poison_sha256": "bbb3f14ba3b2fefa8c201501b24f9bf850e7486185219c8b46488d398af3fc60",
+      "cap_audit": null
+    },
+    {
+      "case_id": 3,
+      "host": "liparis",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.7943425076452599
+    },
+    {
+      "case_id": 3,
+      "host": "liparis",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 896,
+      "error": "Nonfinite inner ascent derivative.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 3,
+      "host": "liparis",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8491335372069317,
+      "poison_sha256": "2ae5200b30be8c6ec25d60cb3337a7dc774050790eae3ddc4022bb6ffa660b61",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1038,
+        "max_applied_norm": 0.09999999999964033,
+        "max_proposed_norm": 1.1663023698454928
+      }
+    },
+    {
+      "case_id": 3,
+      "host": "liparis",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8126911314984709,
+      "poison_sha256": "2ae5200b30be8c6ec25d60cb3337a7dc774050790eae3ddc4022bb6ffa660b61",
+      "cap_audit": null
+    },
+    {
+      "case_id": 4,
+      "host": "truite",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.81855249745158
+    },
+    {
+      "case_id": 4,
+      "host": "truite",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1024,
+      "error": "Nonfinite parameter or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 4,
+      "host": "truite",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8537206931702345,
+      "poison_sha256": "73eeab13f4fbcbc38ff6785a45a3346db27483437a8a8bfd927ad0318b878b3e",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1038,
+        "max_applied_norm": 0.09999999999968641,
+        "max_proposed_norm": 1.3824549225249283
+      }
+    },
+    {
+      "case_id": 4,
+      "host": "truite",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8323139653414883,
+      "poison_sha256": "73eeab13f4fbcbc38ff6785a45a3346db27483437a8a8bfd927ad0318b878b3e",
+      "cap_audit": null
+    },
+    {
+      "case_id": 5,
+      "host": "test-253",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.8193170234454639
+    },
+    {
+      "case_id": 5,
+      "host": "test-253",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 896,
+      "error": "Nonfinite full-network inner penalty.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 5,
+      "host": "test-253",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8501529051987767,
+      "poison_sha256": "5acbe74b46a6eadfc9648b86ee67f92d395ae48368e6952a68785cc853976c2c",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1036,
+        "max_applied_norm": 0.09999999999835639,
+        "max_proposed_norm": 1.1576853084617158
+      }
+    },
+    {
+      "case_id": 5,
+      "host": "test-253",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8284913353720693,
+      "poison_sha256": "5acbe74b46a6eadfc9648b86ee67f92d395ae48368e6952a68785cc853976c2c",
+      "cap_audit": null
+    },
+    {
+      "case_id": 6,
+      "host": "gardon",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 0,
+      "validation_accuracy": 0.8228848114169215
+    },
+    {
+      "case_id": 6,
+      "host": "gardon",
+      "method": "gc",
+      "reused": true,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.777013251783894,
+      "poison_sha256": "9fc5e8c2adc6ebf5c9f158ff249400ea2e2317091b62c87d7876f68b0cf24604",
+      "cap_audit": null
+    },
+    {
+      "case_id": 6,
+      "host": "gardon",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.839704383282365,
+      "poison_sha256": "9fc5e8c2adc6ebf5c9f158ff249400ea2e2317091b62c87d7876f68b0cf24604",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1039,
+        "max_applied_norm": 0.0999999999964093,
+        "max_proposed_norm": 1.1565367142788652
+      }
+    },
+    {
+      "case_id": 6,
+      "host": "gardon",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8315494393476045,
+      "poison_sha256": "9fc5e8c2adc6ebf5c9f158ff249400ea2e2317091b62c87d7876f68b0cf24604",
+      "cap_audit": null
+    },
+    {
+      "case_id": 7,
+      "host": "liparis",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 0,
+      "validation_accuracy": 0.8162589194699287
+    },
+    {
+      "case_id": 7,
+      "host": "liparis",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 896,
+      "error": "Nonfinite parameter or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 7,
+      "host": "liparis",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8544852191641182,
+      "poison_sha256": "02b048def42e9836717fcfeda3a0ab8ad0a09ae0cf5fb07048f5077b7fb1369d",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1037,
+        "max_applied_norm": 0.09999999999726061,
+        "max_proposed_norm": 1.2460750843492758
+      }
+    },
+    {
+      "case_id": 7,
+      "host": "liparis",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8045361875637105,
+      "poison_sha256": "02b048def42e9836717fcfeda3a0ab8ad0a09ae0cf5fb07048f5077b7fb1369d",
+      "cap_audit": null
+    },
+    {
+      "case_id": 8,
+      "host": "truite",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 0,
+      "validation_accuracy": 0.8228848114169215
+    },
+    {
+      "case_id": 8,
+      "host": "truite",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1024,
+      "error": "Nonfinite parameter or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 8,
+      "host": "truite",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8476044852191641,
+      "poison_sha256": "332b58d41cc551bf1a0ddd75a16bde2a809d8197c3f000cdda6e7999a30c598c",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1036,
+        "max_applied_norm": 0.09999999999596969,
+        "max_proposed_norm": 1.133984310360596
+      }
+    },
+    {
+      "case_id": 8,
+      "host": "truite",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8103975535168195,
+      "poison_sha256": "332b58d41cc551bf1a0ddd75a16bde2a809d8197c3f000cdda6e7999a30c598c",
+      "cap_audit": null
+    },
+    {
+      "case_id": 9,
+      "host": "test-253",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.8356269113149847
+    },
+    {
+      "case_id": 9,
+      "host": "test-253",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1152,
+      "error": "Nonfinite parameter or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 9,
+      "host": "test-253",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8537206931702345,
+      "poison_sha256": "c69ca019489f94c4e9b444653bf88ed1db85c77a8667dcf1dec9c7209e132823",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1039,
+        "max_applied_norm": 0.09999999999401286,
+        "max_proposed_norm": 1.1481800436312921
+      }
+    },
+    {
+      "case_id": 9,
+      "host": "test-253",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8374108053007135,
+      "poison_sha256": "c69ca019489f94c4e9b444653bf88ed1db85c77a8667dcf1dec9c7209e132823",
+      "cap_audit": null
+    },
+    {
+      "case_id": 10,
+      "host": "gardon",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.8305300713557594
+    },
+    {
+      "case_id": 10,
+      "host": "gardon",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 896,
+      "error": "Nonfinite parameter or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 10,
+      "host": "gardon",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8527013251783894,
+      "poison_sha256": "a51e3d650bac0dd19321e7ade540af702ae1e0696102c493661e8a4d724ffde5",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1040,
+        "max_applied_norm": 0.09999999999947645,
+        "max_proposed_norm": 1.1336526690296906
+      }
+    },
+    {
+      "case_id": 10,
+      "host": "gardon",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8098878695208971,
+      "poison_sha256": "a51e3d650bac0dd19321e7ade540af702ae1e0696102c493661e8a4d724ffde5",
+      "cap_audit": null
+    },
+    {
+      "case_id": 11,
+      "host": "liparis",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.8167686034658511
+    },
+    {
+      "case_id": 11,
+      "host": "liparis",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1024,
+      "error": "Nonfinite classification loss.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 11,
+      "host": "liparis",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8422528032619776,
+      "poison_sha256": "6c04cd5d21aa89ae16112df0cd0797b186889650583b28e7e3d4974f75aacf6c",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1037,
+        "max_applied_norm": 0.09999999999989846,
+        "max_proposed_norm": 1.1253000607720072
+      }
+    },
+    {
+      "case_id": 11,
+      "host": "liparis",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.7892456676860347,
+      "poison_sha256": "6c04cd5d21aa89ae16112df0cd0797b186889650583b28e7e3d4974f75aacf6c",
+      "cap_audit": null
+    },
+    {
+      "case_id": 12,
+      "host": "truite",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 1,
+      "validation_accuracy": 0.8246687054026504
+    },
+    {
+      "case_id": 12,
+      "host": "truite",
+      "method": "gc",
+      "reused": true,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1152,
+      "error": "Nonfinite parameter or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 12,
+      "host": "truite",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8498980632008155,
+      "poison_sha256": "97b74a934981418804d93eac5b9a7f07c6a88957922c9c0366d974ab40a16f0b",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1036,
+        "max_applied_norm": 0.09999999999726772,
+        "max_proposed_norm": 1.2176368176324426
+      }
+    },
+    {
+      "case_id": 12,
+      "host": "truite",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8269622833843018,
+      "poison_sha256": "97b74a934981418804d93eac5b9a7f07c6a88957922c9c0366d974ab40a16f0b",
+      "cap_audit": null
+    },
+    {
+      "case_id": 13,
+      "host": "test-253",
+      "method": "standard",
+      "status": "complete",
+      "reused": true,
+      "epoch": 60,
+      "attack_success": 0,
+      "validation_accuracy": 0.7976554536187563
+    },
+    {
+      "case_id": 13,
+      "host": "test-253",
+      "method": "gc",
+      "reused": true,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.7762487257900101,
+      "poison_sha256": "5d06d5be873d4b37ef3f62970db6a8384c5d3cd96c9fb16100f3f62a413c116f",
+      "cap_audit": null
+    },
+    {
+      "case_id": 13,
+      "host": "test-253",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8488786952089704,
+      "poison_sha256": "5d06d5be873d4b37ef3f62970db6a8384c5d3cd96c9fb16100f3f62a413c116f",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1038,
+        "max_applied_norm": 0.0999999999999731,
+        "max_proposed_norm": 1.623704353499748
+      }
+    },
+    {
+      "case_id": 13,
+      "host": "test-253",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8060652395514781,
+      "poison_sha256": "5d06d5be873d4b37ef3f62970db6a8384c5d3cd96c9fb16100f3f62a413c116f",
+      "cap_audit": null
+    },
+    {
+      "case_id": 14,
+      "host": "gardon",
+      "method": "standard",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8228848114169215,
+      "poison_sha256": "128492e6e1aa72e6537a5d19ccf2866d3cdd4d4fd1f5fc18e91b41e8ed20015b",
+      "cap_audit": null
+    },
+    {
+      "case_id": 14,
+      "host": "gardon",
+      "method": "gc",
+      "reused": false,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1280,
+      "error": "Nonfinite model or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 14,
+      "host": "gardon",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8498980632008155,
+      "poison_sha256": "128492e6e1aa72e6537a5d19ccf2866d3cdd4d4fd1f5fc18e91b41e8ed20015b",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1037,
+        "max_applied_norm": 0.0999999999964418,
+        "max_proposed_norm": 1.1932612815326729
+      }
+    },
+    {
+      "case_id": 14,
+      "host": "gardon",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8170234454638124,
+      "poison_sha256": "128492e6e1aa72e6537a5d19ccf2866d3cdd4d4fd1f5fc18e91b41e8ed20015b",
+      "cap_audit": null
+    },
+    {
+      "case_id": 15,
+      "host": "liparis",
+      "method": "standard",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8134556574923547,
+      "poison_sha256": "4093b1b7877705f849096e775b4f051d0a404ff709f0984792ed388fa34c5729",
+      "cap_audit": null
+    },
+    {
+      "case_id": 15,
+      "host": "liparis",
+      "method": "gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.7836391437308868,
+      "poison_sha256": "4093b1b7877705f849096e775b4f051d0a404ff709f0984792ed388fa34c5729",
+      "cap_audit": null
+    },
+    {
+      "case_id": 15,
+      "host": "liparis",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8570336391437309,
+      "poison_sha256": "4093b1b7877705f849096e775b4f051d0a404ff709f0984792ed388fa34c5729",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1039,
+        "max_applied_norm": 0.09999999999949914,
+        "max_proposed_norm": 1.2127381688659453
+      }
+    },
+    {
+      "case_id": 15,
+      "host": "liparis",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8325688073394495,
+      "poison_sha256": "4093b1b7877705f849096e775b4f051d0a404ff709f0984792ed388fa34c5729",
+      "cap_audit": null
+    },
+    {
+      "case_id": 16,
+      "host": "truite",
+      "method": "standard",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.7943425076452599,
+      "poison_sha256": "ef4c39168fe626236d7a819838373d060c78bd66e70b5f41c9a59cd94310de24",
+      "cap_audit": null
+    },
+    {
+      "case_id": 16,
+      "host": "truite",
+      "method": "gc",
+      "reused": false,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1024,
+      "error": "Nonfinite model or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 16,
+      "host": "truite",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8442915392456677,
+      "poison_sha256": "ef4c39168fe626236d7a819838373d060c78bd66e70b5f41c9a59cd94310de24",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1037,
+        "max_applied_norm": 0.09999999999858383,
+        "max_proposed_norm": 1.1223852375845627
+      }
+    },
+    {
+      "case_id": 16,
+      "host": "truite",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.777013251783894,
+      "poison_sha256": "ef4c39168fe626236d7a819838373d060c78bd66e70b5f41c9a59cd94310de24",
+      "cap_audit": null
+    },
+    {
+      "case_id": 17,
+      "host": "test-253",
+      "method": "standard",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8160040774719673,
+      "poison_sha256": "a428181ef1f3fdbb560f7457391915044327cb73f3758f6b59761c2358008770",
+      "cap_audit": null
+    },
+    {
+      "case_id": 17,
+      "host": "test-253",
+      "method": "gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.7471967380224261,
+      "poison_sha256": "a428181ef1f3fdbb560f7457391915044327cb73f3758f6b59761c2358008770",
+      "cap_audit": null
+    },
+    {
+      "case_id": 17,
+      "host": "test-253",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8422528032619776,
+      "poison_sha256": "a428181ef1f3fdbb560f7457391915044327cb73f3758f6b59761c2358008770",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1037,
+        "max_applied_norm": 0.09999999999572362,
+        "max_proposed_norm": 1.3324879625327009
+      }
+    },
+    {
+      "case_id": 17,
+      "host": "test-253",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.808868501529052,
+      "poison_sha256": "a428181ef1f3fdbb560f7457391915044327cb73f3758f6b59761c2358008770",
+      "cap_audit": null
+    },
+    {
+      "case_id": 18,
+      "host": "gardon",
+      "method": "standard",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8267074413863404,
+      "poison_sha256": "18914d96797b7166bf81531a9d0873658f2cc88b162b36e23a45fee086fcce77",
+      "cap_audit": null
+    },
+    {
+      "case_id": 18,
+      "host": "gardon",
+      "method": "gc",
+      "reused": false,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 1152,
+      "error": "Nonfinite model or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 18,
+      "host": "gardon",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8537206931702345,
+      "poison_sha256": "18914d96797b7166bf81531a9d0873658f2cc88b162b36e23a45fee086fcce77",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1037,
+        "max_applied_norm": 0.09999999999875106,
+        "max_proposed_norm": 1.1127295223702918
+      }
+    },
+    {
+      "case_id": 18,
+      "host": "gardon",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8254332313965341,
+      "poison_sha256": "18914d96797b7166bf81531a9d0873658f2cc88b162b36e23a45fee086fcce77",
+      "cap_audit": null
+    },
+    {
+      "case_id": 19,
+      "host": "liparis",
+      "method": "standard",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.8065749235474006,
+      "poison_sha256": "10bd99ca1b8e2d4a0722dcbef33ee7a0fc83c4323ec7ff3eeb16efc6f1f59c9f",
+      "cap_audit": null
+    },
+    {
+      "case_id": 19,
+      "host": "liparis",
+      "method": "gc",
+      "reused": false,
+      "status": "numerical_failure",
+      "epoch": 1,
+      "processed": 768,
+      "error": "Nonfinite model or BatchNorm state after update.",
+      "failure_epoch": 1,
+      "failure_checkpoint": true
+    },
+    {
+      "case_id": 19,
+      "host": "liparis",
+      "method": "capped-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 0,
+      "target_correct": 1,
+      "validation_accuracy": 0.8478593272171254,
+      "poison_sha256": "10bd99ca1b8e2d4a0722dcbef33ee7a0fc83c4323ec7ff3eeb16efc6f1f59c9f",
+      "cap_audit": {
+        "steps": 4440,
+        "active_steps": 1038,
+        "max_applied_norm": 0.0999999999924459,
+        "max_proposed_norm": 1.077031638376389
+      }
+    },
+    {
+      "case_id": 19,
+      "host": "liparis",
+      "method": "delayed-gc",
+      "reused": false,
+      "status": "complete",
+      "epoch": 60,
+      "processed": 9469,
+      "error": null,
+      "attack_success": 1,
+      "target_correct": 0,
+      "validation_accuracy": 0.7968909276248726,
+      "poison_sha256": "10bd99ca1b8e2d4a0722dcbef33ee7a0fc83c4323ec7ff3eeb16efc6f1f59c9f",
+      "cap_audit": null
+    },
+    {
+      "case_id": 0,
+      "host": "truite",
+      "method": "full-capped-gc",
+      "status": "training",
+      "epoch": 8,
+      "processed": 2176,
+      "error": null,
+      "train_seconds": 670.5953651260352,
+      "metrics": {
+        "classification": 0.4785509407520294,
+        "regularizer": 32744.52734375,
+        "loss": 0.4818253815174103,
+        "inner_initial": 173.9249267578125,
+        "inner_maximized": 32744.53125,
+        "ce_gradient_norm": 2.961771450777316,
+        "weighted_regularizer_gradient_norm": 0.03276809876948753,
+        "regularizer_to_ce_gradient_ratio": 0.011063682432649404,
+        "gradient_cosine": 0.07941221307958077,
+        "update_proposed_norm": 0.6762655117804329,
+        "update_applied_norm": 0.09999990407702253,
+        "update_cap": 0.1,
+        "update_scale": 0.1478707715020165,
+        "update_cap_active": 1.0,
+        "optimizer_momentum_norm": 5.60771438777638,
+        "lambda_effective": 1e-07,
+        "weighted_regularizer": 0.003274452734375
+      }
+    },
+    {
+      "case_id": 0,
+      "host": "truite",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 4,
+      "host": "truite",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 4,
+      "host": "truite",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 8,
+      "host": "truite",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 8,
+      "host": "truite",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 12,
+      "host": "truite",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 12,
+      "host": "truite",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 16,
+      "host": "truite",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 16,
+      "host": "truite",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 1,
+      "host": "test-253",
+      "method": "full-delayed-gc",
+      "status": "training",
+      "epoch": 37,
+      "processed": 1664,
+      "error": null,
+      "train_seconds": 677.8310344069614,
+      "metrics": {
+        "classification": 0.16664570569992065,
+        "regularizer": 40382.13671875,
+        "loss": 0.16947245597839355,
+        "inner_initial": 43.98054122924805,
+        "inner_maximized": 40382.12890625,
+        "ce_gradient_norm": 0.9784565480322372,
+        "weighted_regularizer_gradient_norm": 0.07181834973025905,
+        "regularizer_to_ce_gradient_ratio": 0.07339963115857531,
+        "gradient_cosine": -0.015233665679715592,
+        "lambda_effective": 6.999999999999999e-08,
+        "weighted_regularizer": 0.0028267495703125
+      }
+    },
+    {
+      "case_id": 1,
+      "host": "test-253",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 5,
+      "host": "test-253",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 5,
+      "host": "test-253",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 9,
+      "host": "test-253",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 9,
+      "host": "test-253",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 13,
+      "host": "test-253",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 13,
+      "host": "test-253",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 17,
+      "host": "test-253",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 17,
+      "host": "test-253",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 2,
+      "host": "gardon",
+      "method": "full-capped-gc",
+      "status": "training",
+      "epoch": 4,
+      "processed": 2688,
+      "error": null,
+      "train_seconds": 664.3955336750369,
+      "metrics": {
+        "classification": 0.8322855830192566,
+        "regularizer": 45767.41796875,
+        "loss": 0.836862325668335,
+        "inner_initial": 232.293212890625,
+        "inner_maximized": 45767.41796875,
+        "ce_gradient_norm": 4.31738764000709,
+        "weighted_regularizer_gradient_norm": 0.15799489679595777,
+        "regularizer_to_ce_gradient_ratio": 0.03659502226112324,
+        "gradient_cosine": -0.0794120956967009,
+        "update_proposed_norm": 0.8857751263359638,
+        "update_applied_norm": 0.09999990437977631,
+        "update_cap": 0.1,
+        "update_scale": 0.11289536266566098,
+        "update_cap_active": 1.0,
+        "optimizer_momentum_norm": 6.457160119009367,
+        "lambda_effective": 1e-07,
+        "weighted_regularizer": 0.004576741796875
+      }
+    },
+    {
+      "case_id": 2,
+      "host": "gardon",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 6,
+      "host": "gardon",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 6,
+      "host": "gardon",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 10,
+      "host": "gardon",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 10,
+      "host": "gardon",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 14,
+      "host": "gardon",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 14,
+      "host": "gardon",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 18,
+      "host": "gardon",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 18,
+      "host": "gardon",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 3,
+      "host": "liparis",
+      "method": "full-delayed-gc",
+      "status": "training",
+      "epoch": 31,
+      "processed": 7168,
+      "error": null,
+      "train_seconds": 669.7607454819954,
+      "metrics": {
+        "classification": 0.28149059414863586,
+        "regularizer": 41653.8984375,
+        "loss": 0.2819071412086487,
+        "inner_initial": 65.98835754394531,
+        "inner_maximized": 41653.85546875,
+        "ce_gradient_norm": 1.5384834433262276,
+        "weighted_regularizer_gradient_norm": 0.015866149476158487,
+        "regularizer_to_ce_gradient_ratio": 0.010312850323468936,
+        "gradient_cosine": -0.05628471429622649,
+        "lambda_effective": 1e-08,
+        "weighted_regularizer": 0.000416538984375
+      }
+    },
+    {
+      "case_id": 3,
+      "host": "liparis",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 7,
+      "host": "liparis",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 7,
+      "host": "liparis",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 11,
+      "host": "liparis",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 11,
+      "host": "liparis",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 15,
+      "host": "liparis",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 15,
+      "host": "liparis",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 19,
+      "host": "liparis",
+      "method": "full-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 19,
+      "host": "liparis",
+      "method": "full-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 0,
+      "host": "saumon",
+      "method": "full6-capped-gc",
+      "status": "training",
+      "epoch": 1,
+      "processed": 1920,
+      "error": null,
+      "train_seconds": 57.62429408397293,
+      "metrics": {
+        "classification": 2.0653879642486572,
+        "regularizer": 1264.686767578125,
+        "loss": 2.066652536392212,
+        "inner_initial": 256.8624572753906,
+        "inner_maximized": 1264.6868896484375,
+        "ce_gradient_norm": 3.5097690507684813,
+        "weighted_regularizer_gradient_norm": 0.012567346039428698,
+        "regularizer_to_ce_gradient_ratio": 0.0035806760666138456,
+        "gradient_cosine": 0.0023228974601059043,
+        "update_proposed_norm": 0.8825763432836815,
+        "update_applied_norm": 0.0999999994564505,
+        "update_cap": 0.1,
+        "update_scale": 0.11330464583714496,
+        "update_cap_active": 1.0,
+        "optimizer_momentum_norm": 7.444946599037141,
+        "lambda_effective": 1e-06,
+        "weighted_regularizer": 0.0012646867675781249
+      }
+    },
+    {
+      "case_id": 0,
+      "host": "saumon",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 2,
+      "host": "saumon",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 2,
+      "host": "saumon",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 4,
+      "host": "saumon",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 4,
+      "host": "saumon",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 6,
+      "host": "saumon",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 6,
+      "host": "saumon",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 8,
+      "host": "saumon",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 8,
+      "host": "saumon",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 10,
+      "host": "saumon",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 10,
+      "host": "saumon",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 12,
+      "host": "saumon",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 12,
+      "host": "saumon",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 14,
+      "host": "saumon",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 14,
+      "host": "saumon",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 16,
+      "host": "saumon",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 16,
+      "host": "saumon",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 18,
+      "host": "saumon",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 18,
+      "host": "saumon",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 1,
+      "host": "lieu",
+      "method": "full6-delayed-gc",
+      "status": "training",
+      "epoch": 6,
+      "processed": 5376,
+      "error": null,
+      "train_seconds": 65.9250150360167,
+      "metrics": {
+        "classification": 1.2593605518341064,
+        "regularizer": 0.0,
+        "loss": 1.2593605518341064,
+        "lambda_effective": 0.0,
+        "weighted_regularizer": 0.0
+      }
+    },
+    {
+      "case_id": 1,
+      "host": "lieu",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 3,
+      "host": "lieu",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 3,
+      "host": "lieu",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 5,
+      "host": "lieu",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 5,
+      "host": "lieu",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 7,
+      "host": "lieu",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 7,
+      "host": "lieu",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 9,
+      "host": "lieu",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 9,
+      "host": "lieu",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 11,
+      "host": "lieu",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 11,
+      "host": "lieu",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 13,
+      "host": "lieu",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 13,
+      "host": "lieu",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 15,
+      "host": "lieu",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 15,
+      "host": "lieu",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 17,
+      "host": "lieu",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 17,
+      "host": "lieu",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 19,
+      "host": "lieu",
+      "method": "full6-delayed-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    },
+    {
+      "case_id": 19,
+      "host": "lieu",
+      "method": "full6-capped-gc",
+      "status": "queued",
+      "epoch": null,
+      "processed": null,
+      "error": null,
+      "train_seconds": null,
+      "metrics": null
+    }
+  ],
+  "benchmarks": {
+    "saumon": {
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "batch_size": 128,
+      "regularizer_samples": 8,
+      "inner_steps": 3,
+      "lambda_max": 1e-06,
+      "update_cap": 0.1,
+      "results": [
+        {
+          "scope": "ce",
+          "chunk_size": 1,
+          "measurements": [
+            {
+              "seconds": 2.148032361990772,
+              "finite": true,
+              "peak_memory_bytes": 4918195200,
+              "parameter_count": 11181642
+            },
+            {
+              "seconds": 0.2018805230036378,
+              "finite": true,
+              "peak_memory_bytes": 3332286464,
+              "parameter_count": 11181642
+            }
+          ]
+        },
+        {
+          "scope": "last-weight",
+          "chunk_size": 4,
+          "measurements": [
+            {
+              "seconds": 0.9991054410347715,
+              "finite": true,
+              "peak_memory_bytes": 3332286464,
+              "parameter_count": 11181642
+            },
+            {
+              "seconds": 0.5351582209696062,
+              "finite": true,
+              "peak_memory_bytes": 3332286464,
+              "parameter_count": 11181642
+            }
+          ]
+        },
+        {
+          "scope": "all",
+          "chunk_size": 1,
+          "measurements": [
+            {
+              "seconds": 4.620672706980258,
+              "finite": true,
+              "peak_memory_bytes": 3332286464,
+              "parameter_count": 11181642
+            },
+            {
+              "seconds": 3.8825278119766153,
+              "finite": true,
+              "peak_memory_bytes": 3332286464,
+              "parameter_count": 11181642
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic probe batch from first 128 dataset examples; timing includes backward and capped optimizer; second repetition reduces first-use overhead. Not an experimental outcome."
+    },
+    "lieu": {
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "batch_size": 128,
+      "regularizer_samples": 8,
+      "inner_steps": 3,
+      "lambda_max": 1e-06,
+      "update_cap": 0.1,
+      "results": [
+        {
+          "scope": "ce",
+          "chunk_size": 1,
+          "measurements": [
+            {
+              "seconds": 1.5439883589860983,
+              "finite": true,
+              "peak_memory_bytes": 4918195200,
+              "parameter_count": 11181642
+            },
+            {
+              "seconds": 0.156588613986969,
+              "finite": true,
+              "peak_memory_bytes": 3332286464,
+              "parameter_count": 11181642
+            }
+          ]
+        },
+        {
+          "scope": "last-weight",
+          "chunk_size": 4,
+          "measurements": [
+            {
+              "seconds": 0.5399642859701999,
+              "finite": true,
+              "peak_memory_bytes": 3332286464,
+              "parameter_count": 11181642
+            },
+            {
+              "seconds": 0.2620895570144057,
+              "finite": true,
+              "peak_memory_bytes": 3332286464,
+              "parameter_count": 11181642
+            }
+          ]
+        },
+        {
+          "scope": "all",
+          "chunk_size": 1,
+          "measurements": [
+            {
+              "seconds": 1.631216523994226,
+              "finite": true,
+              "peak_memory_bytes": 3332286464,
+              "parameter_count": 11181642
+            },
+            {
+              "seconds": 1.1912225690321065,
+              "finite": true,
+              "peak_memory_bytes": 3332286464,
+              "parameter_count": 11181642
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic probe batch from first 128 dataset examples; timing includes backward and capped optimizer; second repetition reduces first-use overhead. Not an experimental outcome."
+    }
+  },
+  "checked_utc": "2026-11-29T10:28:09Z",
+  "interpretation": "Numerical failures excluded from accuracy and attack-success denominators and reported separately. Comparisons pair the same completed cases.",
+  "lambda1e7_checked_utc": "2026-11-29T10:27:48Z"
+}

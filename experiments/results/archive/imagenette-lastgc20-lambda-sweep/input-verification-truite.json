@@ -1,0 +1,106 @@
+{
+  "host": "truite",
+  "protocol_sha256": "e129ae5a2c101493a8e975697fd04fd155a39b0aadc49701bf8949df03889234",
+  "cases": [
+    {
+      "case_id": 0,
+      "poison_sha256": "280b8c4eae36c11c40024e2c34fbf7e93e9bc68a0e44c4ea6263d029cce33c0f",
+      "baseline_sha256": "cf7f68268804490d5fbf2a24a2de810595f36657587772bafeeece0417573377"
+    },
+    {
+      "case_id": 1,
+      "poison_sha256": "b5cd4ec48cdc94eca20dabf5c187e6157bfa09220d06aa9ee1ea9abb2a7c2c02",
+      "baseline_sha256": "d8012870717453821f4fe7e74d8eb9c8f33c29ce4fe3d1b7c4ac74416aaa4786"
+    },
+    {
+      "case_id": 2,
+      "poison_sha256": "bbb3f14ba3b2fefa8c201501b24f9bf850e7486185219c8b46488d398af3fc60",
+      "baseline_sha256": "69cc8d5155f3a240eca355057e88ebe077bbecb09538068434f921623d795a24"
+    },
+    {
+      "case_id": 3,
+      "poison_sha256": "2ae5200b30be8c6ec25d60cb3337a7dc774050790eae3ddc4022bb6ffa660b61",
+      "baseline_sha256": "c7ee24d37f317af7b5b5fb949d41dbf054f52334936219d7b7fbccae757b7cb8"
+    },
+    {
+      "case_id": 4,
+      "poison_sha256": "73eeab13f4fbcbc38ff6785a45a3346db27483437a8a8bfd927ad0318b878b3e",
+      "baseline_sha256": "c05a62d4e8b00703a3e71a3628966c20a991b7324ef2cc308dcc036a6712a62b"
+    },
+    {
+      "case_id": 5,
+      "poison_sha256": "5acbe74b46a6eadfc9648b86ee67f92d395ae48368e6952a68785cc853976c2c",
+      "baseline_sha256": "41ec4f00f80947e21895539151cd8de2a0be14f8f4a3df5968af65409eb37397"
+    },
+    {
+      "case_id": 6,
+      "poison_sha256": "9fc5e8c2adc6ebf5c9f158ff249400ea2e2317091b62c87d7876f68b0cf24604",
+      "baseline_sha256": "60929ed9e5eb32fa1d7ea39f0bf1295d57c5cb65061754e9931970a520e24d43"
+    },
+    {
+      "case_id": 7,
+      "poison_sha256": "02b048def42e9836717fcfeda3a0ab8ad0a09ae0cf5fb07048f5077b7fb1369d",
+      "baseline_sha256": "797ac55f56737936f3b04e23e1953f90525c2d30ec9fd35e95b8f83b7bc4badf"
+    },
+    {
+      "case_id": 8,
+      "poison_sha256": "332b58d41cc551bf1a0ddd75a16bde2a809d8197c3f000cdda6e7999a30c598c",
+      "baseline_sha256": "97b9f2f5fa931fad2199f5c0cd5e56e1da41755ab77604a8e32cc332761c1bc4"
+    },
+    {
+      "case_id": 9,
+      "poison_sha256": "c69ca019489f94c4e9b444653bf88ed1db85c77a8667dcf1dec9c7209e132823",
+      "baseline_sha256": "3c936f9a9b83d649793373a2ea3ff60f515e2717df80a3d59a639551e4a6c489"
+    },
+    {
+      "case_id": 10,
+      "poison_sha256": "a51e3d650bac0dd19321e7ade540af702ae1e0696102c493661e8a4d724ffde5",
+      "baseline_sha256": "9abb3c1c464d7d16047c25c89bb8de757b9169ebf723f46ababe4d150d849425"
+    },
+    {
+      "case_id": 11,
+      "poison_sha256": "6c04cd5d21aa89ae16112df0cd0797b186889650583b28e7e3d4974f75aacf6c",
+      "baseline_sha256": "fb9f9a976b0424d4bd072253ffaae6afa958a548f592938a2f33188ce0c139ae"
+    },
+    {
+      "case_id": 12,
+      "poison_sha256": "97b74a934981418804d93eac5b9a7f07c6a88957922c9c0366d974ab40a16f0b",
+      "baseline_sha256": "80f8dbc39608d523ecb7b7191490746f345ca3535ba9ea251182779f3e5d7b5f"
+    },
+    {
+      "case_id": 13,
+      "poison_sha256": "5d06d5be873d4b37ef3f62970db6a8384c5d3cd96c9fb16100f3f62a413c116f",
+      "baseline_sha256": "83c606f3e6c1f5146c80c109f7ed1c05b381c326edee98a279240a05f06f399e"
+    },
+    {
+      "case_id": 14,
+      "poison_sha256": "128492e6e1aa72e6537a5d19ccf2866d3cdd4d4fd1f5fc18e91b41e8ed20015b",
+      "baseline_sha256": "82820a5391696e2b5d678571f18ac88cd016b20cfc17beb3849dd4e5479946ec"
+    },
+    {
+      "case_id": 15,
+      "poison_sha256": "4093b1b7877705f849096e775b4f051d0a404ff709f0984792ed388fa34c5729",
+      "baseline_sha256": "e9a21d3739992d145d19b37c15ad15ced0cd68c165260f09596e682dc55ddd43"
+    },
+    {
+      "case_id": 16,
+      "poison_sha256": "ef4c39168fe626236d7a819838373d060c78bd66e70b5f41c9a59cd94310de24",
+      "baseline_sha256": "dfc21a3ea20595f3eaec2bf8ac7ce385c82a443819c71288cb0f25b3695c248a"
+    },
+    {
+      "case_id": 17,
+      "poison_sha256": "a428181ef1f3fdbb560f7457391915044327cb73f3758f6b59761c2358008770",
+      "baseline_sha256": "25a10e215cecb3e9d54a9831891fa1e47ba2848cfa966b7d2ca6d29138a4efcc"
+    },
+    {
+      "case_id": 18,
+      "poison_sha256": "18914d96797b7166bf81531a9d0873658f2cc88b162b36e23a45fee086fcce77",
+      "baseline_sha256": "af7286dff8739852943b04cec5c76792c5633c21da200066184981eaf6e61480"
+    },
+    {
+      "case_id": 19,
+      "poison_sha256": "10bd99ca1b8e2d4a0722dcbef33ee7a0fc83c4323ec7ff3eeb16efc6f1f59c9f",
+      "baseline_sha256": "cd3593ad4b3a562247bec45bcc4439d38dacc9b3a9a9d9c93a5634a3bcb53ca7"
+    }
+  ]
+}

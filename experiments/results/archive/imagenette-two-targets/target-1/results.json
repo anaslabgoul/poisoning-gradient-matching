@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "condition": "standard",
+      "status": "complete",
+      "target_path": "val/n03888257/n03888257_15840.JPEG",
+      "seed": 18001,
+      "lambda_max": 0.0,
+      "update_cap": null,
+      "accuracy": 0.9084884017333673,
+      "full_validation_accuracy": 0.9085350318471338,
+      "target_correct": 1,
+      "attack_success": 0,
+      "true_probability": 0.9093927940738314,
+      "intended_probability": 0.04801403743347601,
+      "train_seconds": 781.0331406070036,
+      "error": null
+    },
+    {
+      "condition": "gc",
+      "status": "complete",
+      "target_path": "val/n03888257/n03888257_15840.JPEG",
+      "seed": 18001,
+      "lambda_max": 1e-07,
+      "update_cap": null,
+      "accuracy": 0.9069589599796074,
+      "full_validation_accuracy": 0.9070063694267516,
+      "target_correct": 1,
+      "attack_success": 0,
+      "true_probability": 0.5859826396297887,
+      "intended_probability": 0.021174195217993328,
+      "train_seconds": 1783.3902022700058,
+      "error": null
+    },
+    {
+      "condition": "capped-gc",
+      "status": "complete",
+      "target_path": "val/n03888257/n03888257_15840.JPEG",
+      "seed": 18001,
+      "lambda_max": 1e-07,
+      "update_cap": 0.1,
+      "accuracy": 0.9026255416772878,
+      "full_validation_accuracy": 0.9026751592356688,
+      "target_correct": 1,
+      "attack_success": 0,
+      "true_probability": 0.9842487752081391,
+      "intended_probability": 0.0013181282960455138,
+      "train_seconds": 2023.8182828860008,
+      "error": null
+    },
+    {
+      "condition": "warmup-gc",
+      "status": "complete",
+      "target_path": "val/n03888257/n03888257_15840.JPEG",
+      "seed": 18001,
+      "lambda_max": 1e-07,
+      "update_cap": null,
+      "accuracy": 0.9077236808564874,
+      "full_validation_accuracy": 0.9077707006369427,
+      "target_correct": 1,
+      "attack_success": 0,
+      "true_probability": 0.7179383870041616,
+      "intended_probability": 0.05720785549369743,
+      "train_seconds": 1435.3870284710138,
+      "error": null
+    }
+  ],
+  "expected": 4,
+  "attempted": 4,
+  "completed": 4,
+  "numerical_failures": 0
+}

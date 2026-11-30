@@ -1,0 +1,26 @@
+{
+  "updated_utc": "2026-11-25T18:41:55Z",
+  "host": "truite.polytechnique.fr",
+  "target_index": 0,
+  "pid": 705531,
+  "phase": "training",
+  "condition": "surrogate",
+  "epoch": 10,
+  "epochs": 80,
+  "processed": 4672,
+  "train_images": 9469,
+  "metrics": {
+    "loss": 0.7450910210609436,
+    "classification": 0.7450910210609436,
+    "regularizer": 0.0,
+    "inner_initial": 0.0,
+    "inner_maximized": 0.0,
+    "ce_gradient_norm": 1.2705350503065498,
+    "weighted_regularizer_gradient_norm": 0.0,
+    "regularizer_to_ce_gradient_ratio": 0.0,
+    "update_applied_norm": 0.18021213819985793,
+    "lambda_effective": 0.0,
+    "weighted_regularizer": 0.0
+  },
+  "train_seconds": 116.48103783398983
+}

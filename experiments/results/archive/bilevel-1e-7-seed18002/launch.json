@@ -1,0 +1,16 @@
+{
+  "host": "liparis",
+  "job_id": 3702,
+  "remote_checkout": "~/poisoning-gradient-seed18002",
+  "remote_output": "~/poisoning-gradient-seed18002/artifacts/bilevel-1e-7-seed18002",
+  "commit": "b4c6bd85b63874c813677b1dacfe6a1fc4b40d06",
+  "branch": "codex/bilevel-1e-7-seed18002",
+  "lambda_weight": 1e-7,
+  "seed": 18002,
+  "conditions": ["trial-0-lambda-1e-07", "trial-0-standard"],
+  "tmux_socket": "wb-seed18002",
+  "tmux_session": "seed18002",
+  "remote_checks_passed": 23,
+  "initial_observation": "Training at epoch 1, 8192 images processed; latest loss and regularizer finite. Full-run stability and final target outcome remain unknown.",
+  "hard_stop_utc": "2026-11-15T05:00:00+00:00"
+}

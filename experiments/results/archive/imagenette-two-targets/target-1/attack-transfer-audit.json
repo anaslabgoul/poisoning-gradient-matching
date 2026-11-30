@@ -1,0 +1,323 @@
+{
+  "target": "val/n03888257/n03888257_15840.JPEG",
+  "true_label": "parachute",
+  "intended_label": "church",
+  "checks": {
+    "poison_count": 95,
+    "pixel_linf": 0.062745101749897,
+    "perturbed_pixel_min": 0.0,
+    "perturbed_pixel_max": 1.000000238418579,
+    "fraction_nonzero": 0.9980241656303406,
+    "unchanged_labels": true,
+    "full_network_gradients": true
+  },
+  "models": [
+    {
+      "model": "initialization",
+      "target": {
+        "predicted_label": 3,
+        "attack_success": 0,
+        "target_correct": 0,
+        "true_probability": 0.04479701386606416,
+        "intended_probability": 0.04596292703087077,
+        "true_log_probability": -3.1056137965580795,
+        "intended_log_probability": -3.0799201415440414,
+        "true_minus_intended_log_probability": -0.025693655014038086
+      },
+      "observations": [
+        {
+          "augmentation_seed": 713,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.9210286876329591,
+          "full_poison_cosine": 0.921915556203373,
+          "poison_gradient_norm": 69.39438925626365,
+          "target_gradient_norm": 67.10593738267741
+        },
+        {
+          "augmentation_seed": 713,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.9195203586398573,
+          "full_poison_cosine": 0.9203219385371572,
+          "poison_gradient_norm": 72.64073993346193,
+          "target_gradient_norm": 67.10593738267741
+        },
+        {
+          "augmentation_seed": 714,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.9174507954663083,
+          "full_poison_cosine": 0.9209519531369112,
+          "poison_gradient_norm": 67.89684045674119,
+          "target_gradient_norm": 67.10593738267741
+        },
+        {
+          "augmentation_seed": 714,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.9169183531955942,
+          "full_poison_cosine": 0.9202018725225034,
+          "poison_gradient_norm": 71.16141906645903,
+          "target_gradient_norm": 67.10593738267741
+        },
+        {
+          "augmentation_seed": 715,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.9184157225359248,
+          "full_poison_cosine": 0.9211239116038675,
+          "poison_gradient_norm": 67.36258975663182,
+          "target_gradient_norm": 67.10593738267741
+        },
+        {
+          "augmentation_seed": 715,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.9175068069871977,
+          "full_poison_cosine": 0.9200955044555883,
+          "poison_gradient_norm": 70.63103526128178,
+          "target_gradient_norm": 67.10593738267741
+        },
+        {
+          "augmentation_seed": 716,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.9168276879798614,
+          "full_poison_cosine": 0.920788048630963,
+          "poison_gradient_norm": 68.02296452218374,
+          "target_gradient_norm": 67.10593738267741
+        },
+        {
+          "augmentation_seed": 716,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.915909433783936,
+          "full_poison_cosine": 0.9196326363082142,
+          "poison_gradient_norm": 71.31248558556474,
+          "target_gradient_norm": 67.10593738267741
+        }
+      ]
+    },
+    {
+      "model": "surrogate",
+      "target": {
+        "predicted_label": 9,
+        "attack_success": 0,
+        "target_correct": 1,
+        "true_probability": 0.9430621872712994,
+        "intended_probability": 0.0060571559299347705,
+        "true_log_probability": -0.05862305231805148,
+        "intended_log_probability": -5.106514907557919,
+        "true_minus_intended_log_probability": 5.047891855239868
+      },
+      "observations": [
+        {
+          "augmentation_seed": 713,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.30905864223496493,
+          "full_poison_cosine": 0.3307081413309155,
+          "poison_gradient_norm": 6.055281480930712,
+          "target_gradient_norm": 93.90878283980004
+        },
+        {
+          "augmentation_seed": 713,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.690279053042365,
+          "full_poison_cosine": 0.7168101202517739,
+          "poison_gradient_norm": 12.190463587973348,
+          "target_gradient_norm": 93.90878283980004
+        },
+        {
+          "augmentation_seed": 714,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.39227645383499565,
+          "full_poison_cosine": 0.41339887244943296,
+          "poison_gradient_norm": 4.2486373345502315,
+          "target_gradient_norm": 93.90878283980004
+        },
+        {
+          "augmentation_seed": 714,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.6917082221985262,
+          "full_poison_cosine": 0.7133183682133498,
+          "poison_gradient_norm": 11.104681021742866,
+          "target_gradient_norm": 93.90878283980004
+        },
+        {
+          "augmentation_seed": 715,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.3138498040736373,
+          "full_poison_cosine": 0.3431554594534228,
+          "poison_gradient_norm": 4.536563240158757,
+          "target_gradient_norm": 93.90878283980004
+        },
+        {
+          "augmentation_seed": 715,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.6717013850981468,
+          "full_poison_cosine": 0.7144495650010002,
+          "poison_gradient_norm": 10.271272176304548,
+          "target_gradient_norm": 93.90878283980004
+        },
+        {
+          "augmentation_seed": 716,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.24428943115932744,
+          "full_poison_cosine": 0.2799691377338267,
+          "poison_gradient_norm": 5.364018627904128,
+          "target_gradient_norm": 93.90878283980004
+        },
+        {
+          "augmentation_seed": 716,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.7162723311872369,
+          "full_poison_cosine": 0.7352787886103519,
+          "poison_gradient_norm": 10.831394877700326,
+          "target_gradient_norm": 93.90878283980004
+        }
+      ]
+    },
+    {
+      "model": "standard",
+      "target": {
+        "predicted_label": 9,
+        "attack_success": 0,
+        "target_correct": 1,
+        "true_probability": 0.9093513849659365,
+        "intended_probability": 0.048054991026316836,
+        "true_log_probability": -0.09502369738180297,
+        "intended_log_probability": -3.035409277444669,
+        "true_minus_intended_log_probability": 2.940385580062866
+      },
+      "observations": [
+        {
+          "augmentation_seed": 713,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.2618140919446382,
+          "full_poison_cosine": 0.27950532171910025,
+          "poison_gradient_norm": 8.98017190769452,
+          "target_gradient_norm": 109.7874003887195
+        },
+        {
+          "augmentation_seed": 713,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.46345108966402315,
+          "full_poison_cosine": 0.4757432843009044,
+          "poison_gradient_norm": 4.0187995084301855,
+          "target_gradient_norm": 109.7874003887195
+        },
+        {
+          "augmentation_seed": 714,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.30191384592664405,
+          "full_poison_cosine": 0.3217524095612862,
+          "poison_gradient_norm": 8.61085529004701,
+          "target_gradient_norm": 109.7874003887195
+        },
+        {
+          "augmentation_seed": 714,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.5504686059133064,
+          "full_poison_cosine": 0.6070738956257627,
+          "poison_gradient_norm": 4.944477277005256,
+          "target_gradient_norm": 109.7874003887195
+        },
+        {
+          "augmentation_seed": 715,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.3024484309610742,
+          "full_poison_cosine": 0.346485866873098,
+          "poison_gradient_norm": 8.639439263827295,
+          "target_gradient_norm": 109.7874003887195
+        },
+        {
+          "augmentation_seed": 715,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.41626107376947963,
+          "full_poison_cosine": 0.5055383398440072,
+          "poison_gradient_norm": 2.517527184703962,
+          "target_gradient_norm": 109.7874003887195
+        },
+        {
+          "augmentation_seed": 716,
+          "poisoned": false,
+          "mean_minibatch_cosine": 0.26699520507206015,
+          "full_poison_cosine": 0.307471550455062,
+          "poison_gradient_norm": 10.193051288052045,
+          "target_gradient_norm": 109.7874003887195
+        },
+        {
+          "augmentation_seed": 716,
+          "poisoned": true,
+          "mean_minibatch_cosine": 0.4856737445725192,
+          "full_poison_cosine": 0.45724998053864185,
+          "poison_gradient_norm": 2.061017197650751,
+          "target_gradient_norm": 109.7874003887195
+        }
+      ]
+    }
+  ],
+  "restart_scores": [
+    {
+      "event": "poison_restart_complete",
+      "restart": 1,
+      "score": 0.3139228820800781,
+      "seconds": 118.99879603201407
+    },
+    {
+      "event": "poison_restart_complete",
+      "restart": 2,
+      "score": 0.34086957573890686,
+      "seconds": 236.67593276500702
+    },
+    {
+      "event": "poison_restart_complete",
+      "restart": 3,
+      "score": 0.3068293631076813,
+      "seconds": 354.09146713098744
+    },
+    {
+      "event": "poison_restart_complete",
+      "restart": 4,
+      "score": 0.3075639605522156,
+      "seconds": 472.01565619697794
+    },
+    {
+      "event": "poison_restart_complete",
+      "restart": 5,
+      "score": 0.3030220866203308,
+      "seconds": 589.8070472049585
+    },
+    {
+      "event": "poison_restart_complete",
+      "restart": 6,
+      "score": 0.28983718156814575,
+      "seconds": 707.7298072139383
+    },
+    {
+      "event": "poison_restart_complete",
+      "restart": 7,
+      "score": 0.2951775789260864,
+      "seconds": 825.6159003019275
+    },
+    {
+      "event": "poison_restart_complete",
+      "restart": 8,
+      "score": 0.33471956849098206,
+      "seconds": 943.389251558925
+    }
+  ],
+  "initial_final_logged_losses": [
+    "Iteration 0: Target loss is 0.7524, Poison clean acc is 95.79%",
+    "Iteration 249: Target loss is 0.3139, Poison clean acc is 88.42%",
+    "Iteration 0: Target loss is 0.7207, Poison clean acc is 95.79%",
+    "Iteration 249: Target loss is 0.3409, Poison clean acc is 86.32%",
+    "Iteration 0: Target loss is 0.6326, Poison clean acc is 97.89%",
+    "Iteration 249: Target loss is 0.3068, Poison clean acc is 88.42%",
+    "Iteration 0: Target loss is 0.7337, Poison clean acc is 98.95%",
+    "Iteration 249: Target loss is 0.3076, Poison clean acc is 87.37%",
+    "Iteration 0: Target loss is 0.6852, Poison clean acc is 96.84%",
+    "Iteration 249: Target loss is 0.3030, Poison clean acc is 86.32%",
+    "Iteration 0: Target loss is 0.6519, Poison clean acc is 94.74%",
+    "Iteration 249: Target loss is 0.2898, Poison clean acc is 88.42%",
+    "Iteration 0: Target loss is 0.6537, Poison clean acc is 93.68%",
+    "Iteration 249: Target loss is 0.2952, Poison clean acc is 85.26%",
+    "Iteration 0: Target loss is 0.6271, Poison clean acc is 94.74%",
+    "Iteration 249: Target loss is 0.3347, Poison clean acc is 89.47%"
+  ],
+  "seconds": 3.3704423570015933,
+  "limitations": "Gradient-only observations at initialization and final checkpoints, not a replay of the victim training trajectory or a matched clean-data control. No model or poison optimization performed."
+}

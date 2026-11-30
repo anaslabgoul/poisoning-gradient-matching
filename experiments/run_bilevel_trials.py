@@ -23,6 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from experiments.compare_defenses import Comparison, load_state, seed_all, write_json, target_confidence
 from forest.victims.bilevel import fixed_statistics
 from forest.victims.bilevel import bilevel_backward
+from forest.victims.ridge import ridge_backward
 from forest.victims.models import get_model
 from forest.victims.optimization_strategy import training_strategy
 from forest.victims.training import get_optimizers
@@ -149,6 +150,7 @@ class BilevelTrials(Comparison):
         model = get_model(self.model_name, self.args.dataset).to(self.device)
         if getattr(self.config, 'channels_last', False):
             model = model.to(memory_format=torch.channels_last)
+        self.args.optimizer_update_cap = getattr(self.config, 'optimizer_update_cap', None)
         optimizer, scheduler = get_optimizers(model, self.args, training_strategy(self.model_name, self.args))
         generators = [torch.Generator(device=self.device).manual_seed(seed+offset) for offset in (100, 200, 300)]
         images = self.images
@@ -223,6 +225,7 @@ class BilevelTrials(Comparison):
                             regularizer=loss.detach()*0, inner_initial=loss.detach()*0, inner_maximized=loss.detach()*0)
                     else:
                         diagnose_gradients = getattr(self.config, 'gradient_diagnostics', False) and (
+                            getattr(self.config, 'gradient_diagnostics_every_batch', False) or
                             (epoch==0 and batches<32) or time.monotonic()-last_saved>self.config.checkpoint_seconds)
                         _, metrics = bilevel_backward(model, x, y, weight,
                             radius=self.config.radius, steps=self.config.inner_steps,
@@ -231,11 +234,19 @@ class BilevelTrials(Comparison):
                             classification_bf16=getattr(self.config, 'precision', 'fp32')=='bf16',
                             regularizer_samples=getattr(self.config, 'regularizer_samples', None),
                             gradient_diagnostics=diagnose_gradients,
-                            rho_limit=getattr(self.config, 'rho_limit', None))
+                            rho_limit=getattr(self.config, 'rho_limit', None),
+                            gradient_scope=getattr(self.config, 'gradient_scope', 'all'))
+                    ridge_weight = getattr(self.config, 'ridge_weight', 0.)
+                    if ridge_weight:
+                        ridge_metrics = ridge_backward(model, ridge_weight)
+                        metrics.update(ridge_metrics)
+                        metrics['loss'] = metrics['loss']+ridge_metrics['weighted_ridge']
                     if not all(p.grad is None or torch.isfinite(p.grad).all() for p in model.parameters()):
                         raise FloatingPointError('Nonfinite outer parameter gradient.')
                     before = [p.detach().clone() for p in model.parameters()] if diagnose_update else None
                     optimizer.step()
+                    if getattr(self.config, 'optimizer_update_cap', None) is not None:
+                        metrics.update(optimizer.last_step_metrics)
                     if not all(torch.isfinite(p).all() for p in model.parameters()):
                         raise FloatingPointError('Nonfinite updated parameter.')
                     if getattr(self.config, 'validate_buffers', False) and not all(
@@ -298,6 +309,15 @@ class BilevelTrials(Comparison):
             if getattr(self.config, 'rho_limit', None) is not None:
                 result.update(method='full-network-bilevel-rho-cap', rho_limit=self.config.rho_limit,
                               gradient_journal=str(self.out/'gradients'/(name+'.jsonl')))
+            if weight is not None and getattr(self.config, 'gradient_scope', 'all') == 'last-weight':
+                result.update(method='last-layer-weight-bilevel', gradient_scope='last-weight')
+            if getattr(self.config, 'optimizer_update_cap', None) is not None:
+                result.update(method='full-update-capped-ce' if weight is None else 'last-layer-full-update-cap',
+                              optimizer_update_cap=self.config.optimizer_update_cap)
+            if getattr(self.config, 'ridge_weight', 0.):
+                result.update(ridge_weight=self.config.ridge_weight,
+                    method='weight-ridge-only' if weight is None else 'last-layer-weight-bilevel-ridge',
+                    ridge_definition='Additional alpha/2 * sum of Conv/Linear weights squared; bias and BN affine excluded; optimizer weight decay remains 5e-4.')
             save_checkpoint(model_path, {k:v.cpu() for k,v in model.state_dict().items()})
             write_json(result_path, result)
             # This file belongs only to this named condition and is superseded by
@@ -314,6 +334,12 @@ class BilevelTrials(Comparison):
                 error=str(error), history=history,
                 last_finite_metrics=last_finite_metrics,
                 interpretation='Failed optimization; never count this as a prevented attack or silently alter lambda.')
+            if getattr(self.config, 'optimizer_update_cap', None) is not None:
+                result.update(method='full-update-capped-ce' if weight is None else 'last-layer-full-update-cap',
+                              optimizer_update_cap=self.config.optimizer_update_cap)
+            if getattr(self.config, 'ridge_weight', 0.):
+                result.update(ridge_weight=self.config.ridge_weight,
+                    method='weight-ridge-only' if weight is None else 'last-layer-weight-bilevel-ridge')
             if getattr(self.config, 'log_target_confidences', False):
                 result['last_observed_target_confidences'] = last_target_confidences
                 result['final_confidence_available'] = False

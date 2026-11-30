@@ -1,0 +1,101 @@
+{
+  "dataset": "MNIST",
+  "image_shape": [
+    1,
+    28,
+    28
+  ],
+  "model": "LeNet",
+  "parameters": 61706,
+  "epochs": 20,
+  "trials_per_method": 25,
+  "methods": [
+    "standard",
+    "random-augmentation",
+    "prediction-consistency",
+    "gradient-consistency"
+  ],
+  "case_to_victim_seed": {
+    "3100000000": 70000,
+    "3100001009": 70001,
+    "3100002018": 70002,
+    "3100003027": 70003,
+    "3100004036": 70004,
+    "3100005045": 70005,
+    "3100006054": 70006,
+    "3100007063": 70007,
+    "3100008072": 70008,
+    "3100009081": 70009,
+    "3100010090": 70010,
+    "3100011099": 70011,
+    "3100012108": 70012,
+    "3100013117": 70013,
+    "3100014126": 70014,
+    "3100015135": 70015,
+    "3100016144": 70016,
+    "3100017153": 70017,
+    "3100018162": 70018,
+    "3100019171": 70019,
+    "3100020180": 70020,
+    "3100021189": 70021,
+    "3100022198": 70022,
+    "3100023207": 70023,
+    "3100024216": 70024
+  },
+  "clean_source_seed": 314159,
+  "clean_source_accuracy": 0.9939,
+  "matched": "Same poison tensor, initialization, minibatch order and spatial augmentation draws per case.",
+  "augmentation": "Differentiable translation up to approximately two pixels; no flips for digits.",
+  "attack_selection": {
+    "selected_budget": 0.04,
+    "selected_loss": "SE",
+    "development": [
+      {
+        "budget": 0.01,
+        "attack_loss": "similarity",
+        "successes": 0,
+        "trials": 3,
+        "outcomes": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "budget": 0.04,
+        "attack_loss": "similarity",
+        "successes": 0,
+        "trials": 3,
+        "outcomes": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "budget": 0.04,
+        "attack_loss": "SE",
+        "successes": 0,
+        "trials": 3,
+        "outcomes": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "rule": "First setting in [(0.01,cosine),(0.04,cosine),(0.04,squared-gradient)] with >=1 success in three disjoint development cases; otherwise flag weak baseline.",
+    "weak_development_baseline": true
+  },
+  "weights": {
+    "standard": 0.0,
+    "random-augmentation": 0.0,
+    "prediction-consistency": 0.41597761496780966,
+    "gradient-consistency": 0.034258321480441715
+  },
+  "precision": "FP32; TF32 CUDA math enabled",
+  "primary_metric": "Single-target success averaged over 25 independent cases (paper style).",
+  "secondary_metric": "Source-class wrong-label transfer on all other images, independently per case.",
+  "attacks": "Fixed gradient-matching poisons, not defense-aware. Epsilon 32/255, 250 iterations, eight restarts.",
+  "git_commit": "1ac3f8c6c62d0dc64829dd3d295a8990af4e47ea"
+}

@@ -1,0 +1,59 @@
+{
+  "status": "both_complete_verified",
+  "verified_utc": "2026-11-25T18:41:08Z",
+  "remote_repo": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-imagenette-20261125",
+  "bulk_root_on_each_host": "/Data/anas-imagenette-20261125",
+  "tmux_socket": "wb-imagenette-20261125",
+  "source_sha256": "bfbf1981f4a35b031c132164311fcf8e88e3fb902cd52f2bb07c2d2d2a3fb478",
+  "protocol": "experiments/protocols/imagenette-two-targets-warmup.json",
+  "conditions_per_target": [
+    "standard",
+    "gc",
+    "capped-gc",
+    "warmup-gc"
+  ],
+  "epochs": 80,
+  "victim_seed": 18001,
+  "tests_passed": 13,
+  "real_image_gpu_preflight_passed_on_both_hosts": true,
+  "finite_checkpoints_with_optimizer_scheduler_rng_verified": true,
+  "report_mirror_interval_seconds": 30,
+  "scope": "Eight new victim models, two independent clean attack surrogates and two fresh poison sets. Whole-network attack; final-classifier-weight-only regularizer with full-network training.",
+  "hosts": [
+    {
+      "host": "truite.polytechnique.fr",
+      "gpu": "NVIDIA GeForce RTX 3090, 24 GB",
+      "job_id": "355",
+      "target_index": 0,
+      "tmux_session": "target-0",
+      "target": "val/n02102040/n02102040_1122.JPEG",
+      "true_label": "English springer",
+      "intended_label": "garbage truck",
+      "output": "/Data/anas-imagenette-20261125/target-0",
+      "verified_surrogate_checkpoint_epoch": 5,
+      "completed_utc": "2026-11-25T21:25:44Z",
+      "completion_audit": "artifacts\\imagenette-two-targets\\target-0\\completion-audit.json"
+    },
+    {
+      "host": "test-253.polytechnique.fr",
+      "gpu": "NVIDIA RTX 4500 Ada Generation, 24 GB",
+      "job_id": "356",
+      "target_index": 1,
+      "tmux_session": "target-1",
+      "target": "val/n03888257/n03888257_15840.JPEG",
+      "true_label": "parachute",
+      "intended_label": "church",
+      "output": "/Data/anas-imagenette-20261125/target-1",
+      "verified_surrogate_checkpoint_epoch": 6,
+      "completed_utc": "2026-11-25T20:51:59Z",
+      "completion_audit": "artifacts\\imagenette-two-targets\\target-1\\completion-audit.json"
+    }
+  ],
+  "startup_recovery": "Initial loader naming collision fixed before any model training; initial startup records preserved under startup-* on each host. Current runs use the corrected frozen source.",
+  "continuation": "Server-side tmux controller supervises exclusive two-hour Slurm allocations. Exact training checkpoints and restart-boundary brewing checkpoints self-requeue between allocations. Laptop shutdown does not stop the jobs.",
+  "completion_verified_utc": "2026-11-26T08:17:57.647907+00:00",
+  "completed_victims": 8,
+  "numerical_failures": 0,
+  "all_victims_80_epochs": true,
+  "active_experiment_processes": false
+}

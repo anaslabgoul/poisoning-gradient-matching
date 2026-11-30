@@ -1,0 +1,31 @@
+{
+  "status": "complete_with_failures",
+  "host": "liparis",
+  "remote_root": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-lambda-765",
+  "branch": "codex/bilevel-lambda-7-6-5",
+  "execution_commit": "be041fb",
+  "initial_job_id": 3514,
+  "tmux_socket": "wb-lambda-765",
+  "tmux_session": "lambda-765",
+  "lambdas": [
+    1e-07,
+    1e-06,
+    1e-05
+  ],
+  "new_defended_trainings": 3,
+  "reused_baselines": 1,
+  "model": "ResNet18",
+  "training_images": 50000,
+  "epochs": 40,
+  "learning_rate": 0.1,
+  "momentum": 0.9,
+  "clipping": false,
+  "warmup": false,
+  "adaptive_lambda": false,
+  "runtime": "/tmp/anas-bilevel-small-lambda-20261112/venv/bin/python",
+  "tests": "21 host checks passed",
+  "hard_stop_utc": "2026-11-15T05:00:00+00:00",
+  "hard_stop_local": "15 November 2026, 07:00 Asia/Hebron",
+  "github": "https://github.com/anaslabgoul/poisoning-gradient-matching/tree/codex/bilevel-lambda-7-6-5",
+  "results_retrieved": true
+}

@@ -1,0 +1,4 @@
+{
+  "phase": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/users/eleves-a/2024/anas.labgoul/poisoning-gradient-imagenette-20261125/experiments/run_imagenette_warmup.py\", line 575, in main\n    worker.run()\n  File \"/users/eleves-a/2024/anas.labgoul/poisoning-gradient-imagenette-20261125/experiments/run_imagenette_warmup.py\", line 546, in run\n    source = self.train('surrogate')\nTypeError: 'memmap' object is not callable\n"
+}

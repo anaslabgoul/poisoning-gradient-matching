@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "host": "liparis",
+  "remote_root": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-small-lambda",
+  "branch": "codex/bilevel-small-lambda",
+  "execution_commit": "3ba154a",
+  "initial_job_id": 62,
+  "tmux_socket": "wb-small-lambda",
+  "tmux_session": "small-lambda",
+  "lambdas": [
+    1e-08,
+    1e-10
+  ],
+  "new_defended_trainings": 2,
+  "reused_baselines": 1,
+  "model": "ResNet18",
+  "training_images": 50000,
+  "epochs": 40,
+  "learning_rate": 0.1,
+  "momentum": 0.9,
+  "clipping": false,
+  "warmup": false,
+  "adaptive_lambda": false,
+  "runtime": "/tmp/anas-bilevel-small-lambda-20261112/venv/bin/python",
+  "runtime_integrity": "All 16427 installed-wheel checksums verified after replacing quota-damaged CUDA package",
+  "tests": "19 host checks passed",
+  "hard_stop_utc": "2026-11-13T05:00:00+00:00",
+  "hard_stop_local": "13 November 2026, 07:00 Asia/Hebron",
+  "github": "https://github.com/anaslabgoul/poisoning-gradient-matching/tree/codex/bilevel-small-lambda",
+  "results_retrieved": true
+}

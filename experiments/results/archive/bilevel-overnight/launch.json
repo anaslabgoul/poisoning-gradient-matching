@@ -1,0 +1,21 @@
+{
+  "status": "running",
+  "host": "liparis",
+  "remote_root": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-bilevel-overnight",
+  "branch": "codex/bilevel-overnight-once",
+  "execution_commit": "806d1d1d48929e9fe73fbb73a81fdd9b08ca8c74",
+  "initial_job_id": 4629,
+  "tmux_socket": "wb-bilevel-night",
+  "tmux_session": "overnight",
+  "trials": 1,
+  "victim_models": 2,
+  "source_models": 1,
+  "lambda": 0.001,
+  "regularizer": "All trainable parameters; uniform sample of 8 penalty images per 128-image classification batch; 3-step projected inner ascent",
+  "hard_stop_utc": "2026-11-12T05:00:00+00:00",
+  "hard_stop_local": "12 November 2026, 07:00 Asia/Hebron",
+  "estimated_hours": "2-4 including preparation, plus queue uncertainty",
+  "previous_long_run": "Stopped; no automatic continuation",
+  "github": "https://github.com/anaslabgoul/poisoning-gradient-matching/tree/codex/bilevel-overnight-once",
+  "tests": "16 host checks passed; overnight sampled-gradient GPU benchmark passed"
+}

@@ -1,0 +1,102 @@
+{
+  "definition": "J_applied=CE+lambda_effective*R. J_nominal=CE+1e-7*R at the SAME visited weights; not a separate uncapped training trajectory.",
+  "aggregation": "All 78,215 recorded finite updates, no smoothing. Each subplot has its own log-y range.",
+  "scope": "Six capped runs, CIFAR-10 ResNet18, seed 18001, lambda ceiling 1e-7.",
+  "first_active_cap_update": 7,
+  "nonfinite_target_evaluation_updates": [
+    7,
+    8,
+    12,
+    13,
+    14,
+    15
+  ],
+  "fatal_failure_update": 16,
+  "failure": "Two +infinity entries in layers.0.1.bn2.running_var.",
+  "timing": "Only the CE training forward updates BN running statistics, before gradient computation/control. The nonfinite buffer is checked after the optimizer update.",
+  "limitation": "Update 16 CE passed its finite check and gradients passed finite checks, but its scalar losses/norms were not journaled after the buffer failure. The exact first overflowing GPU intermediate was not captured.",
+  "inner_history": "Only initial and best final inner penalties were recorded; all three individual ascent iterates were not logged.",
+  "peak_nominal_gradient": {
+    "update": 14,
+    "norm": 4.3308986807079615e+22,
+    "rho_before": 4441505037730966.0
+  },
+  "first_finite_update": {
+    "case": "bird",
+    "rho_max": 100,
+    "step": 1,
+    "epoch": 1,
+    "batch": 1,
+    "epoch_progress": 0.0025575447570332483,
+    "ce_loss": 2.4740233421325684,
+    "raw_regularizer": 74.96293640136719,
+    "nominal_penalty_loss": 7.496293640136718e-06,
+    "applied_penalty_loss": 7.496293640136718e-06,
+    "nominal_total_loss": 2.4740308384262084,
+    "applied_total_loss_logged": 2.4740307331085205,
+    "applied_total_loss_reconstructed": 2.4740308384262084,
+    "lambda_effective": 1e-07,
+    "ce_gradient_norm": 5.315830017430229,
+    "penalty_gradient_norm_before": 7.653568882542862e-05,
+    "penalty_gradient_norm_after": 7.653513512832117e-05,
+    "rho_before": 1.439769303654811e-05,
+    "rho_after": 1.4397588876500547e-05,
+    "inner_initial": 30.02552032470703,
+    "inner_maximized": 74.96293640136719,
+    "parameter_norm": 111.75943655870975,
+    "update_norm": 1.0100762402906243,
+    "momentum_norm": 5.316190680433436,
+    "bn_running_variance_max": 1.011350393295288,
+    "target_logits_finite": true
+  },
+  "last_recorded_finite_update": {
+    "case": "bird",
+    "rho_max": 100,
+    "step": 15,
+    "epoch": 1,
+    "batch": 15,
+    "epoch_progress": 0.03836317135549872,
+    "ce_loss": 28103092994048.0,
+    "raw_regularizer": 2.2809498571015487e+30,
+    "nominal_penalty_loss": 2.2809498571015487e+23,
+    "applied_penalty_loss": 503061454392921.0,
+    "nominal_total_loss": 2.2809498573825795e+23,
+    "applied_total_loss_logged": 531164511076352.0,
+    "applied_total_loss_reconstructed": 531164547386969.0,
+    "lambda_effective": 2.205491071303829e-16,
+    "ce_gradient_norm": 56198066.307604626,
+    "penalty_gradient_norm_before": 2.5480952194188467e+18,
+    "penalty_gradient_norm_after": 5619801279.885674,
+    "rho_before": 45341332662.082054,
+    "rho_after": 99.99990478542875,
+    "inner_initial": 8.985471757233773e+26,
+    "inner_maximized": 2.2809498571015487e+30,
+    "parameter_norm": 1092916006.06651,
+    "update_norm": 1068479057.2476913,
+    "momentum_norm": 5662940019.6955385,
+    "bn_running_variance_max": 7.471107258003855e+27,
+    "target_logits_finite": false
+  },
+  "failed_checkpoint": {
+    "error": "Nonfinite normalization buffer.",
+    "epoch_zero_based": 0,
+    "offset": 1920,
+    "all_parameters_finite": true,
+    "parameter_norm": 3016307284.567873,
+    "maximum_parameter_abs": 764282560.0,
+    "all_momentum_finite": true,
+    "momentum_norm": 14598374261.157242,
+    "nonfinite_tensors": [
+      {
+        "name": "layers.0.1.bn2.running_var",
+        "shape": [
+          64
+        ],
+        "nan": 0,
+        "positive_inf": 2,
+        "negative_inf": 0,
+        "nonfinite": 2
+      }
+    ]
+  }
+}

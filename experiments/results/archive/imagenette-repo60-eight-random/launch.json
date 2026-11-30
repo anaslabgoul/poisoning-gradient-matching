@@ -1,0 +1,75 @@
+{
+  "status": "Superseded at user request; old 1% jobs cancelled before any surrogate or victim completed.",
+  "jobs": [
+    {
+      "host": "truite",
+      "case_id": 0,
+      "job_id": "747",
+      "depends_on": null,
+      "target": "val/n03028079/n03028079_3542.JPEG",
+      "victim_seed": 747815054
+    },
+    {
+      "host": "test-253",
+      "case_id": 1,
+      "job_id": "743",
+      "depends_on": null,
+      "target": "val/n03028079/n03028079_6831.JPEG",
+      "victim_seed": 747815055
+    },
+    {
+      "host": "truite",
+      "case_id": 2,
+      "job_id": "748",
+      "depends_on": "747",
+      "target": "val/n03417042/n03417042_27022.JPEG",
+      "victim_seed": 747815056
+    },
+    {
+      "host": "test-253",
+      "case_id": 3,
+      "job_id": "744",
+      "depends_on": "743",
+      "target": "val/n03028079/n03028079_2951.JPEG",
+      "victim_seed": 747815057
+    },
+    {
+      "host": "truite",
+      "case_id": 4,
+      "job_id": "749",
+      "depends_on": "748",
+      "target": "val/n01440764/n01440764_2920.JPEG",
+      "victim_seed": 747815058
+    },
+    {
+      "host": "test-253",
+      "case_id": 5,
+      "job_id": "745",
+      "depends_on": "744",
+      "target": "val/n03028079/n03028079_29612.JPEG",
+      "victim_seed": 747815059
+    },
+    {
+      "host": "truite",
+      "case_id": 6,
+      "job_id": "750",
+      "depends_on": "749",
+      "target": "val/n01440764/n01440764_3761.JPEG",
+      "victim_seed": 747815060
+    },
+    {
+      "host": "test-253",
+      "case_id": 7,
+      "job_id": "746",
+      "depends_on": "745",
+      "target": "val/n01440764/n01440764_9642.JPEG",
+      "victim_seed": 747815061
+    }
+  ],
+  "root": "/Data/anas-imagenette-repo60-20261127",
+  "reference_commit": "1da06af78152cf7d1d7b080d7cffdc3b1be652b2",
+  "initial_loader_failure": "Initial jobs stopped before any surrogate or victim completed; restarted with file_system sharing and a job-specific temporary directory. Targets and scientific hyperparameters unchanged.",
+  "replacement_root": "/Data/anas-imagenette-repo60-budget5-14-20261127",
+  "replacement_victim_count": 14,
+  "replacement_poison_budget": 0.05
+}

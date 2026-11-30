@@ -1,0 +1,52 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.8.0+cu128",
+  "steps": [
+    {
+      "step": 1,
+      "metrics": {
+        "classification": 4.7062578201293945,
+        "regularizer": 1.03532075881958,
+        "loss": 4.7062578201293945,
+        "inner_initial": 0.031329069286584854,
+        "inner_maximized": 1.03532075881958,
+        "ce_gradient_norm": 3.8963030888868175,
+        "weighted_regularizer_gradient_norm": 1.4838448757135716e-06,
+        "regularizer_to_ce_gradient_ratio": 3.808340475220857e-07,
+        "gradient_cosine": 0.0005363627462674127
+      },
+      "cap": {
+        "update_proposed_norm": 0.7403843624136731,
+        "update_applied_norm": 0.09999999946190453,
+        "update_cap": 0.1,
+        "update_scale": 0.1350649812132678,
+        "update_cap_active": 1.0,
+        "optimizer_momentum_norm": 3.8967598021772263
+      }
+    },
+    {
+      "step": 2,
+      "metrics": {
+        "classification": 4.711611747741699,
+        "regularizer": 0.6808125376701355,
+        "loss": 4.711611747741699,
+        "inner_initial": 0.038144368678331375,
+        "inner_maximized": 0.6808125376701355,
+        "ce_gradient_norm": 3.8671993435655647,
+        "weighted_regularizer_gradient_norm": 7.886494885426448e-07,
+        "regularizer_to_ce_gradient_ratio": 2.0393298055732204e-07,
+        "gradient_cosine": -0.010765581657985513
+      },
+      "cap": {
+        "update_proposed_norm": 0.8078020345261252,
+        "update_applied_norm": 0.09999999912665199,
+        "update_cap": 0.1,
+        "update_scale": 0.12379270628931041,
+        "update_cap_active": 1.0,
+        "optimizer_momentum_norm": 5.292741209506325
+      }
+    }
+  ],
+  "status": "passed",
+  "interpretation": "Synthetic two-update execution check, not experimental results."
+}

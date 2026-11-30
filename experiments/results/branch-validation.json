@@ -1,0 +1,33 @@
+{
+  "unit_suite": {
+    "tests_run": 102,
+    "passed": 100,
+    "skipped": 2,
+    "failed": 0,
+    "excluded_legacy_modules": [
+      "tests.test_data_loader",
+      "tests.test_data_pipeline",
+      "tests.test_defense_attack_integration"
+    ]
+  },
+  "full_discovery": {
+    "tests_run": 103,
+    "errors": 3,
+    "skipped": 2,
+    "limitations": [
+      "Legacy data-loader script requires an external ImageNet path.",
+      "Legacy data-pipeline script parses CLI arguments at import time.",
+      "Windows NumPy integration seed draw exceeds the default int32 range."
+    ]
+  },
+  "linux_workspace_preparation": {
+    "host": "truite",
+    "verified_saved_poison_cases": 20,
+    "jobs_submitted": 0,
+    "last_layer_sweep_verifier": "passed"
+  },
+  "source_syntax": {
+    "parsed_new_or_modified_python_files": 60
+  },
+  "credential_scan": "No private-key or supported credential-token patterns found in the new or changed files."
+}

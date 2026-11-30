@@ -1,0 +1,83 @@
+{
+  "name": "Imagenette: two-surrogate Witches Brew, one undefended victim seed per target",
+  "dataset": "Imagenette320",
+  "archive": "https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-320.tgz",
+  "archive_md5": "3df6f0d01a2c9592104656642f5e78a3",
+  "train_images": 9469,
+  "validation_images": 3925,
+  "epochs": 80,
+  "batch_size": 64,
+  "model": "torchvision ResNet18, ImageNet stem, 10 outputs, no pretrained weights",
+  "victim_seed": 18001,
+  "surrogate_seed": 314159,
+  "conditions": [
+    "standard"
+  ],
+  "optimizer": {
+    "lr": 0.05,
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "milestones": [
+      40,
+      60,
+      72
+    ],
+    "gamma": 0.1
+  },
+  "attack": {
+    "recipe": "Original Witches Brew gradient matching",
+    "scope": "all-network",
+    "poison_count": 95,
+    "epsilon": 16,
+    "iterations": 250,
+    "restarts": 8,
+    "batch": 64,
+    "optimizer": "signAdam",
+    "tau": 0.2,
+    "loss": "similarity",
+    "ensemble": 2,
+    "ensemble_reduction": "mean of separately normalized model losses",
+    "initial_effective_adam_lr": 0.0125
+  },
+  "targets": [
+    {
+      "path": "val/n02102040/n02102040_1122.JPEG",
+      "true_wnid": "n02102040",
+      "true_name": "English springer",
+      "intended_wnid": "n03417042",
+      "intended_name": "garbage truck",
+      "poison_seed": 2026112501
+    },
+    {
+      "true_wnid": "n03888257",
+      "true_name": "parachute",
+      "intended_wnid": "n03028079",
+      "intended_name": "church",
+      "selection_seed": 20261125,
+      "poison_seed": 2026112502
+    }
+  ],
+  "source_files": [
+    "experiments/run_imagenette_warmup.py",
+    "forest/victims/bilevel.py",
+    "forest/victims/bounded_sgd.py",
+    "forest/witchcoven/witch_base.py",
+    "forest/witchcoven/witch_matching.py",
+    "experiments/run_imagenette_ensemble.py"
+  ],
+  "evaluation": "One fresh undefended victim at seed18001 per target. Same target/poison image IDs, augmentation and optimizer as the prior benchmark. Reuse verified clean source314159 and train independent clean source314160. Brew fresh whole-network poisons. Report all outcomes; no defense models or extra victim seeds.",
+  "checkpointing": "Every two minutes and epoch boundary, full model/BN/optimizer/scheduler/order/offset/RNG. Brewing commits restart boundaries and replays interrupted restart. Numerical failures saved, then subsequent victim conditions attempted.",
+  "victim_seeds": [
+    18001
+  ],
+  "new_victims_total": 2,
+  "surrogate_seeds": [
+    314159,
+    314160
+  ],
+  "reused_source_sha256": [
+    "9c1d3e25f9d8d75d74c1e4182293b7164c0b9102fdc6cbae8ff9bbfb84ca364e",
+    "530d9b9cf01396333c54bbc10a2f9e4d445afe95eec45dd52dc7181a26ea3cc1"
+  ]
+}

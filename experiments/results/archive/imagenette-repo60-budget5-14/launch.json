@@ -1,0 +1,123 @@
+{
+  "status": "submitted; first case verified advancing on each host",
+  "poison_budget": 0.05,
+  "poison_images_per_case": 474,
+  "epochs": 60,
+  "victim_trainings_total": 14,
+  "jobs": [
+    {
+      "host": "truite",
+      "case_id": 0,
+      "job_id": "751",
+      "depends_on": null,
+      "target": "val/n03028079/n03028079_3542.JPEG",
+      "victim_seed": 747815054
+    },
+    {
+      "host": "test-253",
+      "case_id": 1,
+      "job_id": "758",
+      "depends_on": null,
+      "target": "val/n03028079/n03028079_6831.JPEG",
+      "victim_seed": 747815055
+    },
+    {
+      "host": "truite",
+      "case_id": 2,
+      "job_id": "752",
+      "depends_on": "751",
+      "target": "val/n03417042/n03417042_27022.JPEG",
+      "victim_seed": 747815056
+    },
+    {
+      "host": "test-253",
+      "case_id": 3,
+      "job_id": "759",
+      "depends_on": "758",
+      "target": "val/n03028079/n03028079_2951.JPEG",
+      "victim_seed": 747815057
+    },
+    {
+      "host": "truite",
+      "case_id": 4,
+      "job_id": "753",
+      "depends_on": "752",
+      "target": "val/n01440764/n01440764_2920.JPEG",
+      "victim_seed": 747815058
+    },
+    {
+      "host": "test-253",
+      "case_id": 5,
+      "job_id": "760",
+      "depends_on": "759",
+      "target": "val/n03028079/n03028079_29612.JPEG",
+      "victim_seed": 747815059
+    },
+    {
+      "host": "truite",
+      "case_id": 6,
+      "job_id": "754",
+      "depends_on": "753",
+      "target": "val/n01440764/n01440764_3761.JPEG",
+      "victim_seed": 747815060
+    },
+    {
+      "host": "test-253",
+      "case_id": 7,
+      "job_id": "761",
+      "depends_on": "760",
+      "target": "val/n01440764/n01440764_9642.JPEG",
+      "victim_seed": 747815061
+    },
+    {
+      "host": "truite",
+      "case_id": 8,
+      "job_id": "755",
+      "depends_on": "754",
+      "target": "val/n03445777/n03445777_6081.JPEG",
+      "victim_seed": 747815062
+    },
+    {
+      "host": "test-253",
+      "case_id": 9,
+      "job_id": "762",
+      "depends_on": "761",
+      "target": "val/n03394916/n03394916_56850.JPEG",
+      "victim_seed": 747815063
+    },
+    {
+      "host": "truite",
+      "case_id": 10,
+      "job_id": "756",
+      "depends_on": "755",
+      "target": "val/n03000684/n03000684_34011.JPEG",
+      "victim_seed": 747815064
+    },
+    {
+      "host": "test-253",
+      "case_id": 11,
+      "job_id": "763",
+      "depends_on": "762",
+      "target": "val/n02102040/n02102040_3452.JPEG",
+      "victim_seed": 747815065
+    },
+    {
+      "host": "truite",
+      "case_id": 12,
+      "job_id": "757",
+      "depends_on": "756",
+      "target": "val/n02102040/n02102040_440.JPEG",
+      "victim_seed": 747815066
+    },
+    {
+      "host": "test-253",
+      "case_id": 13,
+      "job_id": "764",
+      "depends_on": "763",
+      "target": "val/n02979186/n02979186_6122.JPEG",
+      "victim_seed": 747815067
+    }
+  ],
+  "root": "/Data/anas-imagenette-repo60-budget5-14-20261127",
+  "supersedes": "Eight 1% cases, jobs 743 through 750; all cancelled before completing a surrogate or victim."
+}

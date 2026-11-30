@@ -1,0 +1,17 @@
+{
+  "expected": 10,
+  "attempted": 10,
+  "completed": 4,
+  "numerical_failures": 0,
+  "successful_attacks": 4,
+  "target_correct": 0,
+  "mean_accuracy": 0.6889139139139139,
+  "accuracy_images": 9990,
+  "probability_units": "fraction in [0,1]",
+  "inference": "Descriptive outcomes across ten fixed randomly selected targets at one victim seed. Report every target, numerical failures, accuracy, true/false probabilities, exact predicted label, target correctness and targeted attack success. With only this defense condition, attack failure does not establish causal prevention relative to an undefended victim. Standard fixed attacks, not adaptive robustness.",
+  "phase": "stopped",
+  "interrupted": 6,
+  "final_metrics_available_for": 4,
+  "stop_requested_utc": "2026-11-23T09:33:35.610277+00:00",
+  "stop_note": "No active scheduler jobs or user experiment processes existed when inspected. No continuation requested. Six incomplete models excluded from final attack-success/accuracy summaries."
+}

@@ -1,0 +1,35 @@
+{
+  "host": "test-253",
+  "protocol_sha256": "29a63e70308cfa9ea575dcca4356ca8cc120021901fe3dc15bf9926e4e65529c",
+  "created_utc": "2026-11-27T21:21:54Z",
+  "jobs": [
+    {
+      "case_id": 1,
+      "job_id": "743",
+      "depends_on": null,
+      "target": "val/n03028079/n03028079_6831.JPEG",
+      "victim_seed": 747815055
+    },
+    {
+      "case_id": 3,
+      "job_id": "744",
+      "depends_on": "743",
+      "target": "val/n03028079/n03028079_2951.JPEG",
+      "victim_seed": 747815057
+    },
+    {
+      "case_id": 5,
+      "job_id": "745",
+      "depends_on": "744",
+      "target": "val/n03028079/n03028079_29612.JPEG",
+      "victim_seed": 747815059
+    },
+    {
+      "case_id": 7,
+      "job_id": "746",
+      "depends_on": "745",
+      "target": "val/n01440764/n01440764_9642.JPEG",
+      "victim_seed": 747815061
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "host": "truite",
+  "protocol_sha256": "a246fb8697dbaf546f9a39ed42b37b55db8b723dada558d400aa40bae30fc1e1",
+  "assigned_cases": [
+    0,
+    4,
+    8,
+    12
+  ],
+  "created_utc": "2026-11-28T08:38:27Z",
+  "jobs": [
+    {
+      "case_id": 0,
+      "job_id": "765",
+      "depends_on": null,
+      "victim_seed": 202611277919,
+      "poison_sha256": "280b8c4eae36c11c40024e2c34fbf7e93e9bc68a0e44c4ea6263d029cce33c0f"
+    },
+    {
+      "case_id": 4,
+      "job_id": "773",
+      "depends_on": "765",
+      "victim_seed": 202611277923,
+      "poison_sha256": "73eeab13f4fbcbc38ff6785a45a3346db27483437a8a8bfd927ad0318b878b3e"
+    },
+    {
+      "case_id": 8,
+      "job_id": "774",
+      "depends_on": "773",
+      "victim_seed": 202611277927,
+      "poison_sha256": "332b58d41cc551bf1a0ddd75a16bde2a809d8197c3f000cdda6e7999a30c598c"
+    },
+    {
+      "case_id": 12,
+      "job_id": "775",
+      "depends_on": "774",
+      "victim_seed": 202611277931,
+      "poison_sha256": "97b74a934981418804d93eac5b9a7f07c6a88957922c9c0366d974ab40a16f0b"
+    }
+  ]
+}

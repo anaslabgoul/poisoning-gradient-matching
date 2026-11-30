@@ -1,0 +1,41 @@
+{
+  "host": "liparis",
+  "job_id": 4055,
+  "remote_checkout": "~/poisoning-gradient-dog-tiny",
+  "remote_output": "~/poisoning-gradient-dog-tiny/artifacts/bilevel-dog-tiny-lambdas",
+  "commit": "d25518a3f91cba2bfe95a7136bae07adf8a64ba3",
+  "branch": "codex/bilevel-dog-tiny-lambdas",
+  "tmux_socket": "wb-dog-tiny",
+  "tmux_session": "dog-tiny",
+  "case_key": 2000000000,
+  "target_id": 8745,
+  "true_class": "dog",
+  "intended_class": "frog",
+  "seed": 18001,
+  "lambdas": [
+    1e-11,
+    1e-12
+  ],
+  "new_victim_models": 2,
+  "cached_undefended_models": 1,
+  "local_checks_passed": 32,
+  "remote_checks_passed": 33,
+  "hard_stop_utc": "2026-11-15T15:00:00+00:00",
+  "status_at_launch": {
+    "phase": "training",
+    "condition": "trial-0-lambda-1e-11",
+    "epoch": 1,
+    "epochs": 40,
+    "processed": 13568,
+    "train_images": 50000,
+    "lambda_weight": 1e-11,
+    "metrics": {
+      "classification": 2.259572744369507,
+      "regularizer": 731.0346069335938,
+      "loss": 2.259572744369507,
+      "inner_initial": 0.12287010997533798,
+      "inner_maximized": 731.0346069335938
+    },
+    "pid": 1013676
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "host": "truite",
+  "protocol_sha256": "650080ae84d55d49f649f2a5ef25a929c13cdf7bba9f534c093b53b35450a17f",
+  "created_utc": "2026-11-27T21:26:52Z",
+  "jobs": [
+    {
+      "case_id": 0,
+      "job_id": "751",
+      "depends_on": null,
+      "target": "val/n03028079/n03028079_3542.JPEG",
+      "victim_seed": 747815054
+    },
+    {
+      "case_id": 2,
+      "job_id": "752",
+      "depends_on": "751",
+      "target": "val/n03417042/n03417042_27022.JPEG",
+      "victim_seed": 747815056
+    },
+    {
+      "case_id": 4,
+      "job_id": "753",
+      "depends_on": "752",
+      "target": "val/n01440764/n01440764_2920.JPEG",
+      "victim_seed": 747815058
+    },
+    {
+      "case_id": 6,
+      "job_id": "754",
+      "depends_on": "753",
+      "target": "val/n01440764/n01440764_3761.JPEG",
+      "victim_seed": 747815060
+    },
+    {
+      "case_id": 8,
+      "job_id": "755",
+      "depends_on": "754",
+      "target": "val/n03445777/n03445777_6081.JPEG",
+      "victim_seed": 747815062
+    },
+    {
+      "case_id": 10,
+      "job_id": "756",
+      "depends_on": "755",
+      "target": "val/n03000684/n03000684_34011.JPEG",
+      "victim_seed": 747815064
+    },
+    {
+      "case_id": 12,
+      "job_id": "757",
+      "depends_on": "756",
+      "target": "val/n02102040/n02102040_440.JPEG",
+      "victim_seed": 747815066
+    }
+  ]
+}

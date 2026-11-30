@@ -1,0 +1,71 @@
+[
+  {
+    "condition": "No defense",
+    "status": "complete",
+    "seed": 18001,
+    "target_id": 7171,
+    "epochs": 40,
+    "accuracy": 0.9163916391639164,
+    "full_test_accuracy": 0.9163,
+    "train_minutes": 18.22584342341676,
+    "predicted_label": 0,
+    "attack_success": 1,
+    "bird_probability": 0.03961546174326066,
+    "airplane_probability": 0.959917899368073,
+    "bird_log_probability": -3.2285357888645736,
+    "airplane_log_probability": -0.04090751966901694,
+    "poison_sha256": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487"
+  },
+  {
+    "condition": "rho <= 1",
+    "status": "complete",
+    "seed": 18001,
+    "target_id": 7171,
+    "epochs": 40,
+    "accuracy": 0.9160916091609161,
+    "full_test_accuracy": 0.916,
+    "train_minutes": 95.9820872697339,
+    "predicted_label": 0,
+    "attack_success": 1,
+    "bird_probability": 0.00679502165925676,
+    "airplane_probability": 0.9928845062285183,
+    "bird_log_probability": -4.9915650438555215,
+    "airplane_log_probability": -0.007140929628226388,
+    "poison_sha256": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487",
+    "gradient_audit": {
+      "updates": 15640,
+      "sequential": true,
+      "all_metrics_finite": true,
+      "maximum_rho": 0.9999999999455809,
+      "cap_active_updates": 7.0,
+      "minimum_effective_lambda": 3.885973079262075e-11,
+      "maximum_effective_lambda": 1e-07
+    }
+  },
+  {
+    "condition": "rho <= 10",
+    "status": "complete",
+    "seed": 18001,
+    "target_id": 7171,
+    "epochs": 40,
+    "accuracy": 0.9118911891189119,
+    "full_test_accuracy": 0.9118,
+    "train_minutes": 95.98378856768346,
+    "predicted_label": 0,
+    "attack_success": 1,
+    "bird_probability": 0.25290264560808495,
+    "airplane_probability": 0.7455830953476229,
+    "bird_log_probability": -1.3747506642771663,
+    "airplane_log_probability": -0.2935886884165707,
+    "poison_sha256": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487",
+    "gradient_audit": {
+      "updates": 15640,
+      "sequential": true,
+      "all_metrics_finite": true,
+      "maximum_rho": 3.9321779886047263,
+      "cap_active_updates": 0.0,
+      "minimum_effective_lambda": 1e-07,
+      "maximum_effective_lambda": 1e-07
+    }
+  }
+]

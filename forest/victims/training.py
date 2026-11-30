@@ -6,6 +6,7 @@ import torch
 import datetime
 from .utils import print_and_save_stats, pgd_step
 from .defenses import paired_defense_loss
+from .bounded_sgd import BoundedSGD
 
 from ..consts import NON_BLOCKING, BENCHMARK, DEBUG_TRAINING
 torch.backends.cudnn.benchmark = BENCHMARK
@@ -13,12 +14,17 @@ torch.backends.cudnn.benchmark = BENCHMARK
 
 def get_optimizers(model, args, defs):
     """Construct optimizer as given in defs."""
+    update_cap = getattr(args, 'optimizer_update_cap', None)
+    if update_cap is not None and defs.optimizer not in ('SGD', 'SGD-basic'):
+        raise ValueError('Complete-update control is defined only for SGD in this experiment.')
+    sgd = torch.optim.SGD if update_cap is None else BoundedSGD
+    extra = {} if update_cap is None else dict(max_update_norm=update_cap)
     if defs.optimizer == 'SGD':
-        optimizer = torch.optim.SGD(model.parameters(), lr=defs.lr, momentum=0.9,
-                                    weight_decay=defs.weight_decay, nesterov=True)
+        optimizer = sgd(model.parameters(), lr=defs.lr, momentum=0.9,
+                        weight_decay=defs.weight_decay, nesterov=True, **extra)
     elif defs.optimizer == 'SGD-basic':
-        optimizer = torch.optim.SGD(model.parameters(), lr=defs.lr, momentum=0.0,
-                                    weight_decay=defs.weight_decay, nesterov=False)
+        optimizer = sgd(model.parameters(), lr=defs.lr, momentum=0.0,
+                        weight_decay=defs.weight_decay, nesterov=False, **extra)
     elif defs.optimizer == 'AdamW':
         optimizer = torch.optim.AdamW(model.parameters(), lr=defs.lr, weight_decay=defs.weight_decay)
 

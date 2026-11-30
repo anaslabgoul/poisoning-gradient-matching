@@ -1,0 +1,88 @@
+{
+  "name": "Last-layer consistency x added weight ridge: one matched bird target/seed",
+  "trial_count": 1,
+  "dataset": "CIFAR10",
+  "model": "ResNet18",
+  "train_images": 50000,
+  "test_images": 10000,
+  "epochs": 40,
+  "batch_size": 128,
+  "case_keys": [
+    3800000000
+  ],
+  "victim_seeds": [
+    18001
+  ],
+  "surrogate_seed": 314159,
+  "lambdas": [
+    0.001,
+    0.0001,
+    1e-05,
+    1e-06,
+    1e-07,
+    1e-08,
+    1e-09,
+    1e-10
+  ],
+  "victim_models": 19,
+  "new_victim_trainings": 18,
+  "reused_undefended_models": 1,
+  "additional_clean_surrogates": 0,
+  "baseline_directory": "~/poisoning-gradient-bilevel-overnight/artifacts/bilevel-overnight",
+  "frozen_files": {
+    "manifest.json": "b4c23d41b306a924aaccb8abce47a19818577b01a64845a1773a174f5320b849",
+    "runs/trial-0-standard.json": "41e7d159b112a70076b4d5a68c18409dd5f9c9922a69ec1aebb1448a33283bea",
+    "models/trial-0-standard.pt": "b26a678ade77d607fe4e5f7304e83fb10d2bb6b8ef2a215f53e28a2e0c7d3572",
+    "poisons/3800000000.pt": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487"
+  },
+  "attack": {
+    "recipe": "gradient-matching",
+    "threat_model": "Reuse the exact saved single-class clean-label targeted poison; no new brewing",
+    "budget": 0.01,
+    "epsilon_pixel_units": 16.0,
+    "iterations": 250,
+    "restarts": 8,
+    "poison_batch": 128,
+    "loss": "similarity"
+  },
+  "defense": {
+    "radius_pixel_units": 16.0,
+    "inner_steps": 3,
+    "inner_step_pixel_units": 10.666666666666666,
+    "gradient_chunk_size": 8,
+    "regularizer_samples_per_batch": 8,
+    "precision": "FP32 inputs, parameters, CE and penalties; TF32 enabled, as in the saved baseline",
+    "norm": "Mean per-example squared Frobenius difference of final Linear classifier WEIGHT gradients only; exclude classifier bias and all other gradient coordinates. Eight uniformly sampled images per 128-image CE batch. No feature detach, no freezing, no parameter-count normalization.",
+    "inner": "Feasible random pixel start, three projected sign-ascent steps, retain best per-example point; hold model and normalization statistics fixed",
+    "outer": "CE on all 128 images plus fixed lambda times the mean sampled-image last-weight gradient penalty. Detach selected perturbations, differentiate both gradient branches through the entire network including the feature extractor.",
+    "batchnorm": "CE updates BN buffers once. Both penalty branches and all ascent iterations use fixed BN running statistics and disabled dropout; affine parameters remain differentiable.",
+    "gradient_scope": "last-weight"
+  },
+  "optimizer": {
+    "learning_rate": 0.1,
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "clipping": false,
+    "warmup": false,
+    "adaptive_lambda": false,
+    "update_rescaling": false
+  },
+  "early_stability_batches": 32,
+  "selection": "User-requested overnight ridge extension on another machine. Same frozen bird target 7171, seed 18001 and poison. Eight lambda values crossed with two predeclared ridge strengths; two ridge-only controls and the cached no-defense baseline.",
+  "evaluation": "CE + lambda * last-layer-weight gradient-consistency penalty + alpha/2 * sum of Conv/Linear weight squares. Original optimizer weight decay 5e-4 remains. Bias and BN affine weights are excluded from the added ridge. Retain the same benchmark and inner maximization.",
+  "inference": "One target/seed development grid. Report all 19 rows: accuracy excluding target, full test accuracy, true/false label probabilities, exact intended-label outcome, numerical failures, time and diagnostics. Ridge limits weight growth but does not guarantee finite optimization.",
+  "uncertainty": "One target and seed cannot establish a population attack-success rate. Numerical failure has no valid final accuracy/probabilities and is not protection.",
+  "failure_policy": "Continue through every requested condition; explicit numerical failures have null final metrics. No clipping, adaptive lambda, new target, poison or surrogate. Server-side tmux controller, one exclusive scheduler allocation at a time on the separate selected machine, exact checkpoint continuation until all 18 new conditions are attempted.",
+  "fixed_target_id": 7171,
+  "ridge_only_controls": 2,
+  "ridge": {
+    "coefficients": [
+      0.001,
+      0.01
+    ],
+    "scope": "Conv and Linear weights only",
+    "definition": "alpha/2 * sum of squared weights",
+    "additional_to_optimizer_weight_decay": 0.0005
+  }
+}

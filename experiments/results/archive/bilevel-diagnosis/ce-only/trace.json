@@ -1,0 +1,7377 @@
+{
+  "variant": "ce-only",
+  "lambda_weight": 0.0,
+  "learning_rate": 0.1,
+  "inner_steps": 3,
+  "altered_bn": false,
+  "original_execution_commit": "806d1d1d48929e9fe73fbb73a81fdd9b08ca8c74",
+  "source_poison_sha256": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487",
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "torch": "2.8.0+cu128",
+  "cudnn_benchmark": false,
+  "description": "Diagnostic prefix only; no attack-success or generalization conclusions.",
+  "steps": [
+    {
+      "step": 1,
+      "batch_rows": [
+        24506,
+        25867,
+        3090,
+        26660,
+        39378,
+        30335,
+        33770,
+        4575,
+        47346,
+        1528,
+        7504,
+        45666,
+        11671,
+        28736,
+        30381,
+        1781,
+        7312,
+        11082,
+        14823,
+        8479,
+        49420,
+        37990,
+        34549,
+        29130,
+        6765,
+        30954,
+        10379,
+        13356,
+        29830,
+        29733,
+        10831,
+        43503,
+        8056,
+        10260,
+        36563,
+        40851,
+        46042,
+        5778,
+        32738,
+        14378,
+        49072,
+        10312,
+        41326,
+        6352,
+        36129,
+        28941,
+        28408,
+        10207,
+        15928,
+        45552,
+        29214,
+        8746,
+        45834,
+        45877,
+        37258,
+        14675,
+        7190,
+        39434,
+        28543,
+        261,
+        3332,
+        46801,
+        5333,
+        32275,
+        7647,
+        22091,
+        39185,
+        48604,
+        1006,
+        41295,
+        31342,
+        20824,
+        29958,
+        33502,
+        12764,
+        386,
+        1674,
+        34199,
+        10324,
+        48010,
+        13446,
+        33072,
+        48433,
+        18744,
+        47143,
+        30105,
+        8573,
+        45349,
+        49295,
+        48157,
+        44750,
+        42848,
+        3364,
+        17492,
+        33653,
+        45350,
+        7731,
+        3240,
+        9395,
+        1773,
+        20001,
+        43280,
+        12511,
+        5038,
+        25004,
+        35671,
+        34216,
+        12060,
+        43485,
+        31351,
+        15162,
+        14878,
+        29946,
+        38389,
+        41662,
+        13342,
+        37843,
+        320,
+        29035,
+        40336,
+        20565,
+        46727,
+        2137,
+        27950,
+        40667,
+        20720,
+        17864,
+        31910
+      ],
+      "poisoned_rows": 2,
+      "before_parameters": {
+        "norm": 111.76654966484546,
+        "absmax": 1.0,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 1.0,
+        "maximum_running_variance": 1.0,
+        "maximum_running_mean_abs": 0.0,
+        "finite": true,
+        "max_affine_abs": 1.0
+      },
+      "classification": 2.526271343231201,
+      "logits": {
+        "finite": true,
+        "absmax": 2.1692230701446533,
+        "minimum": -1.2229417562484741,
+        "maximum": 2.1692230701446533
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 1.7200292348861694,
+          "minimum": -1.7200292348861694,
+          "maximum": 1.600131630897522
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 8.37943172454834,
+          "minimum": -8.37943172454834,
+          "maximum": 7.338820934295654
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 7.584319114685059,
+          "minimum": -7.584319114685059,
+          "maximum": 7.103402614593506
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 8.309484481811523,
+          "minimum": -8.309484481811523,
+          "maximum": 7.8213114738464355
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 10.194039344787598,
+          "minimum": -10.194039344787598,
+          "maximum": 8.343292236328125
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 8.863359451293945,
+          "minimum": -8.863359451293945,
+          "maximum": 8.544663429260254
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 13.40027141571045,
+          "minimum": -11.762370109558105,
+          "maximum": 13.40027141571045
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 9.183497428894043,
+          "minimum": -8.90914249420166,
+          "maximum": 9.183497428894043
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 10.662635803222656,
+          "minimum": -10.662635803222656,
+          "maximum": 9.047469139099121
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 11.769609451293945,
+          "minimum": -11.769609451293945,
+          "maximum": 10.931351661682129
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 12.515555381774902,
+          "minimum": -12.515555381774902,
+          "maximum": 11.970315933227539
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 11.355213165283203,
+          "minimum": -8.221511840820312,
+          "maximum": 11.355213165283203
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 9.132887840270996,
+          "minimum": -9.132887840270996,
+          "maximum": 8.827925682067871
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 10.301822662353516,
+          "minimum": -9.160714149475098,
+          "maximum": 10.301822662353516
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 13.385199546813965,
+          "minimum": -13.385199546813965,
+          "maximum": 12.146973609924316
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 10.150191307067871,
+          "minimum": -9.299723625183105,
+          "maximum": 10.150191307067871
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 12.959451675415039,
+          "minimum": -12.959451675415039,
+          "maximum": 10.42146110534668
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 8.628375053405762,
+          "minimum": -8.628375053405762,
+          "maximum": 8.329819679260254
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 9.91624641418457,
+          "minimum": -9.91624641418457,
+          "maximum": 9.038785934448242
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 8.887460708618164,
+          "minimum": -8.887460708618164,
+          "maximum": 8.551507949829102
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 11.772865295410156,
+          "minimum": -11.279550552368164,
+          "maximum": 11.772865295410156
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 10.71975040435791,
+          "minimum": -9.189382553100586,
+          "maximum": 10.71975040435791
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 7.788303375244141,
+          "minimum": -7.025490760803223,
+          "maximum": 7.788303375244141
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 8.229068756103516,
+          "minimum": -7.925482273101807,
+          "maximum": 8.229068756103516
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 14.192574501037598,
+          "minimum": -14.192574501037598,
+          "maximum": 10.549704551696777
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 9.247119903564453,
+          "minimum": -9.247119903564453,
+          "maximum": 8.619812965393066
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 11.385208129882812,
+          "minimum": -11.29808521270752,
+          "maximum": 11.385208129882812
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 8.239205360412598,
+          "minimum": -7.848055362701416,
+          "maximum": 8.239205360412598
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 7.333306312561035,
+          "minimum": -7.201957702636719,
+          "maximum": 7.333306312561035
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 7.752152442932129,
+          "minimum": -7.46140193939209,
+          "maximum": 7.752152442932129
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 9.927413940429688,
+          "minimum": -9.362606048583984,
+          "maximum": 9.927413940429688
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 7.8671650886535645,
+          "minimum": -7.8671650886535645,
+          "maximum": 6.933828353881836
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 8.788179397583008,
+          "minimum": -6.733986854553223,
+          "maximum": 8.788179397583008
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 8.61463451385498,
+          "minimum": -6.941086769104004,
+          "maximum": 8.61463451385498
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 10.879640579223633,
+          "minimum": -10.785948753356934,
+          "maximum": 10.879640579223633
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 7.894133567810059,
+          "minimum": -7.894133567810059,
+          "maximum": 7.0064897537231445
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 13.227219581604004,
+          "minimum": -8.492037773132324,
+          "maximum": 13.227219581604004
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 10.262287139892578,
+          "minimum": -7.472909450531006,
+          "maximum": 10.262287139892578
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 6.520105361938477,
+          "minimum": -6.520105361938477,
+          "maximum": 6.492612838745117
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 7.95146369934082,
+          "minimum": -7.249101161956787,
+          "maximum": 7.95146369934082
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 2.1692230701446533,
+          "minimum": -1.2229417562484741,
+          "maximum": 2.1692230701446533
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.9006875157356262,
+        "maximum_running_variance": 1.237281084060669,
+        "maximum_running_mean_abs": 0.3035312592983246,
+        "finite": true,
+        "max_affine_abs": 1.0
+      },
+      "ce_gradient_norm": 5.938095862064544,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 5.938095862064544,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 1.1282996289060978,
+      "update_to_parameter_ratio": 0.010095145929524816,
+      "after_parameters": {
+        "norm": 111.76041090344113,
+        "absmax": 1.0033273696899414,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.9006875157356262,
+        "maximum_running_variance": 1.237281084060669,
+        "maximum_running_mean_abs": 0.3035312592983246,
+        "finite": true,
+        "max_affine_abs": 1.0033273696899414
+      }
+    },
+    {
+      "step": 2,
+      "batch_rows": [
+        41711,
+        36134,
+        10239,
+        37905,
+        34504,
+        40493,
+        14114,
+        21892,
+        49952,
+        6162,
+        24301,
+        9227,
+        8362,
+        14805,
+        20412,
+        26976,
+        39632,
+        15698,
+        10475,
+        403,
+        23673,
+        13497,
+        44726,
+        1017,
+        5895,
+        19798,
+        44765,
+        13189,
+        40060,
+        6311,
+        47027,
+        24687,
+        48492,
+        15073,
+        19493,
+        21911,
+        37743,
+        33546,
+        38845,
+        3187,
+        28469,
+        22049,
+        34055,
+        46696,
+        33669,
+        16135,
+        34775,
+        39685,
+        41971,
+        18163,
+        44901,
+        34749,
+        39163,
+        25492,
+        19404,
+        34479,
+        40566,
+        47596,
+        34214,
+        29115,
+        40176,
+        49375,
+        43433,
+        16855,
+        3505,
+        28440,
+        31590,
+        8653,
+        45082,
+        38524,
+        37454,
+        21795,
+        20171,
+        4066,
+        40826,
+        6010,
+        1433,
+        48865,
+        31372,
+        2586,
+        993,
+        44781,
+        37323,
+        4825,
+        14353,
+        33286,
+        41480,
+        45433,
+        14381,
+        4325,
+        4810,
+        25646,
+        3035,
+        5306,
+        39809,
+        48811,
+        33881,
+        44854,
+        15497,
+        30643,
+        21477,
+        4586,
+        1408,
+        33716,
+        13650,
+        46024,
+        6796,
+        16697,
+        22472,
+        41747,
+        7544,
+        38595,
+        24928,
+        13672,
+        31206,
+        24030,
+        42229,
+        37756,
+        10959,
+        20727,
+        2317,
+        48465,
+        49722,
+        31158,
+        5948,
+        31418,
+        47762,
+        47097
+      ],
+      "poisoned_rows": 1,
+      "before_parameters": {
+        "norm": 111.76041090344113,
+        "absmax": 1.0033273696899414,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.9006875157356262,
+        "maximum_running_variance": 1.237281084060669,
+        "maximum_running_mean_abs": 0.3035312592983246,
+        "finite": true,
+        "max_affine_abs": 1.0033273696899414
+      },
+      "classification": 5.419769287109375,
+      "logits": {
+        "finite": true,
+        "absmax": 28.54407501220703,
+        "minimum": -28.54407501220703,
+        "maximum": 16.367645263671875
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 1.7650864124298096,
+          "minimum": -1.7650864124298096,
+          "maximum": 1.617148756980896
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 8.448955535888672,
+          "minimum": -7.353918075561523,
+          "maximum": 8.448955535888672
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 9.549015045166016,
+          "minimum": -9.549015045166016,
+          "maximum": 7.159221649169922
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 9.359272003173828,
+          "minimum": -9.359272003173828,
+          "maximum": 7.729547500610352
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 9.80549430847168,
+          "minimum": -9.80549430847168,
+          "maximum": 8.44469928741455
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 9.288021087646484,
+          "minimum": -8.418766021728516,
+          "maximum": 9.288021087646484
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 13.863531112670898,
+          "minimum": -11.73206615447998,
+          "maximum": 13.863531112670898
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 9.258047103881836,
+          "minimum": -9.258047103881836,
+          "maximum": 8.41860580444336
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 8.327581405639648,
+          "minimum": -8.327581405639648,
+          "maximum": 7.911766529083252
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 10.175957679748535,
+          "minimum": -8.327800750732422,
+          "maximum": 10.175957679748535
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 11.04060173034668,
+          "minimum": -11.04060173034668,
+          "maximum": 9.90733814239502
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 8.602436065673828,
+          "minimum": -8.602436065673828,
+          "maximum": 7.95978307723999
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 9.127467155456543,
+          "minimum": -9.127467155456543,
+          "maximum": 8.47719955444336
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 10.302955627441406,
+          "minimum": -9.254420280456543,
+          "maximum": 10.302955627441406
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 12.157254219055176,
+          "minimum": -11.87227725982666,
+          "maximum": 12.157254219055176
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 9.190552711486816,
+          "minimum": -9.190552711486816,
+          "maximum": 9.137044906616211
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 13.977709770202637,
+          "minimum": -12.728094100952148,
+          "maximum": 13.977709770202637
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 9.427952766418457,
+          "minimum": -9.427952766418457,
+          "maximum": 8.906937599182129
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 12.866584777832031,
+          "minimum": -12.866584777832031,
+          "maximum": 12.127887725830078
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 11.89438533782959,
+          "minimum": -11.89438533782959,
+          "maximum": 10.4525728225708
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 12.77039909362793,
+          "minimum": -12.609850883483887,
+          "maximum": 12.77039909362793
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 12.29788589477539,
+          "minimum": -8.232270240783691,
+          "maximum": 12.29788589477539
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 10.460945129394531,
+          "minimum": -8.970309257507324,
+          "maximum": 10.460945129394531
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 11.118875503540039,
+          "minimum": -9.414119720458984,
+          "maximum": 11.118875503540039
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 15.122212409973145,
+          "minimum": -15.122212409973145,
+          "maximum": 12.851948738098145
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 10.040053367614746,
+          "minimum": -9.975255966186523,
+          "maximum": 10.040053367614746
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 14.595742225646973,
+          "minimum": -14.595742225646973,
+          "maximum": 14.061759948730469
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 9.882933616638184,
+          "minimum": -9.882933616638184,
+          "maximum": 9.8153715133667
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 8.87337875366211,
+          "minimum": -8.698116302490234,
+          "maximum": 8.87337875366211
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 9.522388458251953,
+          "minimum": -9.522388458251953,
+          "maximum": 9.107024192810059
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 15.752952575683594,
+          "minimum": -11.576823234558105,
+          "maximum": 15.752952575683594
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 10.188764572143555,
+          "minimum": -10.188764572143555,
+          "maximum": 9.087869644165039
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 9.898582458496094,
+          "minimum": -8.191143989562988,
+          "maximum": 9.898582458496094
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 10.975741386413574,
+          "minimum": -9.695690155029297,
+          "maximum": 10.975741386413574
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 13.42349910736084,
+          "minimum": -13.42349910736084,
+          "maximum": 10.954354286193848
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 9.953511238098145,
+          "minimum": -9.953511238098145,
+          "maximum": 8.83513069152832
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 12.26839828491211,
+          "minimum": -12.26839828491211,
+          "maximum": 9.623716354370117
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 9.0524320602417,
+          "minimum": -9.0524320602417,
+          "maximum": 8.148698806762695
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 8.961992263793945,
+          "minimum": -8.961992263793945,
+          "maximum": 8.837479591369629
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 9.57662582397461,
+          "minimum": -9.5551176071167,
+          "maximum": 9.57662582397461
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 28.54407501220703,
+          "minimum": -28.54407501220703,
+          "maximum": 16.367645263671875
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.8131041526794434,
+        "maximum_running_variance": 1.6265430450439453,
+        "maximum_running_mean_abs": 0.5754789710044861,
+        "finite": true,
+        "max_affine_abs": 1.0033273696899414
+      },
+      "ce_gradient_norm": 13.323620914405376,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 13.323620914405376,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 2.4098979214432146,
+      "update_to_parameter_ratio": 0.021563073202417987,
+      "after_parameters": {
+        "norm": 111.75976084379884,
+        "absmax": 1.0136300325393677,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.8131041526794434,
+        "maximum_running_variance": 1.6265430450439453,
+        "maximum_running_mean_abs": 0.5754789710044861,
+        "finite": true,
+        "max_affine_abs": 1.0136300325393677
+      }
+    },
+    {
+      "step": 3,
+      "batch_rows": [
+        37222,
+        36784,
+        9418,
+        1562,
+        26435,
+        12027,
+        48423,
+        42697,
+        44869,
+        39076,
+        9827,
+        3005,
+        25009,
+        30582,
+        43734,
+        29828,
+        22139,
+        2336,
+        39556,
+        7938,
+        35393,
+        47619,
+        33709,
+        25267,
+        37881,
+        48903,
+        9119,
+        37328,
+        10106,
+        11362,
+        7420,
+        35383,
+        27166,
+        13967,
+        19748,
+        7843,
+        32786,
+        20120,
+        47672,
+        28362,
+        1652,
+        37963,
+        12,
+        38585,
+        9029,
+        41089,
+        44303,
+        30859,
+        6135,
+        28897,
+        36937,
+        39782,
+        2561,
+        37994,
+        35274,
+        4614,
+        47394,
+        43633,
+        18994,
+        35879,
+        42487,
+        14685,
+        35278,
+        32977,
+        13377,
+        6468,
+        34132,
+        46043,
+        16925,
+        38674,
+        12486,
+        42179,
+        11138,
+        12781,
+        48335,
+        19930,
+        20679,
+        361,
+        49009,
+        27923,
+        17720,
+        2487,
+        42008,
+        9555,
+        27683,
+        23816,
+        12973,
+        1557,
+        29239,
+        18533,
+        38833,
+        8724,
+        15095,
+        39229,
+        42990,
+        26746,
+        29848,
+        42925,
+        11542,
+        20864,
+        28147,
+        35736,
+        18556,
+        46162,
+        13247,
+        5666,
+        911,
+        44990,
+        42356,
+        49801,
+        37725,
+        4693,
+        22355,
+        47041,
+        6123,
+        46421,
+        2222,
+        33174,
+        23495,
+        46044,
+        44711,
+        28673,
+        16636,
+        426,
+        3058,
+        47556,
+        19263,
+        47376
+      ],
+      "poisoned_rows": 0,
+      "before_parameters": {
+        "norm": 111.75976084379884,
+        "absmax": 1.0136300325393677,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.8131041526794434,
+        "maximum_running_variance": 1.6265430450439453,
+        "maximum_running_mean_abs": 0.5754789710044861,
+        "finite": true,
+        "max_affine_abs": 1.0136300325393677
+      },
+      "classification": 9.020746231079102,
+      "logits": {
+        "finite": true,
+        "absmax": 140.9256591796875,
+        "minimum": -140.9256591796875,
+        "maximum": 74.83116149902344
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 2.2887423038482666,
+          "minimum": -2.2887423038482666,
+          "maximum": 2.0906014442443848
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 6.9799699783325195,
+          "minimum": -6.729663372039795,
+          "maximum": 6.9799699783325195
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 8.272347450256348,
+          "minimum": -7.095284461975098,
+          "maximum": 8.272347450256348
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 8.395744323730469,
+          "minimum": -8.395744323730469,
+          "maximum": 7.913283824920654
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 9.727537155151367,
+          "minimum": -9.727537155151367,
+          "maximum": 8.8808012008667
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 8.999465942382812,
+          "minimum": -8.999465942382812,
+          "maximum": 8.712772369384766
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 15.62700080871582,
+          "minimum": -12.642011642456055,
+          "maximum": 15.62700080871582
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 10.969502449035645,
+          "minimum": -8.427881240844727,
+          "maximum": 10.969502449035645
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 13.987871170043945,
+          "minimum": -11.054750442504883,
+          "maximum": 13.987871170043945
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 10.64425277709961,
+          "minimum": -10.124309539794922,
+          "maximum": 10.64425277709961
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 18.905921936035156,
+          "minimum": -13.08596420288086,
+          "maximum": 18.905921936035156
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 10.98944091796875,
+          "minimum": -10.234020233154297,
+          "maximum": 10.98944091796875
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 18.097244262695312,
+          "minimum": -13.703482627868652,
+          "maximum": 18.097244262695312
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 13.391791343688965,
+          "minimum": -11.690115928649902,
+          "maximum": 13.391791343688965
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 20.942626953125,
+          "minimum": -20.942626953125,
+          "maximum": 15.908286094665527
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 9.879984855651855,
+          "minimum": -9.876459121704102,
+          "maximum": 9.879984855651855
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 26.505022048950195,
+          "minimum": -19.754077911376953,
+          "maximum": 26.505022048950195
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 12.915865898132324,
+          "minimum": -12.312928199768066,
+          "maximum": 12.915865898132324
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 21.44075584411621,
+          "minimum": -18.539203643798828,
+          "maximum": 21.44075584411621
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 14.411030769348145,
+          "minimum": -14.411030769348145,
+          "maximum": 14.363343238830566
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 32.24750518798828,
+          "minimum": -30.586505889892578,
+          "maximum": 32.24750518798828
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 14.185951232910156,
+          "minimum": -12.84703540802002,
+          "maximum": 14.185951232910156
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 20.519601821899414,
+          "minimum": -16.38005828857422,
+          "maximum": 20.519601821899414
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 16.226240158081055,
+          "minimum": -16.226240158081055,
+          "maximum": 15.3265962600708
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 26.634578704833984,
+          "minimum": -25.718250274658203,
+          "maximum": 26.634578704833984
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 14.679559707641602,
+          "minimum": -14.679559707641602,
+          "maximum": 13.094209671020508
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 37.853485107421875,
+          "minimum": -32.522605895996094,
+          "maximum": 37.853485107421875
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 18.326868057250977,
+          "minimum": -15.179292678833008,
+          "maximum": 18.326868057250977
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 23.359455108642578,
+          "minimum": -18.113658905029297,
+          "maximum": 23.359455108642578
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 18.51047134399414,
+          "minimum": -15.413430213928223,
+          "maximum": 18.51047134399414
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 41.12431335449219,
+          "minimum": -37.5336799621582,
+          "maximum": 41.12431335449219
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 17.060842514038086,
+          "minimum": -17.060842514038086,
+          "maximum": 15.86277961730957
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 22.903627395629883,
+          "minimum": -20.054584503173828,
+          "maximum": 22.903627395629883
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 18.567129135131836,
+          "minimum": -17.201072692871094,
+          "maximum": 18.567129135131836
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 31.061952590942383,
+          "minimum": -31.061952590942383,
+          "maximum": 29.560367584228516
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 16.84851837158203,
+          "minimum": -16.13450813293457,
+          "maximum": 16.84851837158203
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 30.29142951965332,
+          "minimum": -29.575157165527344,
+          "maximum": 30.29142951965332
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 20.382835388183594,
+          "minimum": -16.44635772705078,
+          "maximum": 20.382835388183594
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 26.49129867553711,
+          "minimum": -18.5009765625,
+          "maximum": 26.49129867553711
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 18.374780654907227,
+          "minimum": -18.374780654907227,
+          "maximum": 18.224184036254883
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 140.9256591796875,
+          "minimum": -140.9256591796875,
+          "maximum": 74.83116149902344
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.7357612252235413,
+        "maximum_running_variance": 2.0908329486846924,
+        "maximum_running_mean_abs": 0.7771176695823669,
+        "finite": true,
+        "max_affine_abs": 1.0136300325393677
+      },
+      "ce_gradient_norm": 12.57270016894869,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 12.57270016894869,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 2.4008614842109695,
+      "update_to_parameter_ratio": 0.021482342715161463,
+      "after_parameters": {
+        "norm": 111.7574204238099,
+        "absmax": 1.0306540727615356,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.7357612252235413,
+        "maximum_running_variance": 2.0908329486846924,
+        "maximum_running_mean_abs": 0.7771176695823669,
+        "finite": true,
+        "max_affine_abs": 1.0306540727615356
+      }
+    },
+    {
+      "step": 4,
+      "batch_rows": [
+        19353,
+        11327,
+        48790,
+        17076,
+        18337,
+        21286,
+        37508,
+        28895,
+        23666,
+        1368,
+        4944,
+        11853,
+        46246,
+        29229,
+        33364,
+        904,
+        5110,
+        35333,
+        47091,
+        40489,
+        29230,
+        38726,
+        17531,
+        39153,
+        7630,
+        11925,
+        366,
+        31195,
+        14884,
+        4117,
+        41345,
+        10042,
+        21565,
+        8465,
+        48917,
+        7802,
+        46404,
+        28462,
+        3205,
+        33321,
+        5255,
+        23832,
+        15126,
+        46225,
+        48373,
+        1725,
+        49877,
+        22018,
+        38439,
+        41713,
+        5201,
+        29286,
+        871,
+        23712,
+        45389,
+        27359,
+        40071,
+        38127,
+        35215,
+        15469,
+        14732,
+        19296,
+        48610,
+        1486,
+        16553,
+        24003,
+        32790,
+        13462,
+        28911,
+        8270,
+        10166,
+        29227,
+        7527,
+        41188,
+        4301,
+        13488,
+        3793,
+        14056,
+        43148,
+        10730,
+        13282,
+        47522,
+        42012,
+        30162,
+        45526,
+        17919,
+        49860,
+        20085,
+        16822,
+        46564,
+        26621,
+        21144,
+        6997,
+        40660,
+        10654,
+        5001,
+        38042,
+        13486,
+        2132,
+        12821,
+        27338,
+        12916,
+        48546,
+        23085,
+        18461,
+        39984,
+        11862,
+        36565,
+        7296,
+        22364,
+        15828,
+        16557,
+        31918,
+        48709,
+        30192,
+        12314,
+        34453,
+        43199,
+        46570,
+        3158,
+        42982,
+        18909,
+        19365,
+        44931,
+        31366,
+        25317,
+        24749,
+        39258
+      ],
+      "poisoned_rows": 1,
+      "before_parameters": {
+        "norm": 111.7574204238099,
+        "absmax": 1.0306540727615356,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.7357612252235413,
+        "maximum_running_variance": 2.0908329486846924,
+        "maximum_running_mean_abs": 0.7771176695823669,
+        "finite": true,
+        "max_affine_abs": 1.0306540727615356
+      },
+      "classification": 12.583955764770508,
+      "logits": {
+        "finite": true,
+        "absmax": 157.52764892578125,
+        "minimum": -157.52764892578125,
+        "maximum": 64.00475311279297
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 3.673762083053589,
+          "minimum": -3.43558669090271,
+          "maximum": 3.673762083053589
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 6.718912124633789,
+          "minimum": -6.718912124633789,
+          "maximum": 6.157516956329346
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 8.780899047851562,
+          "minimum": -8.456304550170898,
+          "maximum": 8.780899047851562
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 7.231517314910889,
+          "minimum": -5.659374237060547,
+          "maximum": 7.231517314910889
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 8.711688041687012,
+          "minimum": -8.111676216125488,
+          "maximum": 8.711688041687012
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 7.44031286239624,
+          "minimum": -7.44031286239624,
+          "maximum": 7.188063144683838
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 15.256255149841309,
+          "minimum": -13.478555679321289,
+          "maximum": 15.256255149841309
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 7.213674545288086,
+          "minimum": -6.406859397888184,
+          "maximum": 7.213674545288086
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 12.007307052612305,
+          "minimum": -8.940595626831055,
+          "maximum": 12.007307052612305
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 9.322811126708984,
+          "minimum": -7.017092227935791,
+          "maximum": 9.322811126708984
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 22.502531051635742,
+          "minimum": -13.65341567993164,
+          "maximum": 22.502531051635742
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 10.699549674987793,
+          "minimum": -7.9449357986450195,
+          "maximum": 10.699549674987793
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 19.970008850097656,
+          "minimum": -12.619088172912598,
+          "maximum": 19.970008850097656
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 9.856599807739258,
+          "minimum": -9.850040435791016,
+          "maximum": 9.856599807739258
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 20.22772789001465,
+          "minimum": -20.22772789001465,
+          "maximum": 14.914353370666504
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 9.027865409851074,
+          "minimum": -8.633659362792969,
+          "maximum": 9.027865409851074
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 34.048439025878906,
+          "minimum": -24.352466583251953,
+          "maximum": 34.048439025878906
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 10.933157920837402,
+          "minimum": -10.240217208862305,
+          "maximum": 10.933157920837402
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 19.805870056152344,
+          "minimum": -17.433719635009766,
+          "maximum": 19.805870056152344
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 12.872225761413574,
+          "minimum": -12.872225761413574,
+          "maximum": 11.337315559387207
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 34.7156982421875,
+          "minimum": -31.599069595336914,
+          "maximum": 34.7156982421875
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 11.913748741149902,
+          "minimum": -11.752388954162598,
+          "maximum": 11.913748741149902
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 22.976486206054688,
+          "minimum": -16.607553482055664,
+          "maximum": 22.976486206054688
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 12.986170768737793,
+          "minimum": -12.13403034210205,
+          "maximum": 12.986170768737793
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 36.00788879394531,
+          "minimum": -36.00788879394531,
+          "maximum": 32.14191818237305
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 12.47124195098877,
+          "minimum": -12.47124195098877,
+          "maximum": 11.887154579162598
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 34.96355438232422,
+          "minimum": -31.338708877563477,
+          "maximum": 34.96355438232422
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 12.007243156433105,
+          "minimum": -11.808451652526855,
+          "maximum": 12.007243156433105
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 22.406644821166992,
+          "minimum": -17.815549850463867,
+          "maximum": 22.406644821166992
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 15.573735237121582,
+          "minimum": -12.973434448242188,
+          "maximum": 15.573735237121582
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 43.05392837524414,
+          "minimum": -36.17123031616211,
+          "maximum": 43.05392837524414
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 12.517383575439453,
+          "minimum": -11.352961540222168,
+          "maximum": 12.517383575439453
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 25.796398162841797,
+          "minimum": -19.95333480834961,
+          "maximum": 25.796398162841797
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 12.313498497009277,
+          "minimum": -12.313498497009277,
+          "maximum": 11.851377487182617
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 42.8939323425293,
+          "minimum": -42.8939323425293,
+          "maximum": 38.78235626220703
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 13.578852653503418,
+          "minimum": -13.163057327270508,
+          "maximum": 13.578852653503418
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 27.658428192138672,
+          "minimum": -26.77644920349121,
+          "maximum": 27.658428192138672
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 13.776599884033203,
+          "minimum": -13.180939674377441,
+          "maximum": 13.776599884033203
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 22.071449279785156,
+          "minimum": -20.87645721435547,
+          "maximum": 22.071449279785156
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 15.873226165771484,
+          "minimum": -13.854053497314453,
+          "maximum": 15.873226165771484
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 157.52764892578125,
+          "minimum": -157.52764892578125,
+          "maximum": 64.00475311279297
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.6645871996879578,
+        "maximum_running_variance": 4.039755821228027,
+        "maximum_running_mean_abs": 0.9497406482696533,
+        "finite": true,
+        "max_affine_abs": 1.0306540727615356
+      },
+      "ce_gradient_norm": 21.73394072683342,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 21.73394072683342,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 4.123796036567375,
+      "update_to_parameter_ratio": 0.03689952775331598,
+      "after_parameters": {
+        "norm": 111.80182801080063,
+        "absmax": 1.0487761497497559,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.6645871996879578,
+        "maximum_running_variance": 4.039755821228027,
+        "maximum_running_mean_abs": 0.9497406482696533,
+        "finite": true,
+        "max_affine_abs": 1.0487761497497559
+      }
+    },
+    {
+      "step": 5,
+      "batch_rows": [
+        27057,
+        31955,
+        39561,
+        45257,
+        9673,
+        7729,
+        24016,
+        10794,
+        30970,
+        23483,
+        16263,
+        7905,
+        45273,
+        48208,
+        31738,
+        24590,
+        26210,
+        47230,
+        15383,
+        44379,
+        34613,
+        20356,
+        48009,
+        16467,
+        7399,
+        7331,
+        24882,
+        49630,
+        2160,
+        7456,
+        34443,
+        7291,
+        3540,
+        8229,
+        18341,
+        33231,
+        706,
+        33151,
+        47523,
+        28655,
+        30037,
+        39579,
+        39211,
+        29159,
+        8413,
+        12742,
+        4856,
+        29033,
+        29495,
+        35909,
+        45775,
+        32699,
+        46457,
+        37836,
+        21307,
+        26248,
+        46884,
+        49649,
+        19074,
+        23431,
+        8843,
+        43860,
+        30119,
+        39886,
+        23096,
+        47832,
+        15682,
+        40732,
+        9332,
+        48661,
+        274,
+        20709,
+        46001,
+        18636,
+        37107,
+        21199,
+        34487,
+        15920,
+        13515,
+        29009,
+        34799,
+        36872,
+        32086,
+        46254,
+        48855,
+        40239,
+        40695,
+        28520,
+        28370,
+        31837,
+        17094,
+        42412,
+        35494,
+        28816,
+        47365,
+        43142,
+        1255,
+        43759,
+        7375,
+        42380,
+        10339,
+        30177,
+        42085,
+        32482,
+        35958,
+        34474,
+        2307,
+        16891,
+        12257,
+        41831,
+        45940,
+        27355,
+        13620,
+        4049,
+        23012,
+        31088,
+        27453,
+        41774,
+        9975,
+        20196,
+        5062,
+        1920,
+        45739,
+        9837,
+        40211,
+        35923,
+        44205,
+        38553
+      ],
+      "poisoned_rows": 2,
+      "before_parameters": {
+        "norm": 111.80182801080063,
+        "absmax": 1.0487761497497559,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.6645871996879578,
+        "maximum_running_variance": 4.039755821228027,
+        "maximum_running_mean_abs": 0.9497406482696533,
+        "finite": true,
+        "max_affine_abs": 1.0487761497497559
+      },
+      "classification": 11.187582015991211,
+      "logits": {
+        "finite": true,
+        "absmax": 49.977996826171875,
+        "minimum": -49.977996826171875,
+        "maximum": 28.112316131591797
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 5.884851932525635,
+          "minimum": -5.8345746994018555,
+          "maximum": 5.884851932525635
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 6.186065673828125,
+          "minimum": -5.712072849273682,
+          "maximum": 6.186065673828125
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 60.399818420410156,
+          "minimum": -60.399818420410156,
+          "maximum": 25.67426872253418
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 6.78648042678833,
+          "minimum": -6.151092052459717,
+          "maximum": 6.78648042678833
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 30.307754516601562,
+          "minimum": -30.307754516601562,
+          "maximum": 24.636478424072266
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 7.83522891998291,
+          "minimum": -7.606805324554443,
+          "maximum": 7.83522891998291
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 52.98603820800781,
+          "minimum": -40.086029052734375,
+          "maximum": 52.98603820800781
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 9.15201473236084,
+          "minimum": -5.94058895111084,
+          "maximum": 9.15201473236084
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 21.127227783203125,
+          "minimum": -21.127227783203125,
+          "maximum": 16.695337295532227
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 9.461995124816895,
+          "minimum": -9.461995124816895,
+          "maximum": 7.829343318939209
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 30.201862335205078,
+          "minimum": -30.201862335205078,
+          "maximum": 20.03610610961914
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 8.269639015197754,
+          "minimum": -8.078755378723145,
+          "maximum": 8.269639015197754
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 15.99916934967041,
+          "minimum": -13.150572776794434,
+          "maximum": 15.99916934967041
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 9.287047386169434,
+          "minimum": -9.287047386169434,
+          "maximum": 8.589067459106445
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 15.864959716796875,
+          "minimum": -15.035573959350586,
+          "maximum": 15.864959716796875
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 8.099935531616211,
+          "minimum": -7.985241889953613,
+          "maximum": 8.099935531616211
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 18.53122901916504,
+          "minimum": -14.170982360839844,
+          "maximum": 18.53122901916504
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 10.908618927001953,
+          "minimum": -8.485258102416992,
+          "maximum": 10.908618927001953
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 14.794163703918457,
+          "minimum": -8.490297317504883,
+          "maximum": 14.794163703918457
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 9.934167861938477,
+          "minimum": -8.180139541625977,
+          "maximum": 9.934167861938477
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 18.836666107177734,
+          "minimum": -17.59758758544922,
+          "maximum": 18.836666107177734
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 9.008255958557129,
+          "minimum": -8.971993446350098,
+          "maximum": 9.008255958557129
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 12.61860466003418,
+          "minimum": -8.63663387298584,
+          "maximum": 12.61860466003418
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 9.114469528198242,
+          "minimum": -9.114469528198242,
+          "maximum": 8.858399391174316
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 19.201828002929688,
+          "minimum": -13.554102897644043,
+          "maximum": 19.201828002929688
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 10.439641952514648,
+          "minimum": -9.546500205993652,
+          "maximum": 10.439641952514648
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 24.407217025756836,
+          "minimum": -18.342254638671875,
+          "maximum": 24.407217025756836
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 8.74930477142334,
+          "minimum": -8.601008415222168,
+          "maximum": 8.74930477142334
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 18.264352798461914,
+          "minimum": -12.8237943649292,
+          "maximum": 18.264352798461914
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 9.463366508483887,
+          "minimum": -9.42574405670166,
+          "maximum": 9.463366508483887
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 36.130069732666016,
+          "minimum": -25.854814529418945,
+          "maximum": 36.130069732666016
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 8.819833755493164,
+          "minimum": -8.780266761779785,
+          "maximum": 8.819833755493164
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 35.37972640991211,
+          "minimum": -35.37972640991211,
+          "maximum": 22.547645568847656
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 10.119258880615234,
+          "minimum": -9.960359573364258,
+          "maximum": 10.119258880615234
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 30.106931686401367,
+          "minimum": -30.106931686401367,
+          "maximum": 25.42194938659668
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 9.744749069213867,
+          "minimum": -9.744749069213867,
+          "maximum": 9.154082298278809
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 19.204259872436523,
+          "minimum": -15.546163558959961,
+          "maximum": 19.204259872436523
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 10.827493667602539,
+          "minimum": -9.891865730285645,
+          "maximum": 10.827493667602539
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 38.07352066040039,
+          "minimum": -38.07352066040039,
+          "maximum": 19.403770446777344
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 11.787273406982422,
+          "minimum": -11.787273406982422,
+          "maximum": 10.506754875183105
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 49.977996826171875,
+          "minimum": -49.977996826171875,
+          "maximum": 28.112316131591797
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.603481113910675,
+        "maximum_running_variance": 17.786954879760742,
+        "maximum_running_mean_abs": 1.1790447235107422,
+        "finite": true,
+        "max_affine_abs": 1.0487761497497559
+      },
+      "ce_gradient_norm": 13.85478890953551,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 13.85478890953551,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 3.0884145821627196,
+      "update_to_parameter_ratio": 0.02762400791751243,
+      "after_parameters": {
+        "norm": 111.86250958278666,
+        "absmax": 1.071030855178833,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.603481113910675,
+        "maximum_running_variance": 17.786954879760742,
+        "maximum_running_mean_abs": 1.1790447235107422,
+        "finite": true,
+        "max_affine_abs": 1.071030855178833
+      }
+    },
+    {
+      "step": 6,
+      "batch_rows": [
+        26094,
+        15842,
+        8480,
+        36130,
+        17578,
+        33778,
+        21985,
+        21372,
+        46800,
+        17890,
+        8337,
+        45584,
+        4367,
+        12749,
+        29166,
+        18984,
+        35075,
+        4466,
+        838,
+        33397,
+        38523,
+        292,
+        2764,
+        49498,
+        34958,
+        15881,
+        23644,
+        16351,
+        42791,
+        31258,
+        32394,
+        13508,
+        23959,
+        8073,
+        35719,
+        22242,
+        32423,
+        38166,
+        14559,
+        42915,
+        16492,
+        43217,
+        40625,
+        7294,
+        32415,
+        48753,
+        10169,
+        8255,
+        32703,
+        31716,
+        39951,
+        43474,
+        5375,
+        10317,
+        12885,
+        45535,
+        10592,
+        4923,
+        422,
+        33454,
+        35963,
+        12213,
+        22811,
+        18707,
+        2765,
+        38876,
+        12557,
+        39305,
+        26583,
+        39259,
+        13853,
+        19686,
+        3682,
+        10714,
+        43329,
+        12783,
+        33252,
+        39971,
+        20027,
+        10394,
+        7893,
+        47535,
+        44859,
+        40966,
+        12981,
+        24461,
+        41182,
+        1744,
+        13349,
+        45052,
+        10278,
+        41929,
+        11155,
+        6830,
+        46556,
+        13653,
+        8374,
+        46061,
+        47204,
+        16605,
+        13161,
+        44043,
+        19903,
+        42748,
+        39581,
+        26293,
+        10227,
+        1532,
+        16050,
+        44747,
+        46481,
+        34482,
+        9376,
+        40209,
+        44848,
+        43864,
+        29387,
+        37216,
+        17309,
+        34859,
+        34634,
+        28403,
+        40619,
+        48810,
+        24209,
+        24337,
+        26463,
+        3882
+      ],
+      "poisoned_rows": 1,
+      "before_parameters": {
+        "norm": 111.86250958278666,
+        "absmax": 1.071030855178833,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.603481113910675,
+        "maximum_running_variance": 17.786954879760742,
+        "maximum_running_mean_abs": 1.1790447235107422,
+        "finite": true,
+        "max_affine_abs": 1.071030855178833
+      },
+      "classification": 6.165637016296387,
+      "logits": {
+        "finite": true,
+        "absmax": 53.8818473815918,
+        "minimum": -53.8818473815918,
+        "maximum": 33.03645324707031
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 8.879915237426758,
+          "minimum": -8.879915237426758,
+          "maximum": 8.261265754699707
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 5.100930213928223,
+          "minimum": -5.100930213928223,
+          "maximum": 5.063867092132568
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 86.64827728271484,
+          "minimum": -86.64827728271484,
+          "maximum": 33.90082550048828
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 6.040148735046387,
+          "minimum": -5.935723304748535,
+          "maximum": 6.040148735046387
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 42.9171257019043,
+          "minimum": -42.9171257019043,
+          "maximum": 31.538005828857422
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 5.562026500701904,
+          "minimum": -5.520341396331787,
+          "maximum": 5.562026500701904
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 71.55409240722656,
+          "minimum": -49.24705123901367,
+          "maximum": 71.55409240722656
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 6.707988262176514,
+          "minimum": -5.703043460845947,
+          "maximum": 6.707988262176514
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 28.131572723388672,
+          "minimum": -28.131572723388672,
+          "maximum": 23.818721771240234
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 6.396248817443848,
+          "minimum": -6.396248817443848,
+          "maximum": 6.348559856414795
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 42.29604721069336,
+          "minimum": -42.29604721069336,
+          "maximum": 23.650575637817383
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 7.484162330627441,
+          "minimum": -6.244095325469971,
+          "maximum": 7.484162330627441
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 17.406719207763672,
+          "minimum": -17.32068634033203,
+          "maximum": 17.406719207763672
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 8.713871955871582,
+          "minimum": -8.378116607666016,
+          "maximum": 8.713871955871582
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 16.437435150146484,
+          "minimum": -14.044538497924805,
+          "maximum": 16.437435150146484
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 6.747924327850342,
+          "minimum": -6.2238240242004395,
+          "maximum": 6.747924327850342
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 30.51527976989746,
+          "minimum": -24.09981918334961,
+          "maximum": 30.51527976989746
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 9.11052131652832,
+          "minimum": -8.819278717041016,
+          "maximum": 9.11052131652832
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 30.01340103149414,
+          "minimum": -17.781944274902344,
+          "maximum": 30.01340103149414
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 12.208334922790527,
+          "minimum": -12.208334922790527,
+          "maximum": 10.694622993469238
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 43.767601013183594,
+          "minimum": -26.716659545898438,
+          "maximum": 43.767601013183594
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 10.290596961975098,
+          "minimum": -9.566967964172363,
+          "maximum": 10.290596961975098
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 29.176565170288086,
+          "minimum": -18.828432083129883,
+          "maximum": 29.176565170288086
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 10.130226135253906,
+          "minimum": -10.130226135253906,
+          "maximum": 9.588046073913574
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 31.51302146911621,
+          "minimum": -31.51302146911621,
+          "maximum": 26.52326202392578
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 9.9856538772583,
+          "minimum": -9.9856538772583,
+          "maximum": 9.58862590789795
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 53.771461486816406,
+          "minimum": -36.98966979980469,
+          "maximum": 53.771461486816406
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 11.77550983428955,
+          "minimum": -11.448954582214355,
+          "maximum": 11.77550983428955
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 33.125587463378906,
+          "minimum": -24.406978607177734,
+          "maximum": 33.125587463378906
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 12.085531234741211,
+          "minimum": -10.917304992675781,
+          "maximum": 12.085531234741211
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 68.18003845214844,
+          "minimum": -63.556217193603516,
+          "maximum": 68.18003845214844
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 11.52226448059082,
+          "minimum": -10.997550010681152,
+          "maximum": 11.52226448059082
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 70.45555114746094,
+          "minimum": -70.45555114746094,
+          "maximum": 40.53430938720703
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 12.360284805297852,
+          "minimum": -12.360284805297852,
+          "maximum": 11.90677547454834
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 53.0609245300293,
+          "minimum": -53.0609245300293,
+          "maximum": 44.102352142333984
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 12.973952293395996,
+          "minimum": -12.973952293395996,
+          "maximum": 10.858617782592773
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 27.749778747558594,
+          "minimum": -19.16511344909668,
+          "maximum": 27.749778747558594
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 14.914268493652344,
+          "minimum": -14.175647735595703,
+          "maximum": 14.914268493652344
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 66.808837890625,
+          "minimum": -66.808837890625,
+          "maximum": 26.292402267456055
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 14.12946891784668,
+          "minimum": -14.12946891784668,
+          "maximum": 13.295598030090332
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 53.8818473815918,
+          "minimum": -53.8818473815918,
+          "maximum": 33.03645324707031
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.5602201223373413,
+        "maximum_running_variance": 52.984188079833984,
+        "maximum_running_mean_abs": 1.67811918258667,
+        "finite": true,
+        "max_affine_abs": 1.071030855178833
+      },
+      "ce_gradient_norm": 6.237264869909082,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 6.237264869909082,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 2.2269377786994435,
+      "update_to_parameter_ratio": 0.019907811714624035,
+      "after_parameters": {
+        "norm": 111.94396002934562,
+        "absmax": 1.0902923345565796,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.5602201223373413,
+        "maximum_running_variance": 52.984188079833984,
+        "maximum_running_mean_abs": 1.67811918258667,
+        "finite": true,
+        "max_affine_abs": 1.0902923345565796
+      }
+    },
+    {
+      "step": 7,
+      "batch_rows": [
+        1669,
+        30738,
+        22794,
+        41905,
+        17645,
+        44564,
+        108,
+        14175,
+        41623,
+        1141,
+        43169,
+        6998,
+        17865,
+        13157,
+        11897,
+        31313,
+        25705,
+        1545,
+        225,
+        31848,
+        37751,
+        9287,
+        15366,
+        7861,
+        25523,
+        40876,
+        4239,
+        3646,
+        2352,
+        40932,
+        28616,
+        2151,
+        28226,
+        8148,
+        43658,
+        28434,
+        29881,
+        18778,
+        4765,
+        10201,
+        9542,
+        49929,
+        20870,
+        17363,
+        13448,
+        34134,
+        14992,
+        9194,
+        39444,
+        17250,
+        6146,
+        44009,
+        23899,
+        32907,
+        18496,
+        24784,
+        27439,
+        45928,
+        32335,
+        5468,
+        23118,
+        16529,
+        43509,
+        2464,
+        21008,
+        37518,
+        14339,
+        8612,
+        31906,
+        43044,
+        5053,
+        218,
+        14405,
+        47612,
+        46405,
+        17268,
+        43390,
+        14942,
+        38486,
+        2968,
+        19731,
+        47119,
+        44144,
+        4150,
+        29036,
+        14165,
+        49186,
+        39382,
+        30312,
+        4521,
+        16685,
+        8509,
+        15413,
+        17214,
+        23038,
+        33712,
+        43378,
+        13172,
+        13260,
+        6799,
+        29144,
+        2845,
+        27909,
+        19537,
+        47007,
+        19528,
+        23991,
+        40501,
+        2007,
+        12336,
+        16858,
+        25798,
+        19456,
+        24078,
+        27787,
+        16371,
+        1614,
+        40982,
+        32431,
+        34928,
+        10965,
+        38357,
+        29415,
+        17212,
+        40805,
+        19867,
+        20847,
+        43751
+      ],
+      "poisoned_rows": 0,
+      "before_parameters": {
+        "norm": 111.94396002934562,
+        "absmax": 1.0902923345565796,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.5602201223373413,
+        "maximum_running_variance": 52.984188079833984,
+        "maximum_running_mean_abs": 1.67811918258667,
+        "finite": true,
+        "max_affine_abs": 1.0902923345565796
+      },
+      "classification": 5.728517532348633,
+      "logits": {
+        "finite": true,
+        "absmax": 61.72531509399414,
+        "minimum": -61.72531509399414,
+        "maximum": 37.11325454711914
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 11.460105895996094,
+          "minimum": -11.460105895996094,
+          "maximum": 10.67117691040039
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 6.569811820983887,
+          "minimum": -6.569811820983887,
+          "maximum": 5.805468559265137
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 101.0521469116211,
+          "minimum": -101.0521469116211,
+          "maximum": 38.04505157470703
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 7.8371171951293945,
+          "minimum": -7.8371171951293945,
+          "maximum": 5.881198406219482
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 45.69790267944336,
+          "minimum": -45.69790267944336,
+          "maximum": 32.48439407348633
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 6.331181049346924,
+          "minimum": -6.251852989196777,
+          "maximum": 6.331181049346924
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 76.09102630615234,
+          "minimum": -53.325042724609375,
+          "maximum": 76.09102630615234
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 7.1653947830200195,
+          "minimum": -7.1653947830200195,
+          "maximum": 5.631027698516846
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 29.974197387695312,
+          "minimum": -29.974197387695312,
+          "maximum": 26.977556228637695
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 8.272754669189453,
+          "minimum": -5.761570453643799,
+          "maximum": 8.272754669189453
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 44.8902587890625,
+          "minimum": -44.8902587890625,
+          "maximum": 24.715444564819336
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 8.06679630279541,
+          "minimum": -6.870007514953613,
+          "maximum": 8.06679630279541
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 24.502437591552734,
+          "minimum": -17.28602409362793,
+          "maximum": 24.502437591552734
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 9.390177726745605,
+          "minimum": -8.354816436767578,
+          "maximum": 9.390177726745605
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 13.56391716003418,
+          "minimum": -12.853589057922363,
+          "maximum": 13.56391716003418
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 7.402462959289551,
+          "minimum": -7.002442836761475,
+          "maximum": 7.402462959289551
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 45.93169021606445,
+          "minimum": -34.96902084350586,
+          "maximum": 45.93169021606445
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 10.555706024169922,
+          "minimum": -9.864524841308594,
+          "maximum": 10.555706024169922
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 45.794837951660156,
+          "minimum": -26.19508171081543,
+          "maximum": 45.794837951660156
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 11.876304626464844,
+          "minimum": -11.859967231750488,
+          "maximum": 11.876304626464844
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 77.89189910888672,
+          "minimum": -47.76063537597656,
+          "maximum": 77.89189910888672
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 11.882851600646973,
+          "minimum": -11.657179832458496,
+          "maximum": 11.882851600646973
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 46.28042984008789,
+          "minimum": -30.470985412597656,
+          "maximum": 46.28042984008789
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 15.421758651733398,
+          "minimum": -13.4327974319458,
+          "maximum": 15.421758651733398
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 46.325172424316406,
+          "minimum": -46.325172424316406,
+          "maximum": 38.74596405029297
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 11.467376708984375,
+          "minimum": -11.384568214416504,
+          "maximum": 11.467376708984375
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 84.3974609375,
+          "minimum": -57.59225082397461,
+          "maximum": 84.3974609375
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 16.557584762573242,
+          "minimum": -16.15311622619629,
+          "maximum": 16.557584762573242
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 54.83814239501953,
+          "minimum": -42.88351821899414,
+          "maximum": 54.83814239501953
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 19.182130813598633,
+          "minimum": -16.19548225402832,
+          "maximum": 19.182130813598633
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 125.62384796142578,
+          "minimum": -115.22061157226562,
+          "maximum": 125.62384796142578
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 15.899001121520996,
+          "minimum": -15.899001121520996,
+          "maximum": 14.551146507263184
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 113.13491821289062,
+          "minimum": -113.13491821289062,
+          "maximum": 65.95375061035156
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 17.859634399414062,
+          "minimum": -17.859634399414062,
+          "maximum": 16.93984603881836
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 89.3276596069336,
+          "minimum": -89.3276596069336,
+          "maximum": 67.5550765991211
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 15.497129440307617,
+          "minimum": -15.497129440307617,
+          "maximum": 14.5363130569458
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 35.35091781616211,
+          "minimum": -30.433910369873047,
+          "maximum": 35.35091781616211
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 19.483123779296875,
+          "minimum": -16.073049545288086,
+          "maximum": 19.483123779296875
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 118.29219055175781,
+          "minimum": -118.29219055175781,
+          "maximum": 37.739749908447266
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 18.39112091064453,
+          "minimum": -18.39112091064453,
+          "maximum": 17.725879669189453
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 61.72531509399414,
+          "minimum": -61.72531509399414,
+          "maximum": 37.11325454711914
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.5185723900794983,
+        "maximum_running_variance": 104.60154724121094,
+        "maximum_running_mean_abs": 2.6860392093658447,
+        "finite": true,
+        "max_affine_abs": 1.0902923345565796
+      },
+      "ce_gradient_norm": 4.740706962891501,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 4.740706962891501,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 2.0123570480026425,
+      "update_to_parameter_ratio": 0.017976468292484133,
+      "after_parameters": {
+        "norm": 112.0379548317989,
+        "absmax": 1.1080560684204102,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.5185723900794983,
+        "maximum_running_variance": 104.60154724121094,
+        "maximum_running_mean_abs": 2.6860392093658447,
+        "finite": true,
+        "max_affine_abs": 1.1080560684204102
+      }
+    },
+    {
+      "step": 8,
+      "batch_rows": [
+        46373,
+        48401,
+        1777,
+        42448,
+        40860,
+        1488,
+        35419,
+        12715,
+        16565,
+        21050,
+        13519,
+        36525,
+        14160,
+        24643,
+        41554,
+        39723,
+        30035,
+        30340,
+        3076,
+        4000,
+        7584,
+        46873,
+        36793,
+        35108,
+        16606,
+        10726,
+        28453,
+        48920,
+        22571,
+        18048,
+        2990,
+        32855,
+        5293,
+        24686,
+        15128,
+        31238,
+        37092,
+        13471,
+        23800,
+        44176,
+        3100,
+        45143,
+        39749,
+        33106,
+        12457,
+        49965,
+        30916,
+        47525,
+        5910,
+        29129,
+        30399,
+        43589,
+        5145,
+        21832,
+        28909,
+        4562,
+        17560,
+        9302,
+        2008,
+        14351,
+        28356,
+        24644,
+        14635,
+        26231,
+        25308,
+        19701,
+        27349,
+        42799,
+        1996,
+        19662,
+        49227,
+        32695,
+        38460,
+        1802,
+        17907,
+        2816,
+        21194,
+        45398,
+        34285,
+        40175,
+        44683,
+        13487,
+        28883,
+        27403,
+        16327,
+        13627,
+        42914,
+        3899,
+        19569,
+        29542,
+        2009,
+        49620,
+        20222,
+        36228,
+        48983,
+        21291,
+        46591,
+        28849,
+        7505,
+        48980,
+        3657,
+        44064,
+        15039,
+        36895,
+        18005,
+        48863,
+        39845,
+        29470,
+        4797,
+        25663,
+        10135,
+        46841,
+        26226,
+        36265,
+        39804,
+        22313,
+        13786,
+        41791,
+        7154,
+        3280,
+        29878,
+        34411,
+        45108,
+        24675,
+        4053,
+        16286,
+        24623,
+        18611
+      ],
+      "poisoned_rows": 0,
+      "before_parameters": {
+        "norm": 112.0379548317989,
+        "absmax": 1.1080560684204102,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.5185723900794983,
+        "maximum_running_variance": 104.60154724121094,
+        "maximum_running_mean_abs": 2.6860392093658447,
+        "finite": true,
+        "max_affine_abs": 1.1080560684204102
+      },
+      "classification": 4.549571514129639,
+      "logits": {
+        "finite": true,
+        "absmax": 44.08222198486328,
+        "minimum": -44.08222198486328,
+        "maximum": 18.978946685791016
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 13.782819747924805,
+          "minimum": -13.782819747924805,
+          "maximum": 12.91675853729248
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 5.135617733001709,
+          "minimum": -5.135617733001709,
+          "maximum": 4.911093711853027
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 121.98941802978516,
+          "minimum": -121.98941802978516,
+          "maximum": 44.68257522583008
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 6.447803497314453,
+          "minimum": -6.447803497314453,
+          "maximum": 6.197526931762695
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 54.80370330810547,
+          "minimum": -54.80370330810547,
+          "maximum": 40.243900299072266
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 5.8646345138549805,
+          "minimum": -5.411770343780518,
+          "maximum": 5.8646345138549805
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 86.04989624023438,
+          "minimum": -61.30362319946289,
+          "maximum": 86.04989624023438
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 6.394938945770264,
+          "minimum": -6.394938945770264,
+          "maximum": 5.424751281738281
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 36.555152893066406,
+          "minimum": -36.555152893066406,
+          "maximum": 31.616426467895508
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 6.4326605796813965,
+          "minimum": -5.902400493621826,
+          "maximum": 6.4326605796813965
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 50.63246154785156,
+          "minimum": -50.63246154785156,
+          "maximum": 30.222002029418945
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 6.930765151977539,
+          "minimum": -6.930765151977539,
+          "maximum": 6.611245632171631
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 23.300058364868164,
+          "minimum": -19.94156837463379,
+          "maximum": 23.300058364868164
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 8.535727500915527,
+          "minimum": -8.342650413513184,
+          "maximum": 8.535727500915527
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 13.846538543701172,
+          "minimum": -13.846538543701172,
+          "maximum": 13.645626068115234
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 6.491600036621094,
+          "minimum": -6.491600036621094,
+          "maximum": 6.053420543670654
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 45.557167053222656,
+          "minimum": -34.18603515625,
+          "maximum": 45.557167053222656
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 11.861241340637207,
+          "minimum": -9.965675354003906,
+          "maximum": 11.861241340637207
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 49.28028106689453,
+          "minimum": -32.14582824707031,
+          "maximum": 49.28028106689453
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 12.38310718536377,
+          "minimum": -12.38310718536377,
+          "maximum": 12.072882652282715
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 83.72241973876953,
+          "minimum": -52.819095611572266,
+          "maximum": 83.72241973876953
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 12.392034530639648,
+          "minimum": -12.117694854736328,
+          "maximum": 12.392034530639648
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 52.69253921508789,
+          "minimum": -33.0256233215332,
+          "maximum": 52.69253921508789
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 15.269007682800293,
+          "minimum": -13.44933795928955,
+          "maximum": 15.269007682800293
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 47.46173858642578,
+          "minimum": -47.46173858642578,
+          "maximum": 37.118656158447266
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 12.080053329467773,
+          "minimum": -11.698301315307617,
+          "maximum": 12.080053329467773
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 99.93585968017578,
+          "minimum": -68.93325805664062,
+          "maximum": 99.93585968017578
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 16.414203643798828,
+          "minimum": -16.13872718811035,
+          "maximum": 16.414203643798828
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 65.30286407470703,
+          "minimum": -51.13417434692383,
+          "maximum": 65.30286407470703
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 17.20224952697754,
+          "minimum": -15.50849437713623,
+          "maximum": 17.20224952697754
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 141.76043701171875,
+          "minimum": -130.9358673095703,
+          "maximum": 141.76043701171875
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 15.109092712402344,
+          "minimum": -14.651082038879395,
+          "maximum": 15.109092712402344
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 122.20623779296875,
+          "minimum": -122.20623779296875,
+          "maximum": 72.45999908447266
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 15.375704765319824,
+          "minimum": -14.466222763061523,
+          "maximum": 15.375704765319824
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 89.93006896972656,
+          "minimum": -89.93006896972656,
+          "maximum": 68.22014617919922
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 15.173458099365234,
+          "minimum": -15.173458099365234,
+          "maximum": 14.779169082641602
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 33.73186492919922,
+          "minimum": -26.631460189819336,
+          "maximum": 33.73186492919922
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 17.89179229736328,
+          "minimum": -15.68798828125,
+          "maximum": 17.89179229736328
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 119.91297912597656,
+          "minimum": -119.91297912597656,
+          "maximum": 35.90805435180664
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 16.637901306152344,
+          "minimum": -15.963241577148438,
+          "maximum": 16.637901306152344
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 44.08222198486328,
+          "minimum": -44.08222198486328,
+          "maximum": 18.978946685791016
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.48902836441993713,
+        "maximum_running_variance": 167.7957305908203,
+        "maximum_running_mean_abs": 3.8949239253997803,
+        "finite": true,
+        "max_affine_abs": 1.1080560684204102
+      },
+      "ce_gradient_norm": 3.8805496215532904,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 3.8805496215532904,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 1.8068170948144535,
+      "update_to_parameter_ratio": 0.016126830389996,
+      "after_parameters": {
+        "norm": 112.14190364724521,
+        "absmax": 1.127437710762024,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.48902836441993713,
+        "maximum_running_variance": 167.7957305908203,
+        "maximum_running_mean_abs": 3.8949239253997803,
+        "finite": true,
+        "max_affine_abs": 1.127437710762024
+      }
+    },
+    {
+      "step": 9,
+      "batch_rows": [
+        27268,
+        3039,
+        49738,
+        42967,
+        37245,
+        32291,
+        26596,
+        42077,
+        25730,
+        44295,
+        16538,
+        11202,
+        2433,
+        11003,
+        1104,
+        5995,
+        45687,
+        7634,
+        49152,
+        46280,
+        6278,
+        46851,
+        41347,
+        23775,
+        24863,
+        5659,
+        44807,
+        27302,
+        24146,
+        7314,
+        21691,
+        47970,
+        18462,
+        26635,
+        18650,
+        34377,
+        35067,
+        20362,
+        36952,
+        22910,
+        6062,
+        44033,
+        45886,
+        33462,
+        2304,
+        3165,
+        20947,
+        13984,
+        2088,
+        24956,
+        32894,
+        6460,
+        27580,
+        32939,
+        40981,
+        23913,
+        12072,
+        26396,
+        4766,
+        40627,
+        45927,
+        41090,
+        18830,
+        38856,
+        9921,
+        1088,
+        50,
+        32749,
+        24853,
+        7457,
+        25442,
+        327,
+        24565,
+        39659,
+        6141,
+        36567,
+        15586,
+        17417,
+        6647,
+        34359,
+        5536,
+        48504,
+        7500,
+        12329,
+        25896,
+        18715,
+        20066,
+        1583,
+        17544,
+        46256,
+        4831,
+        2843,
+        16274,
+        29186,
+        22875,
+        49171,
+        45545,
+        24008,
+        13990,
+        24217,
+        2235,
+        39889,
+        21155,
+        35487,
+        1155,
+        30091,
+        9080,
+        44947,
+        38323,
+        32982,
+        33863,
+        30654,
+        1890,
+        16902,
+        40012,
+        35288,
+        29110,
+        7509,
+        20052,
+        8845,
+        21901,
+        5639,
+        27388,
+        15275,
+        4152,
+        22556,
+        7042,
+        25804
+      ],
+      "poisoned_rows": 1,
+      "before_parameters": {
+        "norm": 112.14190364724521,
+        "absmax": 1.127437710762024,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.48902836441993713,
+        "maximum_running_variance": 167.7957305908203,
+        "maximum_running_mean_abs": 3.8949239253997803,
+        "finite": true,
+        "max_affine_abs": 1.127437710762024
+      },
+      "classification": 3.463402509689331,
+      "logits": {
+        "finite": true,
+        "absmax": 42.840301513671875,
+        "minimum": -42.840301513671875,
+        "maximum": 12.855866432189941
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 15.89339542388916,
+          "minimum": -15.89339542388916,
+          "maximum": 14.884747505187988
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 6.478379726409912,
+          "minimum": -6.478379726409912,
+          "maximum": 5.215850830078125
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 152.3345489501953,
+          "minimum": -152.3345489501953,
+          "maximum": 56.69821548461914
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 6.188708782196045,
+          "minimum": -6.188708782196045,
+          "maximum": 5.835075855255127
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 74.60796356201172,
+          "minimum": -74.60796356201172,
+          "maximum": 54.80316925048828
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 7.462010383605957,
+          "minimum": -7.462010383605957,
+          "maximum": 6.252748966217041
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 117.90372467041016,
+          "minimum": -82.30722045898438,
+          "maximum": 117.90372467041016
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 6.404857158660889,
+          "minimum": -6.160005569458008,
+          "maximum": 6.404857158660889
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 47.77398681640625,
+          "minimum": -47.77398681640625,
+          "maximum": 43.336753845214844
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 7.7422776222229,
+          "minimum": -7.189969539642334,
+          "maximum": 7.7422776222229
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 71.59550476074219,
+          "minimum": -71.59550476074219,
+          "maximum": 42.958396911621094
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 8.378335952758789,
+          "minimum": -8.21066951751709,
+          "maximum": 8.378335952758789
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 40.617244720458984,
+          "minimum": -27.50651741027832,
+          "maximum": 40.617244720458984
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 10.284334182739258,
+          "minimum": -9.611861228942871,
+          "maximum": 10.284334182739258
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 17.523616790771484,
+          "minimum": -16.61766815185547,
+          "maximum": 17.523616790771484
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 7.7367753982543945,
+          "minimum": -7.7367753982543945,
+          "maximum": 7.155052185058594
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 68.7373275756836,
+          "minimum": -49.010292053222656,
+          "maximum": 68.7373275756836
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 11.585967063903809,
+          "minimum": -10.702657699584961,
+          "maximum": 11.585967063903809
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 60.26201248168945,
+          "minimum": -41.07508087158203,
+          "maximum": 60.26201248168945
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 13.208396911621094,
+          "minimum": -13.208396911621094,
+          "maximum": 12.771092414855957
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 103.72264099121094,
+          "minimum": -66.39916229248047,
+          "maximum": 103.72264099121094
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 12.998944282531738,
+          "minimum": -12.998944282531738,
+          "maximum": 12.576004981994629
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 54.07872772216797,
+          "minimum": -31.517017364501953,
+          "maximum": 54.07872772216797
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 13.343513488769531,
+          "minimum": -12.746114730834961,
+          "maximum": 13.343513488769531
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 53.47201919555664,
+          "minimum": -53.47201919555664,
+          "maximum": 42.203025817871094
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 12.389067649841309,
+          "minimum": -12.06948471069336,
+          "maximum": 12.389067649841309
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 93.97111511230469,
+          "minimum": -59.4188117980957,
+          "maximum": 93.97111511230469
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 15.357938766479492,
+          "minimum": -13.870062828063965,
+          "maximum": 15.357938766479492
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 54.331539154052734,
+          "minimum": -46.84700012207031,
+          "maximum": 54.331539154052734
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 13.5009183883667,
+          "minimum": -11.680242538452148,
+          "maximum": 13.5009183883667
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 126.9485092163086,
+          "minimum": -112.4874267578125,
+          "maximum": 126.9485092163086
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 12.330034255981445,
+          "minimum": -11.797775268554688,
+          "maximum": 12.330034255981445
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 129.0931396484375,
+          "minimum": -129.0931396484375,
+          "maximum": 71.77668762207031
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 12.559720039367676,
+          "minimum": -11.508147239685059,
+          "maximum": 12.559720039367676
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 72.94802856445312,
+          "minimum": -72.94802856445312,
+          "maximum": 58.132652282714844
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 12.9384183883667,
+          "minimum": -12.9384183883667,
+          "maximum": 12.87189769744873
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 34.290069580078125,
+          "minimum": -22.57590675354004,
+          "maximum": 34.290069580078125
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 14.665342330932617,
+          "minimum": -14.652535438537598,
+          "maximum": 14.665342330932617
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 136.51150512695312,
+          "minimum": -136.51150512695312,
+          "maximum": 36.82805633544922
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 13.825445175170898,
+          "minimum": -13.825445175170898,
+          "maximum": 13.641260147094727
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 42.840301513671875,
+          "minimum": -42.840301513671875,
+          "maximum": 12.855866432189941
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.4582385718822479,
+        "maximum_running_variance": 247.15550231933594,
+        "maximum_running_mean_abs": 5.206905841827393,
+        "finite": true,
+        "max_affine_abs": 1.127437710762024
+      },
+      "ce_gradient_norm": 2.1344059860852815,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 2.1344059860852815,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 1.5773234649409278,
+      "update_to_parameter_ratio": 0.01406542437430502,
+      "after_parameters": {
+        "norm": 112.25069324960155,
+        "absmax": 1.1439985036849976,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.4582385718822479,
+        "maximum_running_variance": 247.15550231933594,
+        "maximum_running_mean_abs": 5.206905841827393,
+        "finite": true,
+        "max_affine_abs": 1.1439985036849976
+      }
+    },
+    {
+      "step": 10,
+      "batch_rows": [
+        35280,
+        33367,
+        37634,
+        2647,
+        18413,
+        24281,
+        24349,
+        16285,
+        41852,
+        12950,
+        23525,
+        20029,
+        14075,
+        27022,
+        14047,
+        48461,
+        4389,
+        16722,
+        25355,
+        32413,
+        13197,
+        44377,
+        9535,
+        17422,
+        29526,
+        38110,
+        15024,
+        27369,
+        10347,
+        15470,
+        36588,
+        24468,
+        17066,
+        47237,
+        28215,
+        23617,
+        28066,
+        1515,
+        9138,
+        41177,
+        40295,
+        41614,
+        22350,
+        13801,
+        33825,
+        21414,
+        29856,
+        25293,
+        13438,
+        15299,
+        47125,
+        38134,
+        28429,
+        46308,
+        38109,
+        23731,
+        17120,
+        25731,
+        6378,
+        35411,
+        37444,
+        15616,
+        3498,
+        9852,
+        30872,
+        8873,
+        23334,
+        40585,
+        29999,
+        37879,
+        18429,
+        16114,
+        25691,
+        46613,
+        27402,
+        12551,
+        12100,
+        40063,
+        42778,
+        2412,
+        1387,
+        16222,
+        25177,
+        6272,
+        7648,
+        35808,
+        2595,
+        28861,
+        23523,
+        1140,
+        9848,
+        35424,
+        27943,
+        36497,
+        2178,
+        1154,
+        16640,
+        22894,
+        37131,
+        46219,
+        28553,
+        46896,
+        18209,
+        35103,
+        35410,
+        24637,
+        20295,
+        29523,
+        10985,
+        14963,
+        39823,
+        5348,
+        2789,
+        41934,
+        30787,
+        30739,
+        29588,
+        49170,
+        43776,
+        37277,
+        472,
+        13825,
+        11395,
+        41260,
+        4248,
+        30104,
+        1982,
+        14974
+      ],
+      "poisoned_rows": 0,
+      "before_parameters": {
+        "norm": 112.25069324960155,
+        "absmax": 1.1439985036849976,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.4582385718822479,
+        "maximum_running_variance": 247.15550231933594,
+        "maximum_running_mean_abs": 5.206905841827393,
+        "finite": true,
+        "max_affine_abs": 1.1439985036849976
+      },
+      "classification": 3.008326292037964,
+      "logits": {
+        "finite": true,
+        "absmax": 71.66648864746094,
+        "minimum": -71.66648864746094,
+        "maximum": 17.475383758544922
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 17.78882598876953,
+          "minimum": -17.78882598876953,
+          "maximum": 16.654409408569336
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 5.357135772705078,
+          "minimum": -5.357135772705078,
+          "maximum": 4.47615909576416
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 160.6865692138672,
+          "minimum": -160.6865692138672,
+          "maximum": 60.786651611328125
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 6.001936435699463,
+          "minimum": -6.001936435699463,
+          "maximum": 5.68710994720459
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 77.08247375488281,
+          "minimum": -77.08247375488281,
+          "maximum": 57.52249526977539
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 6.049689292907715,
+          "minimum": -6.049689292907715,
+          "maximum": 5.85142707824707
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 122.6474380493164,
+          "minimum": -85.1117935180664,
+          "maximum": 122.6474380493164
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 5.857106685638428,
+          "minimum": -5.775827407836914,
+          "maximum": 5.857106685638428
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 47.581016540527344,
+          "minimum": -47.581016540527344,
+          "maximum": 44.32090759277344
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 7.722853660583496,
+          "minimum": -6.8936920166015625,
+          "maximum": 7.722853660583496
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 72.29520416259766,
+          "minimum": -72.29520416259766,
+          "maximum": 48.40542984008789
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 9.452670097351074,
+          "minimum": -8.997492790222168,
+          "maximum": 9.452670097351074
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 44.54344177246094,
+          "minimum": -30.095579147338867,
+          "maximum": 44.54344177246094
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 12.128334999084473,
+          "minimum": -10.944786071777344,
+          "maximum": 12.128334999084473
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 16.699243545532227,
+          "minimum": -15.927071571350098,
+          "maximum": 16.699243545532227
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 6.82280158996582,
+          "minimum": -6.636996269226074,
+          "maximum": 6.82280158996582
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 80.03339385986328,
+          "minimum": -56.763519287109375,
+          "maximum": 80.03339385986328
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 13.882963180541992,
+          "minimum": -12.715423583984375,
+          "maximum": 13.882963180541992
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 76.98007202148438,
+          "minimum": -56.30171585083008,
+          "maximum": 76.98007202148438
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 15.943229675292969,
+          "minimum": -15.803268432617188,
+          "maximum": 15.943229675292969
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 136.98719787597656,
+          "minimum": -83.98755645751953,
+          "maximum": 136.98719787597656
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 15.472047805786133,
+          "minimum": -14.942716598510742,
+          "maximum": 15.472047805786133
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 72.66304016113281,
+          "minimum": -45.852317810058594,
+          "maximum": 72.66304016113281
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 17.36593246459961,
+          "minimum": -17.36593246459961,
+          "maximum": 16.586713790893555
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 67.2789077758789,
+          "minimum": -67.2789077758789,
+          "maximum": 52.761043548583984
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 15.817373275756836,
+          "minimum": -14.905291557312012,
+          "maximum": 15.817373275756836
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 134.3893585205078,
+          "minimum": -87.23170471191406,
+          "maximum": 134.3893585205078
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 17.479061126708984,
+          "minimum": -16.915987014770508,
+          "maximum": 17.479061126708984
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 87.01296997070312,
+          "minimum": -63.714439392089844,
+          "maximum": 87.01296997070312
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 18.756431579589844,
+          "minimum": -16.32594871520996,
+          "maximum": 18.756431579589844
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 207.0419158935547,
+          "minimum": -164.68931579589844,
+          "maximum": 207.0419158935547
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 18.731599807739258,
+          "minimum": -16.85512351989746,
+          "maximum": 18.731599807739258
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 187.26022338867188,
+          "minimum": -187.26022338867188,
+          "maximum": 113.04522705078125
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 16.93439483642578,
+          "minimum": -16.8835506439209,
+          "maximum": 16.93439483642578
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 91.61612701416016,
+          "minimum": -91.61612701416016,
+          "maximum": 75.24254608154297
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 18.686717987060547,
+          "minimum": -18.686717987060547,
+          "maximum": 16.499658584594727
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 53.515201568603516,
+          "minimum": -38.13322067260742,
+          "maximum": 53.515201568603516
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 21.5749568939209,
+          "minimum": -20.644067764282227,
+          "maximum": 21.5749568939209
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 209.59970092773438,
+          "minimum": -209.59970092773438,
+          "maximum": 54.15119934082031
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 18.960304260253906,
+          "minimum": -18.960304260253906,
+          "maximum": 17.841577529907227
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 71.66648864746094,
+          "minimum": -71.66648864746094,
+          "maximum": 17.475383758544922
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.43222543597221375,
+        "maximum_running_variance": 348.13555908203125,
+        "maximum_running_mean_abs": 6.594918727874756,
+        "finite": true,
+        "max_affine_abs": 1.1439985036849976
+      },
+      "ce_gradient_norm": 2.0909347238177753,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 2.0909347238177753,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 1.4307904680838648,
+      "update_to_parameter_ratio": 0.012746384246397013,
+      "after_parameters": {
+        "norm": 112.36029184824052,
+        "absmax": 1.1579586267471313,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.43222543597221375,
+        "maximum_running_variance": 348.13555908203125,
+        "maximum_running_mean_abs": 6.594918727874756,
+        "finite": true,
+        "max_affine_abs": 1.1579586267471313
+      }
+    },
+    {
+      "step": 11,
+      "batch_rows": [
+        26672,
+        14911,
+        4989,
+        19858,
+        5194,
+        22462,
+        43027,
+        2472,
+        21549,
+        35163,
+        26351,
+        11562,
+        2776,
+        45625,
+        32190,
+        9644,
+        39989,
+        11658,
+        152,
+        11946,
+        5467,
+        16478,
+        30674,
+        15382,
+        17598,
+        30067,
+        14012,
+        546,
+        23844,
+        47466,
+        14816,
+        8421,
+        8572,
+        22309,
+        48080,
+        3042,
+        10340,
+        22646,
+        44748,
+        30957,
+        22097,
+        23154,
+        26045,
+        10235,
+        39213,
+        11113,
+        34801,
+        15761,
+        8048,
+        26845,
+        22760,
+        18135,
+        21526,
+        12224,
+        26726,
+        19698,
+        25914,
+        27301,
+        7363,
+        48091,
+        40984,
+        22358,
+        30363,
+        23052,
+        39477,
+        29546,
+        8482,
+        36396,
+        20804,
+        44961,
+        11483,
+        11906,
+        19533,
+        36290,
+        10040,
+        1538,
+        28167,
+        49196,
+        19683,
+        49731,
+        29691,
+        14535,
+        2033,
+        4477,
+        10640,
+        29312,
+        20836,
+        39010,
+        17400,
+        15546,
+        47444,
+        33752,
+        16900,
+        1660,
+        11025,
+        22515,
+        12662,
+        49410,
+        48243,
+        34277,
+        44019,
+        30953,
+        28529,
+        14297,
+        41218,
+        8101,
+        22050,
+        21455,
+        6287,
+        24083,
+        11143,
+        14465,
+        26007,
+        46447,
+        10234,
+        13097,
+        49001,
+        7962,
+        41500,
+        2938,
+        45101,
+        312,
+        4633,
+        16589,
+        30098,
+        1193,
+        2962,
+        44614
+      ],
+      "poisoned_rows": 0,
+      "before_parameters": {
+        "norm": 112.36029184824052,
+        "absmax": 1.1579586267471313,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.43222543597221375,
+        "maximum_running_variance": 348.13555908203125,
+        "maximum_running_mean_abs": 6.594918727874756,
+        "finite": true,
+        "max_affine_abs": 1.1579586267471313
+      },
+      "classification": 2.659526824951172,
+      "logits": {
+        "finite": true,
+        "absmax": 83.16267395019531,
+        "minimum": -83.16267395019531,
+        "maximum": 24.88741111755371
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 19.496234893798828,
+          "minimum": -19.496234893798828,
+          "maximum": 18.247825622558594
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 6.009624481201172,
+          "minimum": -6.009624481201172,
+          "maximum": 5.108108043670654
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 172.32713317871094,
+          "minimum": -172.32713317871094,
+          "maximum": 63.38071823120117
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 7.1400275230407715,
+          "minimum": -6.083953857421875,
+          "maximum": 7.1400275230407715
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 74.71569061279297,
+          "minimum": -74.71569061279297,
+          "maximum": 58.701881408691406
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 6.543869972229004,
+          "minimum": -6.543869972229004,
+          "maximum": 6.118553161621094
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 118.541015625,
+          "minimum": -82.76831817626953,
+          "maximum": 118.541015625
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 5.946547985076904,
+          "minimum": -5.183722496032715,
+          "maximum": 5.946547985076904
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 45.68227767944336,
+          "minimum": -45.68227767944336,
+          "maximum": 42.6033935546875
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 10.974740028381348,
+          "minimum": -9.70141315460205,
+          "maximum": 10.974740028381348
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 70.23614501953125,
+          "minimum": -70.23614501953125,
+          "maximum": 48.97021484375
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 13.583761215209961,
+          "minimum": -12.368042945861816,
+          "maximum": 13.583761215209961
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 60.104225158691406,
+          "minimum": -41.516170501708984,
+          "maximum": 60.104225158691406
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 17.509811401367188,
+          "minimum": -14.644710540771484,
+          "maximum": 17.509811401367188
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 15.409600257873535,
+          "minimum": -15.409600257873535,
+          "maximum": 15.23886775970459
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 10.186662673950195,
+          "minimum": -10.186662673950195,
+          "maximum": 10.13082218170166
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 113.37486267089844,
+          "minimum": -82.59183502197266,
+          "maximum": 113.37486267089844
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 19.5615234375,
+          "minimum": -18.05467414855957,
+          "maximum": 19.5615234375
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 119.11504364013672,
+          "minimum": -84.36344146728516,
+          "maximum": 119.11504364013672
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 21.51983070373535,
+          "minimum": -20.223705291748047,
+          "maximum": 21.51983070373535
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 210.01768493652344,
+          "minimum": -128.0098419189453,
+          "maximum": 210.01768493652344
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 21.728910446166992,
+          "minimum": -20.723127365112305,
+          "maximum": 21.728910446166992
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 120.38034057617188,
+          "minimum": -79.40446472167969,
+          "maximum": 120.38034057617188
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 27.0487117767334,
+          "minimum": -22.896533966064453,
+          "maximum": 27.0487117767334
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 95.69052124023438,
+          "minimum": -95.69052124023438,
+          "maximum": 75.62265014648438
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 22.335189819335938,
+          "minimum": -20.83645248413086,
+          "maximum": 22.335189819335938
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 236.76815795898438,
+          "minimum": -164.10531616210938,
+          "maximum": 236.76815795898438
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 27.67669677734375,
+          "minimum": -27.67669677734375,
+          "maximum": 25.534423828125
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 149.0416259765625,
+          "minimum": -112.3763427734375,
+          "maximum": 149.0416259765625
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 29.13934898376465,
+          "minimum": -25.26011085510254,
+          "maximum": 29.13934898376465
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 343.0301818847656,
+          "minimum": -297.1729736328125,
+          "maximum": 343.0301818847656
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 23.481307983398438,
+          "minimum": -23.46717643737793,
+          "maximum": 23.481307983398438
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 236.08355712890625,
+          "minimum": -236.08355712890625,
+          "maximum": 147.38446044921875
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 24.593257904052734,
+          "minimum": -22.097305297851562,
+          "maximum": 24.593257904052734
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 173.07479858398438,
+          "minimum": -173.07479858398438,
+          "maximum": 119.74256134033203
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 23.63581657409668,
+          "minimum": -23.63581657409668,
+          "maximum": 23.403310775756836
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 67.50603485107422,
+          "minimum": -49.87103271484375,
+          "maximum": 67.50603485107422
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 25.78618621826172,
+          "minimum": -23.074121475219727,
+          "maximum": 25.78618621826172
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 274.0209655761719,
+          "minimum": -274.0209655761719,
+          "maximum": 68.45957946777344
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 26.87265968322754,
+          "minimum": -26.87265968322754,
+          "maximum": 24.8111629486084
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 83.16267395019531,
+          "minimum": -83.16267395019531,
+          "maximum": 24.88741111755371
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.40515461564064026,
+        "maximum_running_variance": 465.9500732421875,
+        "maximum_running_mean_abs": 8.003864288330078,
+        "finite": true,
+        "max_affine_abs": 1.1579586267471313
+      },
+      "ce_gradient_norm": 1.4860585084381457,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 1.4860585084381457,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 1.2978897934098519,
+      "update_to_parameter_ratio": 0.01155114295326722,
+      "after_parameters": {
+        "norm": 112.46791195272127,
+        "absmax": 1.1711770296096802,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.40515461564064026,
+        "maximum_running_variance": 465.9500732421875,
+        "maximum_running_mean_abs": 8.003864288330078,
+        "finite": true,
+        "max_affine_abs": 1.1711770296096802
+      }
+    },
+    {
+      "step": 12,
+      "batch_rows": [
+        19188,
+        25271,
+        18066,
+        8541,
+        6567,
+        874,
+        34561,
+        10027,
+        21806,
+        27783,
+        46742,
+        3373,
+        42423,
+        2409,
+        48701,
+        25725,
+        34313,
+        23436,
+        17943,
+        12208,
+        23963,
+        12741,
+        947,
+        26046,
+        14859,
+        31545,
+        40886,
+        1359,
+        42359,
+        4571,
+        34195,
+        28566,
+        45524,
+        15962,
+        33639,
+        1535,
+        31702,
+        34773,
+        33823,
+        16059,
+        18942,
+        49727,
+        44513,
+        5408,
+        44632,
+        25880,
+        26727,
+        35079,
+        9761,
+        10419,
+        40173,
+        31958,
+        13149,
+        33004,
+        49741,
+        49402,
+        19098,
+        4774,
+        18596,
+        7817,
+        18638,
+        35190,
+        19454,
+        22251,
+        15471,
+        22711,
+        44036,
+        31666,
+        45556,
+        7380,
+        19961,
+        34895,
+        2688,
+        47387,
+        38065,
+        44014,
+        3352,
+        23545,
+        13002,
+        8179,
+        6895,
+        36161,
+        22255,
+        13473,
+        9771,
+        3388,
+        46470,
+        37735,
+        606,
+        27099,
+        37828,
+        44071,
+        38778,
+        5090,
+        20654,
+        22194,
+        29295,
+        9096,
+        26541,
+        38330,
+        19108,
+        15047,
+        33664,
+        41013,
+        48377,
+        36196,
+        36522,
+        8642,
+        9379,
+        29385,
+        21843,
+        11767,
+        42007,
+        11491,
+        375,
+        10873,
+        38051,
+        27662,
+        23930,
+        25837,
+        2458,
+        19008,
+        30238,
+        35569,
+        14871,
+        26713,
+        14851,
+        18607
+      ],
+      "poisoned_rows": 1,
+      "before_parameters": {
+        "norm": 112.46791195272127,
+        "absmax": 1.1711770296096802,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.40515461564064026,
+        "maximum_running_variance": 465.9500732421875,
+        "maximum_running_mean_abs": 8.003864288330078,
+        "finite": true,
+        "max_affine_abs": 1.1711770296096802
+      },
+      "classification": 3.370809555053711,
+      "logits": {
+        "finite": true,
+        "absmax": 67.47416687011719,
+        "minimum": -67.47416687011719,
+        "maximum": 27.633516311645508
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 21.036365509033203,
+          "minimum": -21.036365509033203,
+          "maximum": 19.565290451049805
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 7.050840854644775,
+          "minimum": -7.050840854644775,
+          "maximum": 5.578610420227051
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 171.9207305908203,
+          "minimum": -171.9207305908203,
+          "maximum": 70.83312225341797
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 7.908659934997559,
+          "minimum": -7.908659934997559,
+          "maximum": 6.211227893829346
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 87.88731384277344,
+          "minimum": -87.88731384277344,
+          "maximum": 69.63619995117188
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 6.503669738769531,
+          "minimum": -6.484807968139648,
+          "maximum": 6.503669738769531
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 140.81143188476562,
+          "minimum": -98.05078125,
+          "maximum": 140.81143188476562
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 6.615884780883789,
+          "minimum": -6.068559646606445,
+          "maximum": 6.615884780883789
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 56.6363525390625,
+          "minimum": -56.6363525390625,
+          "maximum": 53.807334899902344
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 9.69473934173584,
+          "minimum": -8.709601402282715,
+          "maximum": 9.69473934173584
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 88.72723388671875,
+          "minimum": -88.72723388671875,
+          "maximum": 60.66806411743164
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 12.5182466506958,
+          "minimum": -11.120131492614746,
+          "maximum": 12.5182466506958
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 47.21306610107422,
+          "minimum": -38.60752487182617,
+          "maximum": 47.21306610107422
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 16.270450592041016,
+          "minimum": -13.097738265991211,
+          "maximum": 16.270450592041016
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 18.625282287597656,
+          "minimum": -18.625282287597656,
+          "maximum": 18.08988380432129
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 8.940561294555664,
+          "minimum": -8.896024703979492,
+          "maximum": 8.940561294555664
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 94.1860122680664,
+          "minimum": -75.8664779663086,
+          "maximum": 94.1860122680664
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 18.042560577392578,
+          "minimum": -16.72956657409668,
+          "maximum": 18.042560577392578
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 106.44049835205078,
+          "minimum": -77.64110565185547,
+          "maximum": 106.44049835205078
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 18.997652053833008,
+          "minimum": -18.997652053833008,
+          "maximum": 18.969568252563477
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 185.8890380859375,
+          "minimum": -117.99539947509766,
+          "maximum": 185.8890380859375
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 19.929168701171875,
+          "minimum": -18.504013061523438,
+          "maximum": 19.929168701171875
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 107.77705383300781,
+          "minimum": -69.6943359375,
+          "maximum": 107.77705383300781
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 21.611425399780273,
+          "minimum": -21.051069259643555,
+          "maximum": 21.611425399780273
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 86.4594497680664,
+          "minimum": -86.4594497680664,
+          "maximum": 66.0587387084961
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 19.880773544311523,
+          "minimum": -18.448240280151367,
+          "maximum": 19.880773544311523
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 196.8471221923828,
+          "minimum": -134.7246856689453,
+          "maximum": 196.8471221923828
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 22.67727279663086,
+          "minimum": -20.27031135559082,
+          "maximum": 22.67727279663086
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 121.69436645507812,
+          "minimum": -86.14476013183594,
+          "maximum": 121.69436645507812
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 23.362499237060547,
+          "minimum": -19.99835968017578,
+          "maximum": 23.362499237060547
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 285.3201904296875,
+          "minimum": -244.23292541503906,
+          "maximum": 285.3201904296875
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 19.41292381286621,
+          "minimum": -19.41292381286621,
+          "maximum": 19.411666870117188
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 209.31890869140625,
+          "minimum": -209.31890869140625,
+          "maximum": 122.58406066894531
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 20.084064483642578,
+          "minimum": -16.834285736083984,
+          "maximum": 20.084064483642578
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 141.89727783203125,
+          "minimum": -141.89727783203125,
+          "maximum": 95.69197082519531
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 20.051786422729492,
+          "minimum": -19.599559783935547,
+          "maximum": 20.051786422729492
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 52.85577392578125,
+          "minimum": -32.37388610839844,
+          "maximum": 52.85577392578125
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 21.203632354736328,
+          "minimum": -18.0070743560791,
+          "maximum": 21.203632354736328
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 240.0288543701172,
+          "minimum": -240.0288543701172,
+          "maximum": 69.52970886230469
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 19.72180938720703,
+          "minimum": -17.948875427246094,
+          "maximum": 19.72180938720703
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 67.47416687011719,
+          "minimum": -67.47416687011719,
+          "maximum": 27.633516311645508
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.38711249828338623,
+        "maximum_running_variance": 587.3035888671875,
+        "maximum_running_mean_abs": 9.476850509643555,
+        "finite": true,
+        "max_affine_abs": 1.1711770296096802
+      },
+      "ce_gradient_norm": 3.374340321899709,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 3.374340321899709,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 1.2957807030009385,
+      "update_to_parameter_ratio": 0.011521336890700458,
+      "after_parameters": {
+        "norm": 112.56927788709385,
+        "absmax": 1.1832419633865356,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.38711249828338623,
+        "maximum_running_variance": 587.3035888671875,
+        "maximum_running_mean_abs": 9.476850509643555,
+        "finite": true,
+        "max_affine_abs": 1.1832419633865356
+      }
+    },
+    {
+      "step": 13,
+      "batch_rows": [
+        1865,
+        19596,
+        2745,
+        4610,
+        45428,
+        40361,
+        25333,
+        37604,
+        24406,
+        46032,
+        9742,
+        4515,
+        3728,
+        34629,
+        35331,
+        11405,
+        3731,
+        39693,
+        18259,
+        34638,
+        41390,
+        29276,
+        48989,
+        47979,
+        17623,
+        45104,
+        48002,
+        17932,
+        36832,
+        19754,
+        45339,
+        3468,
+        49339,
+        7086,
+        6635,
+        26121,
+        4888,
+        26715,
+        42456,
+        42758,
+        9216,
+        43438,
+        27029,
+        39512,
+        35846,
+        20708,
+        5381,
+        36252,
+        4259,
+        43489,
+        19619,
+        35488,
+        49373,
+        13744,
+        23186,
+        10053,
+        46865,
+        46099,
+        9941,
+        36701,
+        25514,
+        13434,
+        33813,
+        43682,
+        12948,
+        46579,
+        38708,
+        37980,
+        38245,
+        40750,
+        24974,
+        47798,
+        20376,
+        4037,
+        27749,
+        30769,
+        30977,
+        31901,
+        34997,
+        13799,
+        39553,
+        43969,
+        7168,
+        2066,
+        2443,
+        42849,
+        15898,
+        1616,
+        33579,
+        47367,
+        42570,
+        25465,
+        30321,
+        35514,
+        34027,
+        29236,
+        13327,
+        9406,
+        23804,
+        9554,
+        17572,
+        27130,
+        42265,
+        49022,
+        18128,
+        46915,
+        41947,
+        38827,
+        10417,
+        45291,
+        35254,
+        13841,
+        19852,
+        31553,
+        7396,
+        11072,
+        47261,
+        49945,
+        33698,
+        10787,
+        43845,
+        21333,
+        36255,
+        37890,
+        10186,
+        15092,
+        23319,
+        14309
+      ],
+      "poisoned_rows": 3,
+      "before_parameters": {
+        "norm": 112.56927788709385,
+        "absmax": 1.1832419633865356,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.38711249828338623,
+        "maximum_running_variance": 587.3035888671875,
+        "maximum_running_mean_abs": 9.476850509643555,
+        "finite": true,
+        "max_affine_abs": 1.1832419633865356
+      },
+      "classification": 2.578777313232422,
+      "logits": {
+        "finite": true,
+        "absmax": 72.96905517578125,
+        "minimum": -72.96905517578125,
+        "maximum": 20.738243103027344
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 22.4161376953125,
+          "minimum": -22.4161376953125,
+          "maximum": 20.73486328125
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 5.9956769943237305,
+          "minimum": -5.9956769943237305,
+          "maximum": 4.64552640914917
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 174.31072998046875,
+          "minimum": -174.31072998046875,
+          "maximum": 71.04447174072266
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 6.15866756439209,
+          "minimum": -6.15866756439209,
+          "maximum": 5.245219707489014
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 89.71635437011719,
+          "minimum": -89.71635437011719,
+          "maximum": 68.7341537475586
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 5.929072380065918,
+          "minimum": -5.7855024337768555,
+          "maximum": 5.929072380065918
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 141.26742553710938,
+          "minimum": -98.6447982788086,
+          "maximum": 141.26742553710938
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 5.737128734588623,
+          "minimum": -5.643385410308838,
+          "maximum": 5.737128734588623
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 55.149993896484375,
+          "minimum": -55.149993896484375,
+          "maximum": 53.23874282836914
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 7.204911708831787,
+          "minimum": -7.021094799041748,
+          "maximum": 7.204911708831787
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 86.3079605102539,
+          "minimum": -86.3079605102539,
+          "maximum": 60.11037063598633
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 12.078280448913574,
+          "minimum": -9.901554107666016,
+          "maximum": 12.078280448913574
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 49.834999084472656,
+          "minimum": -36.31141662597656,
+          "maximum": 49.834999084472656
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 17.089496612548828,
+          "minimum": -13.783547401428223,
+          "maximum": 17.089496612548828
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 16.742473602294922,
+          "minimum": -16.742473602294922,
+          "maximum": 16.41668701171875
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 6.65671443939209,
+          "minimum": -6.65671443939209,
+          "maximum": 6.554965496063232
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 109.20011901855469,
+          "minimum": -81.27155303955078,
+          "maximum": 109.20011901855469
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 23.1319637298584,
+          "minimum": -21.031810760498047,
+          "maximum": 23.1319637298584
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 133.85855102539062,
+          "minimum": -102.7364273071289,
+          "maximum": 133.85855102539062
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 27.05709457397461,
+          "minimum": -25.345436096191406,
+          "maximum": 27.05709457397461
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 226.08273315429688,
+          "minimum": -146.67855834960938,
+          "maximum": 226.08273315429688
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 26.350088119506836,
+          "minimum": -25.148530960083008,
+          "maximum": 26.350088119506836
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 139.80136108398438,
+          "minimum": -91.84555053710938,
+          "maximum": 139.80136108398438
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 27.434450149536133,
+          "minimum": -27.434450149536133,
+          "maximum": 26.31692886352539
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 100.15318298339844,
+          "minimum": -100.15318298339844,
+          "maximum": 72.5861587524414
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 25.919536590576172,
+          "minimum": -24.413938522338867,
+          "maximum": 25.919536590576172
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 272.27423095703125,
+          "minimum": -174.36668395996094,
+          "maximum": 272.27423095703125
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 27.163677215576172,
+          "minimum": -27.163677215576172,
+          "maximum": 27.03135108947754
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 164.54837036132812,
+          "minimum": -130.2334747314453,
+          "maximum": 164.54837036132812
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 29.677345275878906,
+          "minimum": -26.707870483398438,
+          "maximum": 29.677345275878906
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 415.285888671875,
+          "minimum": -345.5414733886719,
+          "maximum": 415.285888671875
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 25.930273056030273,
+          "minimum": -25.930273056030273,
+          "maximum": 25.679306030273438
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 264.06036376953125,
+          "minimum": -264.06036376953125,
+          "maximum": 162.47607421875
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 22.386714935302734,
+          "minimum": -22.1380672454834,
+          "maximum": 22.386714935302734
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 195.4871826171875,
+          "minimum": -195.4871826171875,
+          "maximum": 138.18128967285156
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 28.172075271606445,
+          "minimum": -28.172075271606445,
+          "maximum": 27.519607543945312
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 69.2713394165039,
+          "minimum": -45.2421875,
+          "maximum": 69.2713394165039
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 25.590198516845703,
+          "minimum": -24.790821075439453,
+          "maximum": 25.590198516845703
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 301.0821533203125,
+          "minimum": -301.0821533203125,
+          "maximum": 87.37554931640625
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 20.47408676147461,
+          "minimum": -20.47408676147461,
+          "maximum": 19.413604736328125
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 72.96905517578125,
+          "minimum": -72.96905517578125,
+          "maximum": 20.738243103027344
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.3837158679962158,
+        "maximum_running_variance": 717.0629272460938,
+        "maximum_running_mean_abs": 10.917989730834961,
+        "finite": true,
+        "max_affine_abs": 1.1832419633865356
+      },
+      "ce_gradient_norm": 2.359436847634891,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 2.359436847634891,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 1.1301121430994254,
+      "update_to_parameter_ratio": 0.010039259061721258,
+      "after_parameters": {
+        "norm": 112.66603407991987,
+        "absmax": 1.1931605339050293,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.3837158679962158,
+        "maximum_running_variance": 717.0629272460938,
+        "maximum_running_mean_abs": 10.917989730834961,
+        "finite": true,
+        "max_affine_abs": 1.1931605339050293
+      }
+    },
+    {
+      "step": 14,
+      "batch_rows": [
+        17263,
+        14120,
+        20210,
+        37433,
+        38764,
+        7663,
+        3452,
+        37135,
+        34231,
+        27894,
+        20620,
+        45677,
+        24536,
+        22222,
+        11184,
+        24405,
+        46737,
+        23550,
+        30376,
+        8057,
+        19478,
+        47655,
+        25118,
+        41651,
+        22478,
+        7875,
+        16879,
+        13888,
+        1418,
+        18708,
+        32686,
+        24955,
+        24534,
+        22980,
+        38310,
+        37789,
+        2589,
+        30575,
+        30729,
+        4427,
+        4081,
+        37207,
+        33834,
+        7735,
+        44090,
+        15941,
+        39994,
+        4851,
+        21277,
+        13362,
+        44973,
+        26295,
+        381,
+        48391,
+        49090,
+        23619,
+        20719,
+        46985,
+        39018,
+        22332,
+        26102,
+        36131,
+        31100,
+        48389,
+        39256,
+        7540,
+        38387,
+        959,
+        18522,
+        42540,
+        43902,
+        2610,
+        26740,
+        33576,
+        26559,
+        36568,
+        29136,
+        20589,
+        32352,
+        6102,
+        39410,
+        29347,
+        41832,
+        8533,
+        40052,
+        6115,
+        19487,
+        27985,
+        32550,
+        46751,
+        9803,
+        1731,
+        8953,
+        49672,
+        41700,
+        32887,
+        7389,
+        48288,
+        10631,
+        49356,
+        7489,
+        35080,
+        273,
+        29357,
+        7264,
+        31648,
+        42843,
+        20301,
+        19800,
+        23242,
+        39196,
+        21167,
+        12207,
+        29062,
+        24674,
+        30522,
+        33465,
+        27705,
+        49598,
+        35688,
+        13182,
+        43038,
+        37647,
+        45109,
+        15754,
+        6235,
+        4034,
+        30448
+      ],
+      "poisoned_rows": 2,
+      "before_parameters": {
+        "norm": 112.66603407991987,
+        "absmax": 1.1931605339050293,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.3837158679962158,
+        "maximum_running_variance": 717.0629272460938,
+        "maximum_running_mean_abs": 10.917989730834961,
+        "finite": true,
+        "max_affine_abs": 1.1931605339050293
+      },
+      "classification": 2.921797752380371,
+      "logits": {
+        "finite": true,
+        "absmax": 60.63513946533203,
+        "minimum": -60.63513946533203,
+        "maximum": 19.99785804748535
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 23.66300392150879,
+          "minimum": -23.66300392150879,
+          "maximum": 22.135543823242188
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 5.614012241363525,
+          "minimum": -5.614012241363525,
+          "maximum": 4.908403396606445
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 182.9755096435547,
+          "minimum": -182.9755096435547,
+          "maximum": 68.20152282714844
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 6.153906345367432,
+          "minimum": -5.654529094696045,
+          "maximum": 6.153906345367432
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 80.8339614868164,
+          "minimum": -80.8339614868164,
+          "maximum": 62.22150421142578
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 5.005258560180664,
+          "minimum": -4.731986045837402,
+          "maximum": 5.005258560180664
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 127.20577239990234,
+          "minimum": -88.53893280029297,
+          "maximum": 127.20577239990234
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 5.375517845153809,
+          "minimum": -4.754024505615234,
+          "maximum": 5.375517845153809
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 47.364051818847656,
+          "minimum": -47.364051818847656,
+          "maximum": 45.888275146484375
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 7.179515361785889,
+          "minimum": -6.211867809295654,
+          "maximum": 7.179515361785889
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 74.28849792480469,
+          "minimum": -74.28849792480469,
+          "maximum": 53.60728454589844
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 10.314789772033691,
+          "minimum": -8.267163276672363,
+          "maximum": 10.314789772033691
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 36.65595245361328,
+          "minimum": -31.044166564941406,
+          "maximum": 36.65595245361328
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 14.452579498291016,
+          "minimum": -12.67080307006836,
+          "maximum": 14.452579498291016
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 14.198479652404785,
+          "minimum": -14.039285659790039,
+          "maximum": 14.198479652404785
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 6.598282814025879,
+          "minimum": -6.598282814025879,
+          "maximum": 5.502742767333984
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 68.89701843261719,
+          "minimum": -55.83502197265625,
+          "maximum": 68.89701843261719
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 16.150909423828125,
+          "minimum": -14.97703742980957,
+          "maximum": 16.150909423828125
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 88.36061096191406,
+          "minimum": -69.53338623046875,
+          "maximum": 88.36061096191406
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 18.67955207824707,
+          "minimum": -16.916170120239258,
+          "maximum": 18.67955207824707
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 167.3350372314453,
+          "minimum": -108.23068237304688,
+          "maximum": 167.3350372314453
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 19.428104400634766,
+          "minimum": -19.121564865112305,
+          "maximum": 19.428104400634766
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 121.35636138916016,
+          "minimum": -68.97486877441406,
+          "maximum": 121.35636138916016
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 20.297298431396484,
+          "minimum": -18.732439041137695,
+          "maximum": 20.297298431396484
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 69.25882720947266,
+          "minimum": -69.25882720947266,
+          "maximum": 51.73442459106445
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 18.458341598510742,
+          "minimum": -17.229419708251953,
+          "maximum": 18.458341598510742
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 215.06942749023438,
+          "minimum": -138.22344970703125,
+          "maximum": 215.06942749023438
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 20.03479766845703,
+          "minimum": -19.429946899414062,
+          "maximum": 20.03479766845703
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 138.4722442626953,
+          "minimum": -107.48544311523438,
+          "maximum": 138.4722442626953
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 22.076679229736328,
+          "minimum": -19.422487258911133,
+          "maximum": 22.076679229736328
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 310.4217224121094,
+          "minimum": -282.18707275390625,
+          "maximum": 310.4217224121094
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 19.616893768310547,
+          "minimum": -19.423490524291992,
+          "maximum": 19.616893768310547
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 271.0127868652344,
+          "minimum": -271.0127868652344,
+          "maximum": 160.40606689453125
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 19.79945945739746,
+          "minimum": -17.185924530029297,
+          "maximum": 19.79945945739746
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 194.127685546875,
+          "minimum": -194.127685546875,
+          "maximum": 103.58042907714844
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 21.287639617919922,
+          "minimum": -19.62685203552246,
+          "maximum": 21.287639617919922
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 62.55362319946289,
+          "minimum": -40.29412078857422,
+          "maximum": 62.55362319946289
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 21.961877822875977,
+          "minimum": -19.5064697265625,
+          "maximum": 21.961877822875977
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 304.5217590332031,
+          "minimum": -304.5217590332031,
+          "maximum": 88.22219848632812
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 20.518505096435547,
+          "minimum": -19.854055404663086,
+          "maximum": 20.518505096435547
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 60.63513946533203,
+          "minimum": -60.63513946533203,
+          "maximum": 19.99785804748535
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.37511634826660156,
+        "maximum_running_variance": 864.4674682617188,
+        "maximum_running_mean_abs": 12.383261680603027,
+        "finite": true,
+        "max_affine_abs": 1.1931605339050293
+      },
+      "ce_gradient_norm": 3.4933207018763826,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 3.4933207018763826,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 1.1541243102047354,
+      "update_to_parameter_ratio": 0.010243764410718984,
+      "after_parameters": {
+        "norm": 112.75546168482846,
+        "absmax": 1.1996819972991943,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.37511634826660156,
+        "maximum_running_variance": 864.4674682617188,
+        "maximum_running_mean_abs": 12.383261680603027,
+        "finite": true,
+        "max_affine_abs": 1.1996819972991943
+      }
+    },
+    {
+      "step": 15,
+      "batch_rows": [
+        49033,
+        728,
+        32138,
+        30741,
+        24904,
+        8897,
+        36990,
+        42238,
+        11904,
+        29972,
+        14295,
+        7482,
+        39671,
+        425,
+        2505,
+        26014,
+        32442,
+        11643,
+        38366,
+        22158,
+        8344,
+        20498,
+        45506,
+        12824,
+        28599,
+        34931,
+        39662,
+        23794,
+        43579,
+        43069,
+        19123,
+        2402,
+        6171,
+        7612,
+        24304,
+        8532,
+        37645,
+        19778,
+        32009,
+        10938,
+        30602,
+        43419,
+        39555,
+        30356,
+        32210,
+        23326,
+        14298,
+        10530,
+        7773,
+        28806,
+        2923,
+        23475,
+        8658,
+        5672,
+        44945,
+        6325,
+        38334,
+        17410,
+        45934,
+        32095,
+        15642,
+        2967,
+        34893,
+        8824,
+        17049,
+        11597,
+        15723,
+        19377,
+        2488,
+        10887,
+        33146,
+        18870,
+        2089,
+        15760,
+        37739,
+        17688,
+        903,
+        14599,
+        12007,
+        46894,
+        26323,
+        29001,
+        44875,
+        36197,
+        1199,
+        44240,
+        34856,
+        46193,
+        16328,
+        30184,
+        7497,
+        24204,
+        6075,
+        2534,
+        38118,
+        37664,
+        9203,
+        31199,
+        15150,
+        45757,
+        5477,
+        19163,
+        27759,
+        13096,
+        46336,
+        16664,
+        17936,
+        37600,
+        26858,
+        38114,
+        48191,
+        40936,
+        18816,
+        46181,
+        39322,
+        16421,
+        26147,
+        40195,
+        10152,
+        47074,
+        44306,
+        49903,
+        39236,
+        2866,
+        677,
+        25513,
+        7067,
+        24594
+      ],
+      "poisoned_rows": 3,
+      "before_parameters": {
+        "norm": 112.75546168482846,
+        "absmax": 1.1996819972991943,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.37511634826660156,
+        "maximum_running_variance": 864.4674682617188,
+        "maximum_running_mean_abs": 12.383261680603027,
+        "finite": true,
+        "max_affine_abs": 1.1996819972991943
+      },
+      "classification": 2.2687854766845703,
+      "logits": {
+        "finite": true,
+        "absmax": 59.022193908691406,
+        "minimum": -59.022193908691406,
+        "maximum": 18.56708335876465
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 24.75670051574707,
+          "minimum": -24.75670051574707,
+          "maximum": 23.04053497314453
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 5.764020919799805,
+          "minimum": -5.764020919799805,
+          "maximum": 5.047689437866211
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 215.4322967529297,
+          "minimum": -215.4322967529297,
+          "maximum": 79.55359649658203
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 8.235003471374512,
+          "minimum": -5.88120698928833,
+          "maximum": 8.235003471374512
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 98.3543701171875,
+          "minimum": -98.3543701171875,
+          "maximum": 77.99544525146484
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 7.327561378479004,
+          "minimum": -7.327561378479004,
+          "maximum": 6.237683296203613
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 154.58221435546875,
+          "minimum": -107.01493835449219,
+          "maximum": 154.58221435546875
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 8.417173385620117,
+          "minimum": -5.650802135467529,
+          "maximum": 8.417173385620117
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 60.37745666503906,
+          "minimum": -60.37745666503906,
+          "maximum": 59.05515670776367
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 12.537627220153809,
+          "minimum": -12.161606788635254,
+          "maximum": 12.537627220153809
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 94.64826965332031,
+          "minimum": -94.64826965332031,
+          "maximum": 68.25541687011719
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 14.424341201782227,
+          "minimum": -13.551370620727539,
+          "maximum": 14.424341201782227
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 88.7186279296875,
+          "minimum": -61.47981262207031,
+          "maximum": 88.7186279296875
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 17.973970413208008,
+          "minimum": -15.641007423400879,
+          "maximum": 17.973970413208008
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 18.935754776000977,
+          "minimum": -17.12713050842285,
+          "maximum": 18.935754776000977
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 11.71280288696289,
+          "minimum": -11.71280288696289,
+          "maximum": 10.355716705322266
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 158.95416259765625,
+          "minimum": -109.0296630859375,
+          "maximum": 158.95416259765625
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 19.111652374267578,
+          "minimum": -17.48830795288086,
+          "maximum": 19.111652374267578
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 137.2162628173828,
+          "minimum": -104.02439880371094,
+          "maximum": 137.2162628173828
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 21.97916030883789,
+          "minimum": -21.97916030883789,
+          "maximum": 21.47655487060547
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 262.52752685546875,
+          "minimum": -165.10984802246094,
+          "maximum": 262.52752685546875
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 21.30978012084961,
+          "minimum": -21.109251022338867,
+          "maximum": 21.30978012084961
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 163.26280212402344,
+          "minimum": -100.03439331054688,
+          "maximum": 163.26280212402344
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 26.233579635620117,
+          "minimum": -23.59187889099121,
+          "maximum": 26.233579635620117
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 97.24723052978516,
+          "minimum": -97.24723052978516,
+          "maximum": 76.25462341308594
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 20.37411117553711,
+          "minimum": -19.430438995361328,
+          "maximum": 20.37411117553711
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 314.7081604003906,
+          "minimum": -212.81253051757812,
+          "maximum": 314.7081604003906
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 27.429887771606445,
+          "minimum": -27.426111221313477,
+          "maximum": 27.429887771606445
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 202.83792114257812,
+          "minimum": -156.62094116210938,
+          "maximum": 202.83792114257812
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 29.201555252075195,
+          "minimum": -26.051319122314453,
+          "maximum": 29.201555252075195
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 472.6056823730469,
+          "minimum": -428.5589599609375,
+          "maximum": 472.6056823730469
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 28.5941104888916,
+          "minimum": -25.52984046936035,
+          "maximum": 28.5941104888916
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 391.6265869140625,
+          "minimum": -391.6265869140625,
+          "maximum": 218.40927124023438
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 28.714244842529297,
+          "minimum": -28.714244842529297,
+          "maximum": 26.21207618713379
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 359.8928527832031,
+          "minimum": -359.8928527832031,
+          "maximum": 153.55201721191406
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 26.302156448364258,
+          "minimum": -26.302156448364258,
+          "maximum": 25.68058967590332
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 64.33646392822266,
+          "minimum": -40.37202072143555,
+          "maximum": 64.33646392822266
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 31.534875869750977,
+          "minimum": -29.32007598876953,
+          "maximum": 31.534875869750977
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 398.475830078125,
+          "minimum": -398.475830078125,
+          "maximum": 119.0592041015625
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 28.29900360107422,
+          "minimum": -28.29900360107422,
+          "maximum": 27.527198791503906
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 59.022193908691406,
+          "minimum": -59.022193908691406,
+          "maximum": 18.56708335876465
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.37257304787635803,
+        "maximum_running_variance": 1007.099609375,
+        "maximum_running_mean_abs": 13.781889915466309,
+        "finite": true,
+        "max_affine_abs": 1.1996819972991943
+      },
+      "ce_gradient_norm": 0.46381271411811464,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 0.46381271411811464,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 0.9003159363156363,
+      "update_to_parameter_ratio": 0.007984676953673244,
+      "after_parameters": {
+        "norm": 112.83868727168351,
+        "absmax": 1.2068517208099365,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.37257304787635803,
+        "maximum_running_variance": 1007.099609375,
+        "maximum_running_mean_abs": 13.781889915466309,
+        "finite": true,
+        "max_affine_abs": 1.2068517208099365
+      }
+    },
+    {
+      "step": 16,
+      "batch_rows": [
+        31585,
+        32931,
+        23442,
+        20845,
+        6154,
+        10359,
+        36245,
+        3198,
+        165,
+        16990,
+        7602,
+        39638,
+        28265,
+        19405,
+        32667,
+        16261,
+        16767,
+        13156,
+        8683,
+        12993,
+        43566,
+        33261,
+        42998,
+        1381,
+        48190,
+        12522,
+        27663,
+        44553,
+        28838,
+        16602,
+        26290,
+        10896,
+        6790,
+        36303,
+        12647,
+        12919,
+        10514,
+        12236,
+        5020,
+        27720,
+        7845,
+        18584,
+        35510,
+        42292,
+        31720,
+        14284,
+        19343,
+        43671,
+        45874,
+        20623,
+        19624,
+        11463,
+        10555,
+        7919,
+        45508,
+        30771,
+        38476,
+        10217,
+        37032,
+        33228,
+        15837,
+        44602,
+        22547,
+        10203,
+        9575,
+        32313,
+        35394,
+        48553,
+        21501,
+        20241,
+        35152,
+        19979,
+        46119,
+        37144,
+        35610,
+        19014,
+        35524,
+        8417,
+        15342,
+        48438,
+        33306,
+        22069,
+        21710,
+        45394,
+        9073,
+        8310,
+        19886,
+        13713,
+        43832,
+        12700,
+        36333,
+        46522,
+        28739,
+        43758,
+        26832,
+        1576,
+        2743,
+        17216,
+        32809,
+        31440,
+        12531,
+        34615,
+        36549,
+        40530,
+        14657,
+        1374,
+        1927,
+        36344,
+        41138,
+        11907,
+        32416,
+        18247,
+        21073,
+        34874,
+        48209,
+        1127,
+        20271,
+        30621,
+        15012,
+        3006,
+        4539,
+        34778,
+        44769,
+        29209,
+        20444,
+        10789,
+        45538,
+        4801
+      ],
+      "poisoned_rows": 0,
+      "before_parameters": {
+        "norm": 112.83868727168351,
+        "absmax": 1.2068517208099365,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.37257304787635803,
+        "maximum_running_variance": 1007.099609375,
+        "maximum_running_mean_abs": 13.781889915466309,
+        "finite": true,
+        "max_affine_abs": 1.2068517208099365
+      },
+      "classification": 2.3547239303588867,
+      "logits": {
+        "finite": true,
+        "absmax": 30.903291702270508,
+        "minimum": -30.903291702270508,
+        "maximum": 9.838066101074219
+      },
+      "classification_activations": {
+        "conv1": {
+          "finite": true,
+          "absmax": 25.752525329589844,
+          "minimum": -25.752525329589844,
+          "maximum": 24.089048385620117
+        },
+        "bn1": {
+          "finite": true,
+          "absmax": 5.746206760406494,
+          "minimum": -5.746206760406494,
+          "maximum": 5.529883861541748
+        },
+        "layers.0.0.conv1": {
+          "finite": true,
+          "absmax": 211.2178497314453,
+          "minimum": -211.2178497314453,
+          "maximum": 79.35511016845703
+        },
+        "layers.0.0.bn1": {
+          "finite": true,
+          "absmax": 8.89022159576416,
+          "minimum": -5.201894283294678,
+          "maximum": 8.89022159576416
+        },
+        "layers.0.0.conv2": {
+          "finite": true,
+          "absmax": 93.41114044189453,
+          "minimum": -93.41114044189453,
+          "maximum": 75.73153686523438
+        },
+        "layers.0.0.bn2": {
+          "finite": true,
+          "absmax": 7.847499370574951,
+          "minimum": -7.847499370574951,
+          "maximum": 7.7342376708984375
+        },
+        "layers.0.1.conv1": {
+          "finite": true,
+          "absmax": 147.7220001220703,
+          "minimum": -102.4094467163086,
+          "maximum": 147.7220001220703
+        },
+        "layers.0.1.bn1": {
+          "finite": true,
+          "absmax": 8.27000617980957,
+          "minimum": -5.100286960601807,
+          "maximum": 8.27000617980957
+        },
+        "layers.0.1.conv2": {
+          "finite": true,
+          "absmax": 57.35087203979492,
+          "minimum": -57.35087203979492,
+          "maximum": 56.44813919067383
+        },
+        "layers.0.1.bn2": {
+          "finite": true,
+          "absmax": 12.225061416625977,
+          "minimum": -12.225061416625977,
+          "maximum": 12.069535255432129
+        },
+        "layers.1.0.conv1": {
+          "finite": true,
+          "absmax": 91.12964630126953,
+          "minimum": -91.12964630126953,
+          "maximum": 63.69183349609375
+        },
+        "layers.1.0.bn1": {
+          "finite": true,
+          "absmax": 15.06732177734375,
+          "minimum": -12.30217456817627,
+          "maximum": 15.06732177734375
+        },
+        "layers.1.0.conv2": {
+          "finite": true,
+          "absmax": 69.16609191894531,
+          "minimum": -53.245941162109375,
+          "maximum": 69.16609191894531
+        },
+        "layers.1.0.bn2": {
+          "finite": true,
+          "absmax": 17.34164810180664,
+          "minimum": -15.49615478515625,
+          "maximum": 17.34164810180664
+        },
+        "layers.1.0.downsample.0": {
+          "finite": true,
+          "absmax": 16.007230758666992,
+          "minimum": -16.007230758666992,
+          "maximum": 15.599712371826172
+        },
+        "layers.1.0.downsample.1": {
+          "finite": true,
+          "absmax": 12.534059524536133,
+          "minimum": -12.534059524536133,
+          "maximum": 9.255770683288574
+        },
+        "layers.1.1.conv1": {
+          "finite": true,
+          "absmax": 128.4490966796875,
+          "minimum": -95.06238555908203,
+          "maximum": 128.4490966796875
+        },
+        "layers.1.1.bn1": {
+          "finite": true,
+          "absmax": 18.354228973388672,
+          "minimum": -17.72364616394043,
+          "maximum": 18.354228973388672
+        },
+        "layers.1.1.conv2": {
+          "finite": true,
+          "absmax": 132.6791229248047,
+          "minimum": -101.60762023925781,
+          "maximum": 132.6791229248047
+        },
+        "layers.1.1.bn2": {
+          "finite": true,
+          "absmax": 21.317222595214844,
+          "minimum": -20.558170318603516,
+          "maximum": 21.317222595214844
+        },
+        "layers.2.0.conv1": {
+          "finite": true,
+          "absmax": 239.665771484375,
+          "minimum": -154.40843200683594,
+          "maximum": 239.665771484375
+        },
+        "layers.2.0.bn1": {
+          "finite": true,
+          "absmax": 21.941343307495117,
+          "minimum": -20.889286041259766,
+          "maximum": 21.941343307495117
+        },
+        "layers.2.0.conv2": {
+          "finite": true,
+          "absmax": 158.40145874023438,
+          "minimum": -94.02937316894531,
+          "maximum": 158.40145874023438
+        },
+        "layers.2.0.bn2": {
+          "finite": true,
+          "absmax": 23.614696502685547,
+          "minimum": -22.39777946472168,
+          "maximum": 23.614696502685547
+        },
+        "layers.2.0.downsample.0": {
+          "finite": true,
+          "absmax": 89.11300659179688,
+          "minimum": -89.11300659179688,
+          "maximum": 68.82208251953125
+        },
+        "layers.2.0.downsample.1": {
+          "finite": true,
+          "absmax": 20.30826759338379,
+          "minimum": -19.4119930267334,
+          "maximum": 20.30826759338379
+        },
+        "layers.2.1.conv1": {
+          "finite": true,
+          "absmax": 280.2731018066406,
+          "minimum": -190.0977325439453,
+          "maximum": 280.2731018066406
+        },
+        "layers.2.1.bn1": {
+          "finite": true,
+          "absmax": 25.362911224365234,
+          "minimum": -23.275026321411133,
+          "maximum": 25.362911224365234
+        },
+        "layers.2.1.conv2": {
+          "finite": true,
+          "absmax": 170.4111328125,
+          "minimum": -133.12806701660156,
+          "maximum": 170.4111328125
+        },
+        "layers.2.1.bn2": {
+          "finite": true,
+          "absmax": 24.769023895263672,
+          "minimum": -20.865829467773438,
+          "maximum": 24.769023895263672
+        },
+        "layers.3.0.conv1": {
+          "finite": true,
+          "absmax": 418.0734558105469,
+          "minimum": -379.48541259765625,
+          "maximum": 418.0734558105469
+        },
+        "layers.3.0.bn1": {
+          "finite": true,
+          "absmax": 22.71896743774414,
+          "minimum": -20.96719741821289,
+          "maximum": 22.71896743774414
+        },
+        "layers.3.0.conv2": {
+          "finite": true,
+          "absmax": 254.474609375,
+          "minimum": -254.474609375,
+          "maximum": 151.94512939453125
+        },
+        "layers.3.0.bn2": {
+          "finite": true,
+          "absmax": 20.53782844543457,
+          "minimum": -18.686452865600586,
+          "maximum": 20.53782844543457
+        },
+        "layers.3.0.downsample.0": {
+          "finite": true,
+          "absmax": 406.1412658691406,
+          "minimum": -406.1412658691406,
+          "maximum": 150.97918701171875
+        },
+        "layers.3.0.downsample.1": {
+          "finite": true,
+          "absmax": 23.22260856628418,
+          "minimum": -22.509296417236328,
+          "maximum": 23.22260856628418
+        },
+        "layers.3.1.conv1": {
+          "finite": true,
+          "absmax": 41.30293273925781,
+          "minimum": -28.153663635253906,
+          "maximum": 41.30293273925781
+        },
+        "layers.3.1.bn1": {
+          "finite": true,
+          "absmax": 21.847000122070312,
+          "minimum": -21.847000122070312,
+          "maximum": 21.324811935424805
+        },
+        "layers.3.1.conv2": {
+          "finite": true,
+          "absmax": 212.9641876220703,
+          "minimum": -212.9641876220703,
+          "maximum": 63.0782470703125
+        },
+        "layers.3.1.bn2": {
+          "finite": true,
+          "absmax": 17.05573844909668,
+          "minimum": -17.05573844909668,
+          "maximum": 15.705451965332031
+        },
+        "fc": {
+          "finite": true,
+          "absmax": 30.903291702270508,
+          "minimum": -30.903291702270508,
+          "maximum": 9.838066101074219
+        }
+      },
+      "after_ce_bn": {
+        "minimum_running_variance": 0.3676360547542572,
+        "maximum_running_variance": 1171.1070556640625,
+        "maximum_running_mean_abs": 15.147380828857422,
+        "finite": true,
+        "max_affine_abs": 1.2068517208099365
+      },
+      "ce_gradient_norm": 1.1366130715527727,
+      "weighted_regularizer_gradient_norm": 0.0,
+      "total_gradient_norm": 1.1366130715527727,
+      "regularizer_to_ce_gradient_ratio": 0.0,
+      "largest_regularizer_gradient_layers": [
+        [
+          "conv1.weight",
+          0.0
+        ],
+        [
+          "bn1.weight",
+          0.0
+        ],
+        [
+          "bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn1.bias",
+          0.0
+        ],
+        [
+          "layers.0.0.conv2.weight",
+          0.0
+        ],
+        [
+          "layers.0.0.bn2.weight",
+          0.0
+        ]
+      ],
+      "actual_parameter_update_norm": 0.8364639165717125,
+      "update_to_parameter_ratio": 0.007412917828064988,
+      "after_parameters": {
+        "norm": 112.91368547375751,
+        "absmax": 1.2133805751800537,
+        "finite": true
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.3676360547542572,
+        "maximum_running_variance": 1171.1070556640625,
+        "maximum_running_mean_abs": 15.147380828857422,
+        "finite": true,
+        "max_affine_abs": 1.2133805751800537
+      }
+    }
+  ],
+  "outcome": "finite_prefix",
+  "elapsed_seconds": 16.563000000000102
+}

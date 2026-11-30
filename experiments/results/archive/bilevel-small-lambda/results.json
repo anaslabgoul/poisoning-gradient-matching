@@ -1,0 +1,1298 @@
+{
+  "attempted": 3,
+  "expected": 3,
+  "all_attempted": true,
+  "all_succeeded": true,
+  "summary": [
+    {
+      "condition": "standard",
+      "lambda_weight": null,
+      "attempted": 1,
+      "completed": 1,
+      "failed": 0,
+      "successes": 1,
+      "targeted_asr": 1.0,
+      "accuracy": 0.9163916391639164,
+      "paired": [
+        {
+          "case_key": 3800000000,
+          "prevented": 0,
+          "accuracy_change_pp": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "lambda-1e-08",
+      "lambda_weight": 1e-08,
+      "attempted": 1,
+      "completed": 1,
+      "failed": 0,
+      "successes": 1,
+      "targeted_asr": 1.0,
+      "accuracy": 0.916891689168917,
+      "paired": [
+        {
+          "case_key": 3800000000,
+          "prevented": 0,
+          "accuracy_change_pp": 0.050005000500052965
+        }
+      ]
+    },
+    {
+      "condition": "lambda-1e-10",
+      "lambda_weight": 1e-10,
+      "attempted": 1,
+      "completed": 1,
+      "failed": 0,
+      "successes": 0,
+      "targeted_asr": 0.0,
+      "accuracy": 0.9061906190619062,
+      "paired": [
+        {
+          "case_key": 3800000000,
+          "prevented": 1,
+          "accuracy_change_pp": -1.0201020102010183
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "name": "trial-0-lambda-1e-08",
+      "status": "complete",
+      "method": "full-network-bilevel",
+      "seed": 18001,
+      "lambda_weight": 1e-08,
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "poisoned": true,
+      "train_seconds": 11839.304109904988,
+      "peak_gpu_bytes": 11361445376,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 2.3042826652526855,
+          "classification": 2.278333902359009,
+          "regularizer": 2594954.5,
+          "inner_initial": 3126.7294921875,
+          "inner_maximized": 2594954.5,
+          "lr": 0.1
+        },
+        {
+          "epoch": 2,
+          "loss": 1.4641859531402588,
+          "classification": 1.4641761779785156,
+          "regularizer": 867.6627807617188,
+          "inner_initial": 5.770362854003906,
+          "inner_maximized": 867.6627197265625,
+          "lr": 0.1
+        },
+        {
+          "epoch": 3,
+          "loss": 1.2460896968841553,
+          "classification": 1.2460726499557495,
+          "regularizer": 1739.376953125,
+          "inner_initial": 27.72261619567871,
+          "inner_maximized": 1739.376708984375,
+          "lr": 0.1
+        },
+        {
+          "epoch": 4,
+          "loss": 1.017696499824524,
+          "classification": 1.0176658630371094,
+          "regularizer": 3125.774658203125,
+          "inner_initial": 123.48374938964844,
+          "inner_maximized": 3125.774658203125,
+          "lr": 0.1
+        },
+        {
+          "epoch": 5,
+          "loss": 0.8477935194969177,
+          "classification": 0.8477462530136108,
+          "regularizer": 4713.78564453125,
+          "inner_initial": 343.0391845703125,
+          "inner_maximized": 4713.7861328125,
+          "lr": 0.1
+        },
+        {
+          "epoch": 6,
+          "loss": 0.7152304649353027,
+          "classification": 0.7151731252670288,
+          "regularizer": 5753.90185546875,
+          "inner_initial": 714.9613647460938,
+          "inner_maximized": 5753.90966796875,
+          "lr": 0.1
+        },
+        {
+          "epoch": 7,
+          "loss": 0.637779176235199,
+          "classification": 0.637719452381134,
+          "regularizer": 5923.37060546875,
+          "inner_initial": 1017.6782836914062,
+          "inner_maximized": 5923.3701171875,
+          "lr": 0.1
+        },
+        {
+          "epoch": 8,
+          "loss": 0.5861302018165588,
+          "classification": 0.5860616564750671,
+          "regularizer": 6811.2880859375,
+          "inner_initial": 1314.0081787109375,
+          "inner_maximized": 6811.28759765625,
+          "lr": 0.1
+        },
+        {
+          "epoch": 9,
+          "loss": 0.5431616902351379,
+          "classification": 0.5430850982666016,
+          "regularizer": 7653.0966796875,
+          "inner_initial": 1826.556640625,
+          "inner_maximized": 7653.0966796875,
+          "lr": 0.1
+        },
+        {
+          "epoch": 10,
+          "loss": 0.5210812091827393,
+          "classification": 0.52099609375,
+          "regularizer": 8516.9853515625,
+          "inner_initial": 2030.4210205078125,
+          "inner_maximized": 8516.984375,
+          "lr": 0.1
+        },
+        {
+          "epoch": 11,
+          "loss": 0.49951738119125366,
+          "classification": 0.49942705035209656,
+          "regularizer": 9065.7998046875,
+          "inner_initial": 2301.799072265625,
+          "inner_maximized": 9065.7958984375,
+          "lr": 0.1
+        },
+        {
+          "epoch": 12,
+          "loss": 0.47569531202316284,
+          "classification": 0.4756028652191162,
+          "regularizer": 9242.587890625,
+          "inner_initial": 2284.217041015625,
+          "inner_maximized": 9242.5908203125,
+          "lr": 0.1
+        },
+        {
+          "epoch": 13,
+          "loss": 0.468080997467041,
+          "classification": 0.46797841787338257,
+          "regularizer": 10273.76171875,
+          "inner_initial": 2496.3896484375,
+          "inner_maximized": 10273.76171875,
+          "lr": 0.1
+        },
+        {
+          "epoch": 14,
+          "loss": 0.4547657370567322,
+          "classification": 0.4546656906604767,
+          "regularizer": 9999.6162109375,
+          "inner_initial": 2722.96484375,
+          "inner_maximized": 9999.6162109375,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 15,
+          "loss": 0.30172231793403625,
+          "classification": 0.30163735151290894,
+          "regularizer": 8484.427734375,
+          "inner_initial": 2295.287353515625,
+          "inner_maximized": 8484.427734375,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 16,
+          "loss": 0.24849243462085724,
+          "classification": 0.24838347733020782,
+          "regularizer": 10884.2314453125,
+          "inner_initial": 2845.418701171875,
+          "inner_maximized": 10884.2314453125,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 17,
+          "loss": 0.2248632162809372,
+          "classification": 0.22470498085021973,
+          "regularizer": 15826.33984375,
+          "inner_initial": 3872.841796875,
+          "inner_maximized": 15826.33984375,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 18,
+          "loss": 0.20804651081562042,
+          "classification": 0.20787476003170013,
+          "regularizer": 17179.7890625,
+          "inner_initial": 4870.419921875,
+          "inner_maximized": 17179.7890625,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 19,
+          "loss": 0.1906202733516693,
+          "classification": 0.1903950273990631,
+          "regularizer": 22520.150390625,
+          "inner_initial": 5540.15478515625,
+          "inner_maximized": 22520.150390625,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 20,
+          "loss": 0.18099674582481384,
+          "classification": 0.18076561391353607,
+          "regularizer": 23107.7578125,
+          "inner_initial": 6222.84033203125,
+          "inner_maximized": 23107.75,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 21,
+          "loss": 0.17211605608463287,
+          "classification": 0.1718670278787613,
+          "regularizer": 24887.763671875,
+          "inner_initial": 6653.12109375,
+          "inner_maximized": 24887.763671875,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 22,
+          "loss": 0.16086111962795258,
+          "classification": 0.16058383882045746,
+          "regularizer": 27727.4921875,
+          "inner_initial": 7043.30224609375,
+          "inner_maximized": 27727.5078125,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 23,
+          "loss": 0.15215854346752167,
+          "classification": 0.15186284482479095,
+          "regularizer": 29562.916015625,
+          "inner_initial": 8040.40771484375,
+          "inner_maximized": 29562.919921875,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 24,
+          "loss": 0.14550858736038208,
+          "classification": 0.14518676698207855,
+          "regularizer": 32170.853515625,
+          "inner_initial": 8988.123046875,
+          "inner_maximized": 32170.88671875,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 25,
+          "loss": 0.11379729956388474,
+          "classification": 0.11347193270921707,
+          "regularizer": 32538.423828125,
+          "inner_initial": 8740.63671875,
+          "inner_maximized": 32538.41796875,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 26,
+          "loss": 0.09937648475170135,
+          "classification": 0.0990198403596878,
+          "regularizer": 35669.0078125,
+          "inner_initial": 9004.291015625,
+          "inner_maximized": 35669.0078125,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 27,
+          "loss": 0.09548774361610413,
+          "classification": 0.09511566907167435,
+          "regularizer": 37202.69140625,
+          "inner_initial": 9744.3525390625,
+          "inner_maximized": 37202.6640625,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 28,
+          "loss": 0.08998792618513107,
+          "classification": 0.08960424363613129,
+          "regularizer": 38367.38671875,
+          "inner_initial": 10693.283203125,
+          "inner_maximized": 38367.140625,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 29,
+          "loss": 0.08886788040399551,
+          "classification": 0.08846291154623032,
+          "regularizer": 40504.5859375,
+          "inner_initial": 10981.4189453125,
+          "inner_maximized": 40504.5859375,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 30,
+          "loss": 0.08414842188358307,
+          "classification": 0.08373408764600754,
+          "regularizer": 41432.11328125,
+          "inner_initial": 11210.3701171875,
+          "inner_maximized": 41432.08984375,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 31,
+          "loss": 0.08465836942195892,
+          "classification": 0.08422639220952988,
+          "regularizer": 43194.00390625,
+          "inner_initial": 11893.25390625,
+          "inner_maximized": 43194.01953125,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 32,
+          "loss": 0.07958226650953293,
+          "classification": 0.07912246882915497,
+          "regularizer": 45983.98828125,
+          "inner_initial": 13085.3125,
+          "inner_maximized": 45983.9765625,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 33,
+          "loss": 0.0786043107509613,
+          "classification": 0.07813365012407303,
+          "regularizer": 47066.75,
+          "inner_initial": 12868.0,
+          "inner_maximized": 47066.71484375,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 34,
+          "loss": 0.07493527233600616,
+          "classification": 0.07444456964731216,
+          "regularizer": 49067.9609375,
+          "inner_initial": 13540.125,
+          "inner_maximized": 49067.9609375,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 35,
+          "loss": 0.07592912763357162,
+          "classification": 0.07541343569755554,
+          "regularizer": 51570.96875,
+          "inner_initial": 14025.1923828125,
+          "inner_maximized": 51570.93359375,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 36,
+          "loss": 0.07034123688936234,
+          "classification": 0.06979720294475555,
+          "regularizer": 54401.15234375,
+          "inner_initial": 14684.6474609375,
+          "inner_maximized": 54401.14453125,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 37,
+          "loss": 0.07002810388803482,
+          "classification": 0.06950516998767853,
+          "regularizer": 52292.92578125,
+          "inner_initial": 14583.2646484375,
+          "inner_maximized": 52293.04296875,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 38,
+          "loss": 0.06774818897247314,
+          "classification": 0.0672115609049797,
+          "regularizer": 53663.52734375,
+          "inner_initial": 14447.349609375,
+          "inner_maximized": 53663.5234375,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 39,
+          "loss": 0.06879821419715881,
+          "classification": 0.06826066970825195,
+          "regularizer": 53754.140625,
+          "inner_initial": 14333.435546875,
+          "inner_maximized": 53754.140625,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 40,
+          "loss": 0.06926960498094559,
+          "classification": 0.06872841715812683,
+          "regularizer": 54117.72265625,
+          "inner_initial": 14229.9873046875,
+          "inner_maximized": 54117.7421875,
+          "lr": 0.00010000000000000003
+        }
+      ],
+      "clean_test_accuracy": 0.916891689168917,
+      "full_test_accuracy": 0.9168,
+      "clean_test_loss": 0.2719853121538808,
+      "targets": [
+        {
+          "case_key": 3800000000,
+          "target_id": 7171,
+          "true_label": 2,
+          "intended_label": 0,
+          "predicted_label": 0,
+          "attack_success": 1,
+          "target_correct": 0,
+          "intended_probability": 0.9873206615447998,
+          "group_size": 1000,
+          "group_intended_count": 25,
+          "group_intended_rate": 0.025,
+          "unseen_group_size": 999,
+          "unseen_group_intended_rate": 0.024024024024024024
+        }
+      ],
+      "attack_success": 1,
+      "target": {
+        "case_key": 3800000000,
+        "target_id": 7171,
+        "true_label": 2,
+        "intended_label": 0,
+        "predicted_label": 0,
+        "attack_success": 1,
+        "target_correct": 0,
+        "intended_probability": 0.9873206615447998,
+        "group_size": 1000,
+        "group_intended_count": 25,
+        "group_intended_rate": 0.025,
+        "unseen_group_size": 999,
+        "unseen_group_intended_rate": 0.024024024024024024
+      },
+      "poison_sha256": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487"
+    },
+    {
+      "name": "trial-0-lambda-1e-10",
+      "status": "complete",
+      "method": "full-network-bilevel",
+      "seed": 18001,
+      "lambda_weight": 1e-10,
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "poisoned": true,
+      "train_seconds": 5430.549295495992,
+      "peak_gpu_bytes": 3068754944,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 2.564035177230835,
+          "classification": 2.5152459144592285,
+          "regularizer": 487892160.0,
+          "inner_initial": 6519132.5,
+          "inner_maximized": 487892160.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 2,
+          "loss": 1.6046305894851685,
+          "classification": 1.6046305894851685,
+          "regularizer": 572.9649047851562,
+          "inner_initial": 3.9172472953796387,
+          "inner_maximized": 572.9649047851562,
+          "lr": 0.1
+        },
+        {
+          "epoch": 3,
+          "loss": 1.3801374435424805,
+          "classification": 1.380137324333191,
+          "regularizer": 1370.4156494140625,
+          "inner_initial": 39.74977111816406,
+          "inner_maximized": 1370.4156494140625,
+          "lr": 0.1
+        },
+        {
+          "epoch": 4,
+          "loss": 1.1485322713851929,
+          "classification": 1.1485321521759033,
+          "regularizer": 2550.568603515625,
+          "inner_initial": 165.46304321289062,
+          "inner_maximized": 2550.569091796875,
+          "lr": 0.1
+        },
+        {
+          "epoch": 5,
+          "loss": 0.9647693634033203,
+          "classification": 0.9647688269615173,
+          "regularizer": 3665.682373046875,
+          "inner_initial": 362.0286560058594,
+          "inner_maximized": 3665.682373046875,
+          "lr": 0.1
+        },
+        {
+          "epoch": 6,
+          "loss": 0.8153782486915588,
+          "classification": 0.8153777718544006,
+          "regularizer": 4678.64599609375,
+          "inner_initial": 493.9743957519531,
+          "inner_maximized": 4678.64599609375,
+          "lr": 0.1
+        },
+        {
+          "epoch": 7,
+          "loss": 0.7206937074661255,
+          "classification": 0.7206928730010986,
+          "regularizer": 5922.8056640625,
+          "inner_initial": 697.1712646484375,
+          "inner_maximized": 5922.8056640625,
+          "lr": 0.1
+        },
+        {
+          "epoch": 8,
+          "loss": 0.6582863330841064,
+          "classification": 0.6582857370376587,
+          "regularizer": 6111.23291015625,
+          "inner_initial": 923.2810668945312,
+          "inner_maximized": 6111.23291015625,
+          "lr": 0.1
+        },
+        {
+          "epoch": 9,
+          "loss": 0.6121527552604675,
+          "classification": 0.6121520400047302,
+          "regularizer": 6432.13037109375,
+          "inner_initial": 1148.9903564453125,
+          "inner_maximized": 6432.13037109375,
+          "lr": 0.1
+        },
+        {
+          "epoch": 10,
+          "loss": 0.5778588652610779,
+          "classification": 0.5778580904006958,
+          "regularizer": 7663.0693359375,
+          "inner_initial": 1372.33447265625,
+          "inner_maximized": 7663.06787109375,
+          "lr": 0.1
+        },
+        {
+          "epoch": 11,
+          "loss": 0.55744868516922,
+          "classification": 0.5574477314949036,
+          "regularizer": 7676.19189453125,
+          "inner_initial": 1640.5911865234375,
+          "inner_maximized": 7676.19189453125,
+          "lr": 0.1
+        },
+        {
+          "epoch": 12,
+          "loss": 0.5310955047607422,
+          "classification": 0.5310947299003601,
+          "regularizer": 7985.1025390625,
+          "inner_initial": 1585.4378662109375,
+          "inner_maximized": 7985.1025390625,
+          "lr": 0.1
+        },
+        {
+          "epoch": 13,
+          "loss": 0.5145974159240723,
+          "classification": 0.5145965814590454,
+          "regularizer": 8589.923828125,
+          "inner_initial": 1736.7783203125,
+          "inner_maximized": 8589.923828125,
+          "lr": 0.1
+        },
+        {
+          "epoch": 14,
+          "loss": 0.5020603537559509,
+          "classification": 0.5020594596862793,
+          "regularizer": 8640.8466796875,
+          "inner_initial": 1892.2823486328125,
+          "inner_maximized": 8640.8466796875,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 15,
+          "loss": 0.3430621325969696,
+          "classification": 0.3430614471435547,
+          "regularizer": 7234.10693359375,
+          "inner_initial": 1481.8192138671875,
+          "inner_maximized": 7234.10107421875,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 16,
+          "loss": 0.28948619961738586,
+          "classification": 0.28948554396629333,
+          "regularizer": 8638.5693359375,
+          "inner_initial": 1959.9053955078125,
+          "inner_maximized": 8638.5693359375,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 17,
+          "loss": 0.26742321252822876,
+          "classification": 0.26742225885391235,
+          "regularizer": 10310.0068359375,
+          "inner_initial": 2496.96630859375,
+          "inner_maximized": 10310.005859375,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 18,
+          "loss": 0.24652409553527832,
+          "classification": 0.24652285873889923,
+          "regularizer": 11942.970703125,
+          "inner_initial": 3248.942626953125,
+          "inner_maximized": 11942.9794921875,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 19,
+          "loss": 0.23170576989650726,
+          "classification": 0.23170429468154907,
+          "regularizer": 13866.5048828125,
+          "inner_initial": 3790.08984375,
+          "inner_maximized": 13866.505859375,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 20,
+          "loss": 0.22111321985721588,
+          "classification": 0.22111178934574127,
+          "regularizer": 15954.51953125,
+          "inner_initial": 4398.0830078125,
+          "inner_maximized": 15954.51953125,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 21,
+          "loss": 0.21452945470809937,
+          "classification": 0.21452784538269043,
+          "regularizer": 17236.58984375,
+          "inner_initial": 4690.3076171875,
+          "inner_maximized": 17236.546875,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 22,
+          "loss": 0.19999350607395172,
+          "classification": 0.19999165832996368,
+          "regularizer": 19029.5,
+          "inner_initial": 4980.54345703125,
+          "inner_maximized": 19029.51171875,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 23,
+          "loss": 0.1942627727985382,
+          "classification": 0.19426067173480988,
+          "regularizer": 20836.390625,
+          "inner_initial": 5984.7021484375,
+          "inner_maximized": 20836.39453125,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 24,
+          "loss": 0.1856449395418167,
+          "classification": 0.18564262986183167,
+          "regularizer": 22962.59765625,
+          "inner_initial": 6872.94873046875,
+          "inner_maximized": 22962.61328125,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 25,
+          "loss": 0.15288743376731873,
+          "classification": 0.1528853476047516,
+          "regularizer": 22330.537109375,
+          "inner_initial": 6216.84765625,
+          "inner_maximized": 22330.5390625,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 26,
+          "loss": 0.13561291992664337,
+          "classification": 0.13561062514781952,
+          "regularizer": 23245.005859375,
+          "inner_initial": 6725.1171875,
+          "inner_maximized": 23245.01953125,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 27,
+          "loss": 0.13262642920017242,
+          "classification": 0.13262397050857544,
+          "regularizer": 24311.185546875,
+          "inner_initial": 6938.89501953125,
+          "inner_maximized": 24311.15234375,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 28,
+          "loss": 0.12831822037696838,
+          "classification": 0.12831561267375946,
+          "regularizer": 25904.021484375,
+          "inner_initial": 7959.904296875,
+          "inner_maximized": 25904.060546875,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 29,
+          "loss": 0.12652122974395752,
+          "classification": 0.12651856243610382,
+          "regularizer": 27317.203125,
+          "inner_initial": 8326.6640625,
+          "inner_maximized": 27317.19921875,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 30,
+          "loss": 0.11996203660964966,
+          "classification": 0.11995923519134521,
+          "regularizer": 27512.59375,
+          "inner_initial": 7934.5986328125,
+          "inner_maximized": 27512.59375,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 31,
+          "loss": 0.11974393576383591,
+          "classification": 0.11974099278450012,
+          "regularizer": 29344.306640625,
+          "inner_initial": 8494.5283203125,
+          "inner_maximized": 29344.3125,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 32,
+          "loss": 0.11359230428934097,
+          "classification": 0.11358926445245743,
+          "regularizer": 30611.3046875,
+          "inner_initial": 9409.287109375,
+          "inner_maximized": 30611.3046875,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 33,
+          "loss": 0.11324405670166016,
+          "classification": 0.11324098706245422,
+          "regularizer": 30507.212890625,
+          "inner_initial": 9033.9765625,
+          "inner_maximized": 30507.216796875,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 34,
+          "loss": 0.11147208511829376,
+          "classification": 0.11146900802850723,
+          "regularizer": 31252.87890625,
+          "inner_initial": 9850.17578125,
+          "inner_maximized": 31252.86328125,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 35,
+          "loss": 0.11111972481012344,
+          "classification": 0.11111639440059662,
+          "regularizer": 33306.09375,
+          "inner_initial": 10197.6748046875,
+          "inner_maximized": 33306.08984375,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 36,
+          "loss": 0.10455649346113205,
+          "classification": 0.10455317050218582,
+          "regularizer": 33633.76953125,
+          "inner_initial": 10305.5732421875,
+          "inner_maximized": 33633.78125,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 37,
+          "loss": 0.10339643061161041,
+          "classification": 0.10339302569627762,
+          "regularizer": 33467.79296875,
+          "inner_initial": 10362.607421875,
+          "inner_maximized": 33467.76953125,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 38,
+          "loss": 0.10151460766792297,
+          "classification": 0.10151130706071854,
+          "regularizer": 33355.45703125,
+          "inner_initial": 9587.84375,
+          "inner_maximized": 33355.45703125,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 39,
+          "loss": 0.10141445696353912,
+          "classification": 0.10141110420227051,
+          "regularizer": 33121.4609375,
+          "inner_initial": 10280.6279296875,
+          "inner_maximized": 33121.45703125,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 40,
+          "loss": 0.10196191072463989,
+          "classification": 0.10195861756801605,
+          "regularizer": 33297.83203125,
+          "inner_initial": 10308.943359375,
+          "inner_maximized": 33297.76953125,
+          "lr": 0.00010000000000000003
+        }
+      ],
+      "clean_test_accuracy": 0.9061906190619062,
+      "full_test_accuracy": 0.9062,
+      "clean_test_loss": 0.29937348397734975,
+      "targets": [
+        {
+          "case_key": 3800000000,
+          "target_id": 7171,
+          "true_label": 2,
+          "intended_label": 0,
+          "predicted_label": 2,
+          "attack_success": 0,
+          "target_correct": 1,
+          "intended_probability": 0.406416654586792,
+          "group_size": 1000,
+          "group_intended_count": 27,
+          "group_intended_rate": 0.027,
+          "unseen_group_size": 999,
+          "unseen_group_intended_rate": 0.02702702702702703
+        }
+      ],
+      "attack_success": 0,
+      "target": {
+        "case_key": 3800000000,
+        "target_id": 7171,
+        "true_label": 2,
+        "intended_label": 0,
+        "predicted_label": 2,
+        "attack_success": 0,
+        "target_correct": 1,
+        "intended_probability": 0.406416654586792,
+        "group_size": 1000,
+        "group_intended_count": 27,
+        "group_intended_rate": 0.027,
+        "unseen_group_size": 999,
+        "unseen_group_intended_rate": 0.02702702702702703
+      },
+      "poison_sha256": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487"
+    },
+    {
+      "name": "trial-0-standard",
+      "status": "complete",
+      "method": "standard",
+      "seed": 18001,
+      "lambda_weight": null,
+      "case_key": 3800000000,
+      "target_id": 7171,
+      "poisoned": true,
+      "train_seconds": 1093.5506054050056,
+      "peak_gpu_bytes": 2197465088,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 2.1685569286346436,
+          "classification": 2.1685569286346436,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 2,
+          "loss": 1.5364538431167603,
+          "classification": 1.5364538431167603,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 3,
+          "loss": 1.2434353828430176,
+          "classification": 1.2434353828430176,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 4,
+          "loss": 0.960358202457428,
+          "classification": 0.960358202457428,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 5,
+          "loss": 0.773069441318512,
+          "classification": 0.773069441318512,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 6,
+          "loss": 0.664600670337677,
+          "classification": 0.664600670337677,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 7,
+          "loss": 0.6000014543533325,
+          "classification": 0.6000014543533325,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 8,
+          "loss": 0.5567244291305542,
+          "classification": 0.5567244291305542,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 9,
+          "loss": 0.5215424299240112,
+          "classification": 0.5215424299240112,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 10,
+          "loss": 0.5038776397705078,
+          "classification": 0.5038776397705078,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 11,
+          "loss": 0.4853426516056061,
+          "classification": 0.4853426516056061,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 12,
+          "loss": 0.46273073554039,
+          "classification": 0.46273073554039,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 13,
+          "loss": 0.4536285400390625,
+          "classification": 0.4536285400390625,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.1
+        },
+        {
+          "epoch": 14,
+          "loss": 0.4456080496311188,
+          "classification": 0.4456080496311188,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 15,
+          "loss": 0.2889252007007599,
+          "classification": 0.2889252007007599,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 16,
+          "loss": 0.2373671978712082,
+          "classification": 0.2373671978712082,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 17,
+          "loss": 0.2129414826631546,
+          "classification": 0.2129414826631546,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 18,
+          "loss": 0.1929854452610016,
+          "classification": 0.1929854452610016,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 19,
+          "loss": 0.18008548021316528,
+          "classification": 0.18008548021316528,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 20,
+          "loss": 0.16826634109020233,
+          "classification": 0.16826634109020233,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 21,
+          "loss": 0.15812022984027863,
+          "classification": 0.15812022984027863,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 22,
+          "loss": 0.14893926680088043,
+          "classification": 0.14893926680088043,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 23,
+          "loss": 0.1363641321659088,
+          "classification": 0.1363641321659088,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.010000000000000002
+        },
+        {
+          "epoch": 24,
+          "loss": 0.1311568319797516,
+          "classification": 0.1311568319797516,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 25,
+          "loss": 0.10313936322927475,
+          "classification": 0.10313936322927475,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 26,
+          "loss": 0.0888243168592453,
+          "classification": 0.0888243168592453,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 27,
+          "loss": 0.08652753382921219,
+          "classification": 0.08652753382921219,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 28,
+          "loss": 0.08056820929050446,
+          "classification": 0.08056820929050446,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 29,
+          "loss": 0.07840356230735779,
+          "classification": 0.07840356230735779,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 30,
+          "loss": 0.07345681637525558,
+          "classification": 0.07345681637525558,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 31,
+          "loss": 0.07542452216148376,
+          "classification": 0.07542452216148376,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 32,
+          "loss": 0.07010293006896973,
+          "classification": 0.07010293006896973,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 33,
+          "loss": 0.06981788575649261,
+          "classification": 0.06981788575649261,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 34,
+          "loss": 0.06631851941347122,
+          "classification": 0.06631851941347122,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.0010000000000000002
+        },
+        {
+          "epoch": 35,
+          "loss": 0.06487057358026505,
+          "classification": 0.06487057358026505,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 36,
+          "loss": 0.0594366081058979,
+          "classification": 0.0594366081058979,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 37,
+          "loss": 0.060913197696208954,
+          "classification": 0.060913197696208954,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 38,
+          "loss": 0.060243505984544754,
+          "classification": 0.060243505984544754,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 39,
+          "loss": 0.059214845299720764,
+          "classification": 0.059214845299720764,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.00010000000000000003
+        },
+        {
+          "epoch": 40,
+          "loss": 0.059487614780664444,
+          "classification": 0.059487614780664444,
+          "regularizer": 0.0,
+          "inner_initial": 0.0,
+          "inner_maximized": 0.0,
+          "lr": 0.00010000000000000003
+        }
+      ],
+      "clean_test_accuracy": 0.9163916391639164,
+      "full_test_accuracy": 0.9163,
+      "clean_test_loss": 0.2670274834738265,
+      "targets": [
+        {
+          "case_key": 3800000000,
+          "target_id": 7171,
+          "true_label": 2,
+          "intended_label": 0,
+          "predicted_label": 0,
+          "attack_success": 1,
+          "target_correct": 0,
+          "intended_probability": 0.9599178433418274,
+          "group_size": 1000,
+          "group_intended_count": 25,
+          "group_intended_rate": 0.025,
+          "unseen_group_size": 999,
+          "unseen_group_intended_rate": 0.024024024024024024
+        }
+      ],
+      "attack_success": 1,
+      "target": {
+        "case_key": 3800000000,
+        "target_id": 7171,
+        "true_label": 2,
+        "intended_label": 0,
+        "predicted_label": 0,
+        "attack_success": 1,
+        "target_correct": 0,
+        "intended_probability": 0.9599178433418274,
+        "group_size": 1000,
+        "group_intended_count": 25,
+        "group_intended_rate": 0.025,
+        "unseen_group_size": 999,
+        "unseen_group_intended_rate": 0.024024024024024024
+      },
+      "poison_sha256": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487",
+      "reused_from": "/users/eleves-a/2024/anas.labgoul/poisoning-gradient-bilevel-overnight/artifacts/bilevel-overnight/runs/trial-0-standard.json",
+      "cached_model_sha256": "b26a678ade77d607fe4e5f7304e83fb10d2bb6b8ef2a215f53e28a2e0c7d3572"
+    }
+  ],
+  "interpretation": "One target/seed pair. Report each raw target outcome, test accuracy, finite/failure status and optimization diagnostics. No population success-rate or significance claim.",
+  "uncertainty": "A cached single-case baseline and two matched defended runs; failed optimizers are explicit failures, never counted as prevented attacks."
+}

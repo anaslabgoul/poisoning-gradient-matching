@@ -1,0 +1,23 @@
+{
+  "phase": "training",
+  "condition": "trial-0-update-1.0-lambda-1e-08",
+  "epoch": 14,
+  "epochs": 40,
+  "processed": 36224,
+  "train_images": 50000,
+  "lambda_weight": 1e-08,
+  "metrics": {
+    "classification": 0.3633655905723572,
+    "regularizer": 149.66290283203125,
+    "loss": 0.36336708068847656,
+    "inner_initial": 7.351964473724365,
+    "inner_maximized": 149.66290283203125,
+    "update_proposed_norm": 0.32457595164647685,
+    "update_applied_norm": 0.32457595030549613,
+    "update_cap": 1.0,
+    "update_scale": 1.0,
+    "update_cap_active": 0.0,
+    "optimizer_momentum_norm": 2.7221354755018905
+  },
+  "pid": 1077792
+}

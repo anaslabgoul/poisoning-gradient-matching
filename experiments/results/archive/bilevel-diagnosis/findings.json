@@ -1,0 +1,332 @@
+{
+  "conclusion": "Exploding regularizer gradients and excessive outer optimizer updates, followed by BatchNorm/activation overflow. Standard SGD LR 0.1 with momentum 0.9 was not stable for this uncalibrated full-network squared-gradient penalty.",
+  "historical_run": {
+    "execution_commit": "806d1d1d48929e9fe73fbb73a81fdd9b08ca8c74",
+    "seed": 18001,
+    "target_id": 7171,
+    "lambda_weight": 0.001,
+    "batch_size": 128,
+    "completed_updates": 8,
+    "first_failed_batch": 9,
+    "error": "Nonfinite classification loss.",
+    "source": "Original saved experiment result; no per-step gradient/BN trace was retained."
+  },
+  "reproduction": {
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "torch": "2.8.0+cu128",
+    "tf32": true,
+    "cudnn_autotune": false,
+    "poison_sha256": "8851ec4f9b53808fed5e7f72a85500bdad7144bab82f68795d5cfbe015453487",
+    "original_gpu": "NVIDIA RTX 2000 Ada Generation",
+    "limitation": "Host PyTorch installation was missing when diagnosis was requested. Same saved poison, CIFAR10 data, model initialization/shuffle/augmentation/defense seeds and PyTorch version replayed locally. Different GPU and convolution algorithm settings mean the failure step and exact magnitudes are not a bit-for-bit reconstruction of the overnight run.",
+    "diagnostic_script_sha256": "1ff274f2461d4a2881abe9ff432ff50683543f7606bf3b76e45c34add998d88b"
+  },
+  "measured_replay_timeline": [
+    {
+      "step": 1,
+      "classification": 2.526271343231201,
+      "regularizer": 73.46809387207031,
+      "weighted_regularizer": 0.07346809655427933,
+      "ce_gradient_norm": 5.938095856359105,
+      "weighted_regularizer_gradient_norm": 0.7240590175718887,
+      "regularizer_to_ce_gradient_ratio": 0.12193454519540875,
+      "actual_parameter_update_norm": 1.13890437239804,
+      "before_parameters": {
+        "norm": 111.76654966484546,
+        "absmax": 1.0,
+        "finite": true
+      },
+      "after_parameters": {
+        "norm": 111.75450686582535,
+        "absmax": 1.003123164176941,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 1.0,
+        "maximum_running_variance": 1.0,
+        "maximum_running_mean_abs": 0.0,
+        "finite": true,
+        "max_affine_abs": 1.0
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.9006875157356262,
+        "maximum_running_variance": 1.237281084060669,
+        "maximum_running_mean_abs": 0.3035312592983246,
+        "finite": true,
+        "max_affine_abs": 1.003123164176941
+      },
+      "first_nonfinite_activation": null,
+      "pixel_delta_max": 0.062745101749897
+    },
+    {
+      "step": 2,
+      "classification": 5.563068866729736,
+      "regularizer": 97.28387451171875,
+      "weighted_regularizer": 0.09728387743234634,
+      "ce_gradient_norm": 13.85015186554627,
+      "weighted_regularizer_gradient_norm": 1.031722871098144,
+      "regularizer_to_ce_gradient_ratio": 0.07449180926778606,
+      "actual_parameter_update_norm": 2.5254505690794105,
+      "before_parameters": {
+        "norm": 111.75450686582535,
+        "absmax": 1.003123164176941,
+        "finite": true
+      },
+      "after_parameters": {
+        "norm": 111.74456331442352,
+        "absmax": 1.0110948085784912,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.9006875157356262,
+        "maximum_running_variance": 1.237281084060669,
+        "maximum_running_mean_abs": 0.3035312592983246,
+        "finite": true,
+        "max_affine_abs": 1.003123164176941
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.812972903251648,
+        "maximum_running_variance": 1.6186625957489014,
+        "maximum_running_mean_abs": 0.5807265043258667,
+        "finite": true,
+        "max_affine_abs": 1.0110948085784912
+      },
+      "first_nonfinite_activation": null,
+      "pixel_delta_max": 0.062745101749897
+    },
+    {
+      "step": 3,
+      "classification": 10.458431243896484,
+      "regularizer": 3275.437744140625,
+      "weighted_regularizer": 3.275437831878662,
+      "ce_gradient_norm": 14.419657753199859,
+      "weighted_regularizer_gradient_norm": 107.70080916346791,
+      "regularizer_to_ce_gradient_ratio": 7.4690267277368685,
+      "actual_parameter_update_norm": 20.505141441005122,
+      "before_parameters": {
+        "norm": 111.74456331442352,
+        "absmax": 1.0110948085784912,
+        "finite": true
+      },
+      "after_parameters": {
+        "norm": 113.24477790652082,
+        "absmax": 1.4485483169555664,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.812972903251648,
+        "maximum_running_variance": 1.6186625957489014,
+        "maximum_running_mean_abs": 0.5807265043258667,
+        "finite": true,
+        "max_affine_abs": 1.0110948085784912
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.7340501546859741,
+        "maximum_running_variance": 1.756327509880066,
+        "maximum_running_mean_abs": 0.8080379962921143,
+        "finite": true,
+        "max_affine_abs": 1.0425605773925781
+      },
+      "first_nonfinite_activation": null,
+      "pixel_delta_max": 0.062745101749897
+    },
+    {
+      "step": 4,
+      "classification": 87.68406677246094,
+      "regularizer": 1549143113728.0,
+      "weighted_regularizer": 1549143168.0,
+      "ce_gradient_norm": 928.2005111115126,
+      "weighted_regularizer_gradient_norm": 22038214238.585087,
+      "regularizer_to_ce_gradient_ratio": 23742945.597168982,
+      "actual_parameter_update_norm": 4187260715.7309217,
+      "before_parameters": {
+        "norm": 113.24477790652082,
+        "absmax": 1.4485483169555664,
+        "finite": true
+      },
+      "after_parameters": {
+        "norm": 4187260713.950043,
+        "absmax": 239756464.0,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.7340501546859741,
+        "maximum_running_variance": 1.756327509880066,
+        "maximum_running_mean_abs": 0.8080379962921143,
+        "finite": true,
+        "max_affine_abs": 1.0425605773925781
+      },
+      "after_bn": {
+        "minimum_running_variance": 0.6681906580924988,
+        "maximum_running_variance": 9.340264320373535,
+        "maximum_running_mean_abs": 2.717294454574585,
+        "finite": true,
+        "max_affine_abs": 239756464.0
+      },
+      "first_nonfinite_activation": null,
+      "pixel_delta_max": 0.062745101749897
+    },
+    {
+      "step": 5,
+      "classification": 915733936603136.0,
+      "regularizer": 1.1188935354075017e+33,
+      "weighted_regularizer": 1.1188935626083326e+30,
+      "ce_gradient_norm": 33811969.65943337,
+      "weighted_regularizer_gradient_norm": 1.2338548950436965e+26,
+      "regularizer_to_ce_gradient_ratio": 3.649165983146022e+18,
+      "actual_parameter_update_norm": 2.344324383667673e+25,
+      "before_parameters": {
+        "norm": 4187260713.950043,
+        "absmax": 239756464.0,
+        "finite": true
+      },
+      "after_parameters": {
+        "norm": 2.344324383667673e+25,
+        "absmax": 2.339537140185829e+25,
+        "finite": true
+      },
+      "before_bn": {
+        "minimum_running_variance": 0.6681906580924988,
+        "maximum_running_variance": 9.340264320373535,
+        "maximum_running_mean_abs": 2.717294454574585,
+        "finite": true,
+        "max_affine_abs": 239756464.0
+      },
+      "after_bn": {
+        "minimum_running_variance": 4259005952.0,
+        "maximum_running_variance": "inf",
+        "maximum_running_mean_abs": 7125359333998592.0,
+        "finite": false,
+        "max_affine_abs": 2.339537140185829e+25
+      },
+      "first_nonfinite_activation": null,
+      "pixel_delta_max": 0.062745101749897
+    },
+    {
+      "step": 6,
+      "classification": "nan",
+      "regularizer": null,
+      "weighted_regularizer": null,
+      "ce_gradient_norm": null,
+      "weighted_regularizer_gradient_norm": null,
+      "regularizer_to_ce_gradient_ratio": null,
+      "actual_parameter_update_norm": null,
+      "before_parameters": {
+        "norm": 2.344324383667673e+25,
+        "absmax": 2.339537140185829e+25,
+        "finite": true
+      },
+      "after_parameters": null,
+      "before_bn": {
+        "minimum_running_variance": 4259005952.0,
+        "maximum_running_variance": "inf",
+        "maximum_running_mean_abs": 7125359333998592.0,
+        "finite": false,
+        "max_affine_abs": 2.339537140185829e+25
+      },
+      "after_bn": null,
+      "first_nonfinite_activation": "bn1",
+      "pixel_delta_max": null
+    }
+  ],
+  "controls": [
+    {
+      "variant": "ce-only",
+      "outcome": "finite_prefix",
+      "error": null,
+      "steps_observed": 16,
+      "learning_rate": 0.1,
+      "lambda_weight": 0.0,
+      "last_classification": 2.3547239303588867,
+      "maximum_weighted_regularizer_to_ce_gradient_ratio": 0.0
+    },
+    {
+      "variant": "clean",
+      "outcome": "nonfinite_classification",
+      "error": null,
+      "steps_observed": 11,
+      "learning_rate": 0.1,
+      "lambda_weight": 0.001,
+      "last_classification": "nan",
+      "maximum_weighted_regularizer_to_ce_gradient_ratio": 1.0562188293919438e+21
+    },
+    {
+      "variant": "random",
+      "outcome": "nonfinite_outer_gradient",
+      "error": null,
+      "steps_observed": 6,
+      "learning_rate": 0.1,
+      "lambda_weight": 0.001,
+      "last_classification": 7.903820516569358e+24,
+      "maximum_weighted_regularizer_to_ce_gradient_ratio": 2161326205254.4673
+    },
+    {
+      "variant": "small-lambda",
+      "outcome": "nonfinite_classification",
+      "error": null,
+      "steps_observed": 6,
+      "learning_rate": 0.1,
+      "lambda_weight": 1e-06,
+      "last_classification": "nan",
+      "maximum_weighted_regularizer_to_ce_gradient_ratio": 119660930851946.33
+    },
+    {
+      "variant": "batch-bn",
+      "outcome": "nonfinite_classification",
+      "error": null,
+      "steps_observed": 13,
+      "learning_rate": 0.1,
+      "lambda_weight": 0.001,
+      "last_classification": "nan",
+      "maximum_weighted_regularizer_to_ce_gradient_ratio": 7466833.570522687
+    },
+    {
+      "variant": "small-lr",
+      "outcome": "finite_prefix",
+      "error": null,
+      "steps_observed": 16,
+      "learning_rate": 0.001,
+      "lambda_weight": 0.001,
+      "last_classification": 2.3414041996002197,
+      "maximum_weighted_regularizer_to_ce_gradient_ratio": 1.2934087906869582
+    }
+  ],
+  "longer_lower_learning_rate_check": {
+    "variant": "small-lr",
+    "outcome": "finite_prefix",
+    "error": null,
+    "steps_observed": 32,
+    "learning_rate": 0.001,
+    "lambda_weight": 0.001,
+    "last_classification": 2.2476699352264404,
+    "maximum_weighted_regularizer_to_ce_gradient_ratio": 4.035166931004792
+  },
+  "unmodified_production_entry_point_check": {
+    "variant": "production",
+    "outcome": "diagnostic_exception",
+    "error": "Nonfinite classification loss.",
+    "steps_observed": 6,
+    "learning_rate": 0.1,
+    "lambda_weight": 0.001,
+    "last_classification": null,
+    "maximum_weighted_regularizer_to_ce_gradient_ratio": null
+  },
+  "checked": {
+    "all_saved_poison_identities_and_hashes_match": true,
+    "maximum_successful_inner_perturbation_pixel_linf": 0.062745101749897,
+    "allowed_pixel_linf": 0.06274509803921569,
+    "parameter_only_finiteness_checks_missed_overflowed_bn_buffers": true,
+    "original_implementation_unchanged": true,
+    "short_cpu_derivative_and_objective_checks": "6 tests passed",
+    "no_full_victim_retraining_or_new_poison_generation": true
+  },
+  "interpretation": [
+    "A small coefficient or initially small weighted loss does not bound its parameter gradient. The outer derivative involves differences of Hessians as well as differences of first derivatives.",
+    "SGD with Nesterov momentum turned rapidly growing finite gradients into enormous finite parameter updates; subsequent forward operations overflowed.",
+    "Failure on clean data and with zero inner ascent shows that neither poisoning nor maximization alone is necessary for this instability.",
+    "Using current batch statistics for penalty branches delayed but did not remove failure; the BN train/eval difference is not established as the sole cause.",
+    "Lambda 1e-6 alone did not prevent collapse at LR 0.1 in the short replay. LR 0.001 at lambda 0.001 remained finite for 32 batches; this is not proof of full-epoch or full-training stability.",
+    "The contribution of the eight-image sampling variance has not been isolated. No defense efficacy conclusion follows from these optimization diagnostics.",
+    "The original two-update random-input GPU benchmark was too short to detect the observed real-data early-training failure."
+  ]
+}

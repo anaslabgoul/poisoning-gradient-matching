@@ -1,0 +1,137 @@
+{
+  "status": "All fourteen GC attempts ended: four completed 60 epochs, ten numerical failures in epoch one; no active or queued jobs.",
+  "root": "/Data/anas-imagenette-gc14-20261128",
+  "lambda_weight": 1e-07,
+  "gradient_scope": "last-weight",
+  "epochs": 60,
+  "poisons_reused": true,
+  "baseline_attack_success_rate": 0.7142857142857143,
+  "baseline_mean_validation_accuracy": 0.8178971894568224,
+  "latest_counts": {
+    "training": 0,
+    "queued": 0,
+    "numerical_failure": 10,
+    "complete": 4
+  },
+  "jobs": [
+    {
+      "host": "truite",
+      "case_id": 0,
+      "job_id": "765",
+      "depends_on": null,
+      "victim_seed": 202611277919,
+      "poison_sha256": "280b8c4eae36c11c40024e2c34fbf7e93e9bc68a0e44c4ea6263d029cce33c0f"
+    },
+    {
+      "host": "test-253",
+      "case_id": 1,
+      "job_id": "768",
+      "depends_on": null,
+      "victim_seed": 202611277920,
+      "poison_sha256": "b5cd4ec48cdc94eca20dabf5c187e6157bfa09220d06aa9ee1ea9abb2a7c2c02"
+    },
+    {
+      "host": "gardon",
+      "case_id": 2,
+      "job_id": "766",
+      "depends_on": null,
+      "victim_seed": 202611277921,
+      "poison_sha256": "bbb3f14ba3b2fefa8c201501b24f9bf850e7486185219c8b46488d398af3fc60"
+    },
+    {
+      "host": "liparis",
+      "case_id": 3,
+      "job_id": "767",
+      "depends_on": null,
+      "victim_seed": 202611277922,
+      "poison_sha256": "2ae5200b30be8c6ec25d60cb3337a7dc774050790eae3ddc4022bb6ffa660b61"
+    },
+    {
+      "host": "truite",
+      "case_id": 4,
+      "job_id": "773",
+      "depends_on": "765",
+      "victim_seed": 202611277923,
+      "poison_sha256": "73eeab13f4fbcbc38ff6785a45a3346db27483437a8a8bfd927ad0318b878b3e"
+    },
+    {
+      "host": "test-253",
+      "case_id": 5,
+      "job_id": "776",
+      "depends_on": "768",
+      "victim_seed": 202611277924,
+      "poison_sha256": "5acbe74b46a6eadfc9648b86ee67f92d395ae48368e6952a68785cc853976c2c"
+    },
+    {
+      "host": "gardon",
+      "case_id": 6,
+      "job_id": "769",
+      "depends_on": "766",
+      "victim_seed": 202611277925,
+      "poison_sha256": "9fc5e8c2adc6ebf5c9f158ff249400ea2e2317091b62c87d7876f68b0cf24604"
+    },
+    {
+      "host": "liparis",
+      "case_id": 7,
+      "job_id": "771",
+      "depends_on": "767",
+      "victim_seed": 202611277926,
+      "poison_sha256": "02b048def42e9836717fcfeda3a0ab8ad0a09ae0cf5fb07048f5077b7fb1369d"
+    },
+    {
+      "host": "truite",
+      "case_id": 8,
+      "job_id": "774",
+      "depends_on": "773",
+      "victim_seed": 202611277927,
+      "poison_sha256": "332b58d41cc551bf1a0ddd75a16bde2a809d8197c3f000cdda6e7999a30c598c"
+    },
+    {
+      "host": "test-253",
+      "case_id": 9,
+      "job_id": "777",
+      "depends_on": "776",
+      "victim_seed": 202611277928,
+      "poison_sha256": "c69ca019489f94c4e9b444653bf88ed1db85c77a8667dcf1dec9c7209e132823"
+    },
+    {
+      "host": "gardon",
+      "case_id": 10,
+      "job_id": "770",
+      "depends_on": "769",
+      "victim_seed": 202611277929,
+      "poison_sha256": "a51e3d650bac0dd19321e7ade540af702ae1e0696102c493661e8a4d724ffde5"
+    },
+    {
+      "host": "liparis",
+      "case_id": 11,
+      "job_id": "772",
+      "depends_on": "771",
+      "victim_seed": 202611277930,
+      "poison_sha256": "6c04cd5d21aa89ae16112df0cd0797b186889650583b28e7e3d4974f75aacf6c"
+    },
+    {
+      "host": "truite",
+      "case_id": 12,
+      "job_id": "775",
+      "depends_on": "774",
+      "victim_seed": 202611277931,
+      "poison_sha256": "97b74a934981418804d93eac5b9a7f07c6a88957922c9c0366d974ab40a16f0b"
+    },
+    {
+      "host": "test-253",
+      "case_id": 13,
+      "job_id": "778",
+      "depends_on": "777",
+      "victim_seed": 202611277932,
+      "poison_sha256": "5d06d5be873d4b37ef3f62970db6a8384c5d3cd96c9fb16100f3f62a413c116f"
+    }
+  ],
+  "checks": [
+    "All 14 poison and baseline-result SHA256 checksums verified on assigned hosts.",
+    "Reference source fingerprint matched the undefended code.",
+    "Shuffle and RNG parity verified against default PyTorch sampler over three epochs and mid-epoch/epoch-boundary restarts on all four hosts.",
+    "Full 128-image CE batch, eight-image regularizer, chunk4, three inner ascent steps and optimizer update passed finite preflight on all four GPUs."
+  ],
+  "final_comparison": "final-comparison.json"
+}

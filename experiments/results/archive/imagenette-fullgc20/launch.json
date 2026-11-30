@@ -1,0 +1,326 @@
+{
+  "root": "/Data/anas-imagenette-fullgc20-20261129",
+  "protocol_sha256": "06b79b446a6248180eca7d655dfad8f8a12ea15caed462d1591b2e30b2449a39",
+  "jobs": [
+    {
+      "host": "truite",
+      "case_id": 0,
+      "method": "capped-gc",
+      "job_id": "3224",
+      "depends_on": null,
+      "victim_seed": 202611277919
+    },
+    {
+      "host": "truite",
+      "case_id": 0,
+      "method": "delayed-gc",
+      "job_id": "3225",
+      "depends_on": "3224",
+      "victim_seed": 202611277919
+    },
+    {
+      "host": "truite",
+      "case_id": 4,
+      "method": "capped-gc",
+      "job_id": "3226",
+      "depends_on": "3225",
+      "victim_seed": 202611277923
+    },
+    {
+      "host": "truite",
+      "case_id": 4,
+      "method": "delayed-gc",
+      "job_id": "3227",
+      "depends_on": "3226",
+      "victim_seed": 202611277923
+    },
+    {
+      "host": "truite",
+      "case_id": 8,
+      "method": "capped-gc",
+      "job_id": "3228",
+      "depends_on": "3227",
+      "victim_seed": 202611277927
+    },
+    {
+      "host": "truite",
+      "case_id": 8,
+      "method": "delayed-gc",
+      "job_id": "3229",
+      "depends_on": "3228",
+      "victim_seed": 202611277927
+    },
+    {
+      "host": "truite",
+      "case_id": 12,
+      "method": "capped-gc",
+      "job_id": "3230",
+      "depends_on": "3229",
+      "victim_seed": 202611277931
+    },
+    {
+      "host": "truite",
+      "case_id": 12,
+      "method": "delayed-gc",
+      "job_id": "3231",
+      "depends_on": "3230",
+      "victim_seed": 202611277931
+    },
+    {
+      "host": "truite",
+      "case_id": 16,
+      "method": "capped-gc",
+      "job_id": "3232",
+      "depends_on": "3231",
+      "victim_seed": 202611277935
+    },
+    {
+      "host": "truite",
+      "case_id": 16,
+      "method": "delayed-gc",
+      "job_id": "3233",
+      "depends_on": "3232",
+      "victim_seed": 202611277935
+    },
+    {
+      "host": "test-253",
+      "case_id": 1,
+      "method": "delayed-gc",
+      "job_id": "3214",
+      "depends_on": null,
+      "victim_seed": 202611277920
+    },
+    {
+      "host": "test-253",
+      "case_id": 1,
+      "method": "capped-gc",
+      "job_id": "3215",
+      "depends_on": "3214",
+      "victim_seed": 202611277920
+    },
+    {
+      "host": "test-253",
+      "case_id": 5,
+      "method": "delayed-gc",
+      "job_id": "3216",
+      "depends_on": "3215",
+      "victim_seed": 202611277924
+    },
+    {
+      "host": "test-253",
+      "case_id": 5,
+      "method": "capped-gc",
+      "job_id": "3217",
+      "depends_on": "3216",
+      "victim_seed": 202611277924
+    },
+    {
+      "host": "test-253",
+      "case_id": 9,
+      "method": "delayed-gc",
+      "job_id": "3218",
+      "depends_on": "3217",
+      "victim_seed": 202611277928
+    },
+    {
+      "host": "test-253",
+      "case_id": 9,
+      "method": "capped-gc",
+      "job_id": "3219",
+      "depends_on": "3218",
+      "victim_seed": 202611277928
+    },
+    {
+      "host": "test-253",
+      "case_id": 13,
+      "method": "delayed-gc",
+      "job_id": "3220",
+      "depends_on": "3219",
+      "victim_seed": 202611277932
+    },
+    {
+      "host": "test-253",
+      "case_id": 13,
+      "method": "capped-gc",
+      "job_id": "3221",
+      "depends_on": "3220",
+      "victim_seed": 202611277932
+    },
+    {
+      "host": "test-253",
+      "case_id": 17,
+      "method": "delayed-gc",
+      "job_id": "3222",
+      "depends_on": "3221",
+      "victim_seed": 202611277936
+    },
+    {
+      "host": "test-253",
+      "case_id": 17,
+      "method": "capped-gc",
+      "job_id": "3223",
+      "depends_on": "3222",
+      "victim_seed": 202611277936
+    },
+    {
+      "host": "gardon",
+      "case_id": 2,
+      "method": "capped-gc",
+      "job_id": "3234",
+      "depends_on": null,
+      "victim_seed": 202611277921
+    },
+    {
+      "host": "gardon",
+      "case_id": 2,
+      "method": "delayed-gc",
+      "job_id": "3235",
+      "depends_on": "3234",
+      "victim_seed": 202611277921
+    },
+    {
+      "host": "gardon",
+      "case_id": 6,
+      "method": "capped-gc",
+      "job_id": "3236",
+      "depends_on": "3235",
+      "victim_seed": 202611277925
+    },
+    {
+      "host": "gardon",
+      "case_id": 6,
+      "method": "delayed-gc",
+      "job_id": "3237",
+      "depends_on": "3236",
+      "victim_seed": 202611277925
+    },
+    {
+      "host": "gardon",
+      "case_id": 10,
+      "method": "capped-gc",
+      "job_id": "3238",
+      "depends_on": "3237",
+      "victim_seed": 202611277929
+    },
+    {
+      "host": "gardon",
+      "case_id": 10,
+      "method": "delayed-gc",
+      "job_id": "3239",
+      "depends_on": "3238",
+      "victim_seed": 202611277929
+    },
+    {
+      "host": "gardon",
+      "case_id": 14,
+      "method": "capped-gc",
+      "job_id": "3240",
+      "depends_on": "3239",
+      "victim_seed": 202611277933
+    },
+    {
+      "host": "gardon",
+      "case_id": 14,
+      "method": "delayed-gc",
+      "job_id": "3241",
+      "depends_on": "3240",
+      "victim_seed": 202611277933
+    },
+    {
+      "host": "gardon",
+      "case_id": 18,
+      "method": "capped-gc",
+      "job_id": "3242",
+      "depends_on": "3241",
+      "victim_seed": 202611277937
+    },
+    {
+      "host": "gardon",
+      "case_id": 18,
+      "method": "delayed-gc",
+      "job_id": "3243",
+      "depends_on": "3242",
+      "victim_seed": 202611277937
+    },
+    {
+      "host": "liparis",
+      "case_id": 3,
+      "method": "delayed-gc",
+      "job_id": "3204",
+      "depends_on": null,
+      "victim_seed": 202611277922
+    },
+    {
+      "host": "liparis",
+      "case_id": 3,
+      "method": "capped-gc",
+      "job_id": "3205",
+      "depends_on": "3204",
+      "victim_seed": 202611277922
+    },
+    {
+      "host": "liparis",
+      "case_id": 7,
+      "method": "delayed-gc",
+      "job_id": "3206",
+      "depends_on": "3205",
+      "victim_seed": 202611277926
+    },
+    {
+      "host": "liparis",
+      "case_id": 7,
+      "method": "capped-gc",
+      "job_id": "3207",
+      "depends_on": "3206",
+      "victim_seed": 202611277926
+    },
+    {
+      "host": "liparis",
+      "case_id": 11,
+      "method": "delayed-gc",
+      "job_id": "3208",
+      "depends_on": "3207",
+      "victim_seed": 202611277930
+    },
+    {
+      "host": "liparis",
+      "case_id": 11,
+      "method": "capped-gc",
+      "job_id": "3209",
+      "depends_on": "3208",
+      "victim_seed": 202611277930
+    },
+    {
+      "host": "liparis",
+      "case_id": 15,
+      "method": "delayed-gc",
+      "job_id": "3210",
+      "depends_on": "3209",
+      "victim_seed": 202611277934
+    },
+    {
+      "host": "liparis",
+      "case_id": 15,
+      "method": "capped-gc",
+      "job_id": "3211",
+      "depends_on": "3210",
+      "victim_seed": 202611277934
+    },
+    {
+      "host": "liparis",
+      "case_id": 19,
+      "method": "delayed-gc",
+      "job_id": "3212",
+      "depends_on": "3211",
+      "victim_seed": 202611277938
+    },
+    {
+      "host": "liparis",
+      "case_id": 19,
+      "method": "capped-gc",
+      "job_id": "3213",
+      "depends_on": "3212",
+      "victim_seed": 202611277938
+    }
+  ]
+}

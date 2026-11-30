@@ -1,0 +1,65 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "batch_size": 128,
+  "regularizer_samples": 8,
+  "inner_steps": 3,
+  "lambda_max": 1e-06,
+  "update_cap": 0.1,
+  "results": [
+    {
+      "scope": "ce",
+      "chunk_size": 1,
+      "measurements": [
+        {
+          "seconds": 1.5439883589860983,
+          "finite": true,
+          "peak_memory_bytes": 4918195200,
+          "parameter_count": 11181642
+        },
+        {
+          "seconds": 0.156588613986969,
+          "finite": true,
+          "peak_memory_bytes": 3332286464,
+          "parameter_count": 11181642
+        }
+      ]
+    },
+    {
+      "scope": "last-weight",
+      "chunk_size": 4,
+      "measurements": [
+        {
+          "seconds": 0.5399642859701999,
+          "finite": true,
+          "peak_memory_bytes": 3332286464,
+          "parameter_count": 11181642
+        },
+        {
+          "seconds": 0.2620895570144057,
+          "finite": true,
+          "peak_memory_bytes": 3332286464,
+          "parameter_count": 11181642
+        }
+      ]
+    },
+    {
+      "scope": "all",
+      "chunk_size": 1,
+      "measurements": [
+        {
+          "seconds": 1.631216523994226,
+          "finite": true,
+          "peak_memory_bytes": 3332286464,
+          "parameter_count": 11181642
+        },
+        {
+          "seconds": 1.1912225690321065,
+          "finite": true,
+          "peak_memory_bytes": 3332286464,
+          "parameter_count": 11181642
+        }
+      ]
+    }
+  ],
+  "note": "Synthetic probe batch from first 128 dataset examples; timing includes backward and capped optimizer; second repetition reduces first-use overhead. Not an experimental outcome."
+}
