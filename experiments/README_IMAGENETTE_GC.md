@@ -7,6 +7,11 @@ LaTeX source are included too.
 
 ## Results
 
+Start with the [consolidated Imagenette results table](results/IMAGENETTE_RESULTS.md)
+for all 18 tested settings, including both update caps and the stopped
+full-network studies. Its [JSON source](results/imagenette-consolidated.json)
+preserves the per-case outcomes and completion/failure counts.
+
 The latest last-layer sweep is saved in
 [`results/archive/imagenette-lastgc20-lambda-sweep/final-results.json`](results/archive/imagenette-lastgc20-lambda-sweep/final-results.json).
 It has **119 completed runs and one incomplete run**, with no recorded numerical
@@ -92,6 +97,29 @@ minibatch order/offset and all RNG states; Slurm slices resume before two hours.
 To stop a study, create `STOP_REQUESTED` under its root on **every host**, then
 cancel only the job IDs in its `launch.json` with `scancel`. The marker prevents
 new submissions and requeues; keep completed results and checkpoints.
+
+## Cap-1 extension at lambda 1e-2 and 1e-1
+
+The November 30 extension uses `run_imagenette_lastgc20_cap1.py` and
+`manage_imagenette_lastgc20_cap1.py`: 20 cases for each of four settings (80 runs).
+Capped GC uses a complete-update bound of **1.0**; delayed GC remains uncapped
+with the same 30-epoch warmup and 10-epoch ramp. All other matched settings stay
+fixed. The frozen host protocols are in
+[`protocols/imagenette-lastgc20-cap1-highlambda/`](protocols/imagenette-lastgc20-cap1-highlambda/).
+Their `case_ids` assignments split each capped setting across two hosts.
+
+Its separate prepared root is
+`/Data/anas-imagenette-lastgc20-cap1-highlambda-20261130`. Inspect it using:
+
+```bash
+python3 "$ROOT/code/manage_imagenette_lastgc20_cap1.py" snapshot --root "$ROOT"
+```
+
+Set `ROOT` to that extension's directory. Its job wrapper uses a short
+`/tmp/wbhi-$SLURM_JOB_ID` temporary path because PyTorch's shared-memory sockets
+cannot use arbitrarily long paths. Initial startup attempts failed before any
+model update; their records are preserved under `startup-attempt-1/` separately
+from training/numerical outcomes.
 
 ## Earlier workflows and checks
 
