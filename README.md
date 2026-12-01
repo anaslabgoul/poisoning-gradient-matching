@@ -3,8 +3,9 @@
 For the matched Imagenette experiments, capped/delayed gradient consistency,
 six-machine usage and saved results, see
 [the experiment README](experiments/README_IMAGENETTE_GC.md).
-The [consolidated Imagenette results table](experiments/results/IMAGENETTE_RESULTS.md)
-compares all tested gradient scopes, lambda values, and update caps.
+The [consolidated results table](experiments/results/IMAGENETTE_RESULTS.md)
+compares the Imagenette studies and the earlier CIFAR-10 capped-GC study, with
+dataset-specific settings, gradient scopes, lambda values, and update caps.
 
 This framework implements data poisoning through gradient matching, a strategy that reliably applies imperceptible adversarial patterns to training data. If this training data is later used to train an entirely new model, this new model will misclassify specific target images. This is an instance of a targeted data poisoning attack.
 The framework was written by [Liam Fowl](https://github.com/lhfowl) and me.

@@ -7,10 +7,12 @@ LaTeX source are included too.
 
 ## Results
 
-Start with the [consolidated Imagenette results table](results/IMAGENETTE_RESULTS.md)
-for all 18 tested settings, including both update caps and the stopped
-full-network studies. Its [JSON source](results/imagenette-consolidated.json)
-preserves the per-case outcomes and completion/failure counts.
+Start with the [consolidated results table](results/IMAGENETTE_RESULTS.md):
+18 Imagenette settings, including both update caps and the stopped full-network
+studies, plus the earlier CIFAR-10 ten-seed capped-GC comparison. The datasets
+and experimental settings are labeled separately. The [Imagenette JSON](results/imagenette-consolidated.json)
+and [CIFAR-10 JSON](results/cifar10-capped-gc-summary.json) preserve the outcomes,
+completion/failure counts, and source records.
 
 The latest last-layer sweep is saved in
 [`results/archive/imagenette-lastgc20-lambda-sweep/final-results.json`](results/archive/imagenette-lastgc20-lambda-sweep/final-results.json).
